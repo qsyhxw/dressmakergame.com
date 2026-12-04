@@ -153,11 +153,13 @@
 
 
   <link rel="stylesheet" href="/assets/site-nav.css?v=20261015">
+  <link rel="stylesheet" href="/assets/hub.css?v=20261205">
+  <link rel="preload" href="/assets/fonts/lora-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Adsterra Native Banner: original dashboard code, direct integration -->
   <script defer src="https://stats.megabonk.org/script.js" data-website-id="70babeba-7de2-44a5-a72a-a0d9ac469573"></script>
 </head>
 
-<body class="bg-appleBg apple-gradient text-appleText antialiased">
+<body class="home-hub bg-appleBg apple-gradient text-appleText antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 bg-white px-3 py-2 rounded shadow-soft">Skip to content</a>
 
   <!-- Header -->
@@ -165,19 +167,23 @@
 
   <main id="main">
     <!-- 首屏：状态行、任务入口、数据预览（08 F9） -->
+    <!-- 状态条（深木窄带）：平台 · 价格 · 版本 · 核对日期 -->
+    <div class="hub-band">
+      <ul class="hub-band-inner" aria-label="Game status">
+        <li>Steam · Windows / macOS</li>
+        <li>US$14.99 base price</li>
+        <li>Prototype 0.5.5 · name-your-price</li>
+        <li>Checked October 15, 2026</li>
+        <li>Unofficial fan guide</li>
+      </ul>
+    </div>
+
     <section id="top" class="mx-auto max-w-6xl px-4 pt-6 sm:pt-14 pb-4">
       <div class="grid md:grid-cols-2 gap-8 items-center">
         <div>
           <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">
             Dressmaker Game: Free Prototype & Steam Release Date
           </h1>
-          <ul class="mt-4 flex flex-wrap gap-2 text-sm" aria-label="Game status">
-            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Steam · Windows / macOS</li>
-            <li class="rounded-full bg-white border border-black/10 px-3 py-1">US$14.99 base price</li>
-            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Prototype 0.5.5 · name-your-price</li>
-            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Checked October 15, 2026</li>
-            <li class="rounded-full bg-appleText text-white px-3 py-1">Unofficial fan guide</li>
-          </ul>
           <p class="mt-4 text-base sm:text-lg text-black/70">
             Dressmaker is a cozy dressmaking game about choosing fabric, cutting patterns, and sewing garments for customers. The complete game released on Steam on September 21, 2026 and is available to buy now. The separate Prototype 0.5.5 remains name-your-price on itch.io as a smaller sample of the core loop.
           </p>

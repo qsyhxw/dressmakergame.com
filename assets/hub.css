@@ -1,0 +1,165 @@
+/* 首页专属样式（sheji 2026-12-05，设计参考卡 _private/design-refs/dressmaker）
+   只在首页加载，所有规则挂在 body.home-hub 下，不影响其他页面。
+   颜色只取自游戏截图：深木 / 木棕 / 布纹米色 / 亚麻灰 / 铜橙 / 粉布红。 */
+
+@font-face {
+  font-family: "Lora Hub";
+  src: url("/assets/fonts/lora-latin-wght.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body.home-hub {
+  --hub-deep: #3b291e;
+  --hub-wood: #64472c;
+  --hub-line: #785b3a;
+  --hub-paper: #ebd1ae;
+  --hub-linen: #eae1d6;
+  --hub-accent: #8a5a36;
+  --hub-rose: #a1656d;
+  --hub-muted: #6b5a48;
+  --hub-ink: #3b291e;
+  --hub-serif: "Lora Hub", Georgia, "Times New Roman", serif;
+  background: var(--hub-linen) !important;
+  color: var(--hub-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 标题用衬线字体 */
+body.home-hub h1,
+body.home-hub h2,
+body.home-hub h3 {
+  font-family: var(--hub-serif);
+  color: var(--hub-ink);
+  letter-spacing: 0;
+}
+body.home-hub h1 { font-weight: 700; line-height: 1.15; }
+
+/* 文字颜色统一为木色系；Tailwind 的 text-black/xx 全部映射 */
+body.home-hub [class*="text-black/"] { color: var(--hub-muted) !important; }
+body.home-hub a { color: var(--hub-accent); }
+body.home-hub a:hover { color: var(--hub-deep); }
+
+/* 卡片：去掉浮起阴影，改为纸张底 + 木棕描边（道具格） */
+body.home-hub .bg-white {
+  background: var(--hub-paper) !important;
+  border: 2px solid var(--hub-line) !important;
+  border-radius: 10px !important;
+}
+body.home-hub .shadow-soft,
+body.home-hub .shadow-lg,
+body.home-hub .hover\:shadow-lg:hover { box-shadow: none !important; }
+body.home-hub .hover\:shadow-lg:hover { transform: translateY(-2px); }
+
+/* 任务入口：缩略图加内描边，形成道具格 */
+body.home-hub #guides a img {
+  border-bottom: 2px solid var(--hub-line);
+}
+body.home-hub #guides a h3 { font-size: 1.05rem; }
+
+/* 状态条：深木色窄带 */
+body.home-hub .hub-band {
+  background: var(--hub-deep);
+  color: var(--hub-linen);
+  width: 100%;
+}
+body.home-hub .hub-band-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.6rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.01em;
+}
+body.home-hub .hub-band-inner li { list-style: none; }
+body.home-hub .hub-band-inner li + li::before {
+  content: "·";
+  margin-right: 1.1rem;
+  opacity: 0.6;
+}
+body.home-hub .hub-band-inner li span { color: var(--hub-paper); }
+
+/* 首屏按钮：主按钮用加深铜橙（白字 5.8:1） */
+body.home-hub #top a.bg-appleBlue,
+body.home-hub .bg-appleBlue {
+  background: var(--hub-accent) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--hub-accent) !important;
+  border-radius: 10px !important;
+}
+body.home-hub #top a.text-appleBlue,
+body.home-hub a.text-appleBlue {
+  color: var(--hub-accent) !important;
+  border-radius: 10px;
+}
+body.home-hub .text-appleBlue { color: var(--hub-accent) !important; }
+body.home-hub .hover\:bg-black\/5:hover { background: var(--hub-linen) !important; }
+
+/* 数据预览 */
+body.home-hub #data dd { font-family: var(--hub-serif); color: var(--hub-ink); }
+body.home-hub #data dt { letter-spacing: 0.02em; }
+
+/* 分区节奏：交替亚麻灰与纸张色，之间用细墨线 */
+body.home-hub #popular-faqs,
+body.home-hub #screenshots {
+  background: var(--hub-paper) !important;
+  border-top: 2px solid var(--hub-line);
+  border-bottom: 2px solid var(--hub-line);
+  border-radius: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  max-width: none !important;
+}
+body.home-hub #popular-faqs > *,
+body.home-hub #screenshots > * {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+body.home-hub #popular-faqs .bg-white,
+body.home-hub #screenshots figure {
+  background: var(--hub-linen) !important;
+}
+
+/* 最新更新：编号列表用木色 */
+body.home-hub #current-patch li { border-left: 4px solid var(--hub-accent); }
+
+/* FAQ 与 details */
+body.home-hub details summary { color: var(--hub-ink); }
+body.home-hub details[open] { background: var(--hub-paper); }
+
+/* 页脚：深木底 */
+body.home-hub footer.border-t {
+  background: var(--hub-deep);
+  border-top: 2px solid var(--hub-line) !important;
+  color: var(--hub-linen);
+}
+body.home-hub footer.border-t [class*="text-black/"] { color: var(--hub-linen) !important; }
+body.home-hub footer.border-t a { color: var(--hub-paper); }
+body.home-hub footer.border-t a:hover { color: #ffffff; }
+body.home-hub footer.border-t .bg-black\/5 {
+  background: #4b3626 !important;
+  border: 2px solid var(--hub-line) !important;
+}
+
+/* 手机：收窄边距与字号，首屏两屏内见任务入口（00 §3） */
+@media (max-width: 600px) {
+  body.home-hub h1 { font-size: 1.85rem; }
+  body.home-hub #top { padding-top: 1.25rem !important; }
+  body.home-hub .hub-band-inner { font-size: 0.78rem; padding: 0.5rem 0.75rem; gap: 0.2rem 0.6rem; }
+  body.home-hub .hub-band-inner li + li::before { content: none; }
+  body.home-hub #guides h3 { font-size: 0.95rem; }
+  body.home-hub #guides p { font-size: 0.8rem; }
+}
+
+/* 下载区提示框：蓝色改为木色系 */
+body.home-hub .bg-blue-50 {
+  background: var(--hub-linen) !important;
+  border: 2px solid var(--hub-line) !important;
+}
+
+/* 截图取景：与 00 §3 一致，限制高度 */
+body.home-hub figure img { object-fit: cover; }
