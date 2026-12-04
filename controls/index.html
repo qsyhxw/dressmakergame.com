@@ -405,13 +405,56 @@
     </details>
   </main>
 
-  <footer class="border-t border-black/10 mt-12">
-    <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-black/60">
-      &copy; <span id="year"></span> DressmakerGame.com &bull; Built for fans of cozy, crafty games.
-      &bull; <a class="underline hover:text-appleBlue" href="/privacy">Privacy</a>
-      &bull; <a class="underline hover:text-appleBlue" href="/terms">Terms</a>
+  <footer class="site-footer border-t">
+  <div class="sf-wrap">
+    <div class="sf-grid">
+      <div class="sf-brand">
+        <p class="sf-name">Dressmaker</p>
+        <p class="sf-desc">An unofficial fan guide to Dressmaker: how to play, sewing, cutting, controls and the Steam release.</p>
+        <p class="sf-note">Not affiliated with Free Lives or itch.io.</p>
+      </div>
+      <nav class="sf-col" aria-label="Guides">
+        <p class="sf-h">Guides</p>
+        <ul>
+          <li><a href="/how-to-play">How to Play</a></li>
+          <li><a href="/customer-guide">Customer Preferences</a></li>
+          <li><a href="/sewing-tips">Sewing</a></li>
+          <li><a href="/cutting-guide">Cutting</a></li>
+          <li><a href="/lace-trim-piping-guide/">Lace &amp; Trim</a></li>
+          <li><a href="/controls/">Controls</a></li>
+          <li><a href="/dressmaker-mods-cheats-guide">Mods &amp; Cheats</a></li>
+          <li><a href="/patch-notes">Patch Notes</a></li>
+          <li><a href="/download/">Download</a></li>
+        </ul>
+      </nav>
+      <nav class="sf-col" aria-label="More">
+        <p class="sf-h">More</p>
+        <ul>
+          <li><a href="/steam-release-date">Steam Release Date</a></li>
+          <li><a href="/system-requirements/">System Requirements</a></li>
+          <li><a href="/achievements/">Achievements</a></li>
+          <li><a href="/troubleshooting">Troubleshooting</a></li>
+          <li><a href="/demo">Demo</a></li>
+          <li><a href="/games-like-dressmaker">Games Like Dressmaker</a></li>
+          <li><a href="/official-links">Official Links</a></li>
+        </ul>
+      </nav>
+      <nav class="sf-col" aria-label="Region guides">
+        <p class="sf-h">Region Guides</p>
+        <ul>
+          <li><a href="/ru/download/">Русский</a></li>
+          <li><a href="/tr/download/">Türkçe</a></li>
+          <li><a href="/es/download/">Español</a></li>
+          <li><a href="/pt-br/download/">Português</a></li>
+        </ul>
+      </nav>
     </div>
-  </footer>
+    <div class="sf-bottom">
+      <p>&copy; 2026 DressmakerGame.com</p>
+      <p><a href="/privacy">Privacy</a> <span aria-hidden="true">&middot;</span> <a href="/terms">Terms</a></p>
+    </div>
+  </div>
+</footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();

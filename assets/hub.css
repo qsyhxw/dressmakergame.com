@@ -60,8 +60,9 @@ body.home-hub #guides a h3 { font-size: 1.05rem; }
 
 /* 状态条：深木色窄带 */
 body.home-hub .hub-band {
-  background: var(--hub-deep);
-  color: var(--hub-linen);
+  background: var(--hub-paper);
+  color: var(--hub-deep);
+  border-bottom: 2px solid var(--hub-line);
   width: 100%;
 }
 body.home-hub .hub-band-inner {
@@ -80,7 +81,8 @@ body.home-hub .hub-band-inner li + li::before {
   margin-right: 1.1rem;
   opacity: 0.6;
 }
-body.home-hub .hub-band-inner li span { color: var(--hub-paper); }
+body.home-hub .hub-band-inner li { color: var(--hub-deep); font-weight: 600; }
+body.home-hub .hub-band-inner li + li::before { color: var(--hub-accent); }
 
 /* 首屏按钮：主按钮用加深铜橙（白字 5.8:1） */
 body.home-hub #top a.bg-appleBlue,
