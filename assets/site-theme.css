@@ -1,0 +1,155 @@
+/* 全站统一主题（sheji 整站统一，2026-12-05）
+   颜色只取自游戏截图：深木 / 木棕 / 布纹米色 / 亚麻灰 / 铜橙 / 粉布红。
+   加载顺序：site-nav.css → site-theme.css → （首页）hub.css。
+   不改广告容器（.adsbygoogle、Adsterra 容器）的结构与显示。 */
+
+@font-face {
+  font-family: "Lora Hub";
+  src: url("/assets/fonts/lora-latin-wght.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --hub-deep: #3b291e;
+  --hub-wood: #64472c;
+  --hub-line: #785b3a;
+  --hub-paper: #ebd1ae;
+  --hub-linen: #eae1d6;
+  --hub-accent: #8a5a36;
+  --hub-rose: #a1656d;
+  --hub-muted: #6b5a48;
+  --hub-ink: #3b291e;
+  --hub-serif: "Lora Hub", Georgia, "Times New Roman", serif;
+}
+
+/* 页面底色与正文 */
+html, body {
+  background: var(--hub-linen);
+}
+body {
+  color: var(--hub-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body.bg-appleBg,
+body.apple-gradient { background: var(--hub-linen) !important; }
+
+/* 标题：全站衬线 */
+h1, h2, h3, h4 {
+  font-family: var(--hub-serif);
+  color: var(--hub-ink);
+  letter-spacing: 0;
+}
+h1 { line-height: 1.15; }
+main h2 { border-bottom: 0; }
+
+/* 链接与文字颜色 */
+main a, article a, .prose a {
+  color: var(--hub-accent);
+  text-decoration-color: rgba(138, 90, 54, 0.45);
+}
+main a:hover, article a:hover, .prose a:hover { color: var(--hub-deep); }
+[class*="text-black/"] { color: var(--hub-muted) !important; }
+[class*="text-appleBlue"], [class*="text-blue-"], [class*="text-sky-"] {
+  color: var(--hub-accent) !important;
+}
+[class*="text-gray-"], [class*="text-slate-"] { color: var(--hub-muted) !important; }
+
+/* 卡片、文章容器：纸张底 + 木棕描边（替代白色浮起卡片） */
+.bg-white, .bg-appleCard {
+  background: var(--hub-paper) !important;
+  border: 2px solid var(--hub-line) !important;
+  border-radius: 10px !important;
+}
+.shadow-soft, .shadow-lg, .shadow-md, .shadow-sm { box-shadow: none !important; }
+
+/* 提示框（原蓝色、黄色等）统一为亚麻底 + 木棕描边 */
+.bg-blue-50, .bg-sky-50, .bg-indigo-50, .bg-yellow-50, .bg-amber-50,
+.bg-green-50, .bg-emerald-50, .bg-red-50, .bg-rose-50, .bg-gray-50, .bg-slate-50 {
+  background: var(--hub-linen) !important;
+  border: 2px solid var(--hub-line) !important;
+  border-radius: 10px;
+}
+.border-blue-200, .border-yellow-200, .border-amber-200, .border-green-200,
+.border-red-200, .border-gray-200, .border-slate-200 {
+  border-color: var(--hub-line) !important;
+}
+
+/* 主按钮：加深铜橙（白字 5.8:1） */
+.bg-appleBlue, .bg-blue-600, .bg-blue-500 {
+  background: var(--hub-accent) !important;
+  color: #ffffff !important;
+  border: 2px solid var(--hub-accent) !important;
+  border-radius: 10px !important;
+}
+.hover\:bg-black\/5:hover { background: var(--hub-linen) !important; }
+
+/* 面包屑 */
+nav[aria-label="Breadcrumb"] a, .crumbs a { color: var(--hub-muted) !important; }
+
+/* 表格 */
+table { border-color: var(--hub-line); }
+th, thead { background: var(--hub-paper); color: var(--hub-ink); }
+td, th { border-color: rgba(120, 91, 58, 0.35); }
+
+/* 代码与行内标记 */
+code, kbd, pre { background: var(--hub-linen); color: var(--hub-deep); border-radius: 6px; }
+mark { background: var(--hub-paper); color: var(--hub-deep); }
+
+/* details */
+details summary { color: var(--hub-ink); }
+details[open] { background: var(--hub-paper) !important; }
+
+/* 头部：纸张色 + 木棕底线，和首页状态条衔接 */
+.site-header {
+  background: var(--hub-paper) !important;
+  border-bottom: 2px solid var(--hub-line) !important;
+  color: var(--hub-deep);
+  backdrop-filter: none;
+}
+.site-header .site-brand {
+  font-family: var(--hub-serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--hub-deep);
+  letter-spacing: 0.01em;
+}
+.site-header .site-nav a {
+  color: var(--hub-deep);
+  font-weight: 600;
+}
+.site-header .site-nav a:hover { color: var(--hub-accent); text-decoration: none; }
+.site-header summary { color: var(--hub-deep); font-weight: 600; }
+.site-header .site-nav-small {
+  background: var(--hub-linen) !important;
+  border: 2px solid var(--hub-line) !important;
+}
+.site-header .site-nav-small a { color: var(--hub-deep); }
+
+/* 页脚：深木底（所有页面统一，包括首页） */
+footer.border-t {
+  background: var(--hub-deep) !important;
+  border-top: 2px solid var(--hub-line) !important;
+  color: var(--hub-linen);
+}
+footer.border-t [class*="text-black/"],
+footer.border-t .text-black\/60,
+footer.border-t .text-black\/80 { color: var(--hub-linen) !important; }
+footer.border-t a,
+footer.border-t [class*="text-appleBlue"],
+footer.border-t [class*="hover:text-appleBlue"] { color: var(--hub-paper) !important; text-decoration: none; }
+footer.border-t a:hover { color: #ffffff; text-decoration: underline; }
+footer.border-t .bg-black\/5 {
+  background: #4b3626 !important;
+  border: 2px solid var(--hub-line) !important;
+}
+footer.border-t > div > div { line-height: 1.7; }
+footer.border-t > div > div > div:first-child { line-height: 1.8; }
+
+/* 手机：收窄字号与间距 */
+@media (max-width: 600px) {
+  h1 { font-size: 1.85rem !important; }
+  .site-header .site-brand { font-size: 18px; }
+  footer.border-t .bg-black\/5 { width: 100%; }
+}
