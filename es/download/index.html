@@ -103,7 +103,7 @@
   </script>
 
   <link rel="stylesheet" href="/assets/site-nav.css?v=20261015">
-  <link rel="stylesheet" href="/assets/site-theme.css?v=20261205">
+  <link rel="stylesheet" href="/assets/site-theme-v3.css">
 <!-- Adsterra Native Banner: original dashboard code, direct integration -->
   <script defer src="https://stats.megabonk.org/script.js" data-website-id="70babeba-7de2-44a5-a72a-a0d9ac469573"></script>
 </head>
@@ -219,11 +219,30 @@
     </article>
   </main>
 
-  <footer class="border-t border-black/10 mt-10">
-    <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-black/60 text-center sm:text-left">
-      © <span id="year"></span> DressmakerGame.com • <a class="underline hover:text-appleBlue" href="/privacy">Privacy</a> • <a class="underline hover:text-appleBlue" href="/terms">Terms</a>
+  <footer class="site-footer border-t">
+  <div class="sf-wrap">
+    <div class="sf-grid sf-two">
+      <div class="sf-brand">
+        <p class="sf-name">Dressmaker</p>
+        <p class="sf-desc">Guía de fans no oficial de Dressmaker: cómo jugar, costura, corte, controles y el lanzamiento en Steam.</p>
+        <p class="sf-note">No está afiliado a Free Lives ni a itch.io. Todos los derechos de Dressmaker pertenecen a sus creadores.</p>
+      </div>
+      <nav class="sf-col" aria-label="Languages">
+        <p class="sf-h">Otros idiomas</p>
+        <ul>
+          <li><a href="/ru/download/">Русский</a></li>
+          <li><a href="/tr/download/">Türkçe</a></li>
+          <li><a href="/es/download/">Español</a></li>
+          <li><a href="/pt-br/download/">Português</a></li>
+        </ul>
+      </nav>
     </div>
-  </footer>
+    <div class="sf-bottom">
+      <p>&copy; 2026 DressmakerGame.com</p>
+      <p><a href="/privacy">Privacidad</a> <span aria-hidden="true">&middot;</span> <a href="/terms">Términos</a></p>
+    </div>
+  </div>
+</footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
