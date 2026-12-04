@@ -164,14 +164,21 @@
   <header class="site-header"><div class="site-header-inner"><a class="site-brand" href="/" aria-label="Dressmaker Game home">Dressmaker</a><nav class="site-nav" aria-label="Primary"><div class="site-nav-wide"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a></div><details class="site-menu"><summary>Guides &amp; downloads</summary><div class="site-nav-small"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a><a href="/official-links">Official links</a></div></details></nav></div></header>
 
   <main id="main">
-    <!-- Hero -->
-    <section id="top" class="mx-auto max-w-6xl px-4 pt-12 sm:pt-16 pb-8">
+    <!-- 首屏：状态行、任务入口、数据预览（08 F9） -->
+    <section id="top" class="mx-auto max-w-6xl px-4 pt-6 sm:pt-14 pb-4">
       <div class="grid md:grid-cols-2 gap-8 items-center">
         <div>
           <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">
             Dressmaker Game: Free Prototype & Steam Release Date
           </h1>
-          <p class="mt-4 text-lg text-black/70">
+          <ul class="mt-4 flex flex-wrap gap-2 text-sm" aria-label="Game status">
+            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Steam · Windows / macOS</li>
+            <li class="rounded-full bg-white border border-black/10 px-3 py-1">US$14.99 base price</li>
+            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Prototype 0.5.5 · name-your-price</li>
+            <li class="rounded-full bg-white border border-black/10 px-3 py-1">Checked October 15, 2026</li>
+            <li class="rounded-full bg-appleText text-white px-3 py-1">Unofficial fan guide</li>
+          </ul>
+          <p class="mt-4 text-base sm:text-lg text-black/70">
             Dressmaker is a cozy dressmaking game about choosing fabric, cutting patterns, and sewing garments for customers. The complete game released on Steam on September 21, 2026 and is available to buy now. The separate Prototype 0.5.5 remains name-your-price on itch.io as a smaller sample of the core loop.
           </p>
 
@@ -186,8 +193,7 @@
           <p class="mt-3 text-sm text-black/50">Full release: available now on Windows/macOS • Prototype 0.5.5: Windows/macOS/Linux</p>
         </div>
 
-        <!-- 右侧大图 -->
-        <figure class="rounded-3xl overflow-hidden shadow-soft border border-black/5">
+        <figure class="hidden md:block rounded-3xl overflow-hidden shadow-soft border border-black/5">
           <div class="aspect-[16/9] sm:aspect-[4/3] lg:aspect-[16/9]">
             <img
               src="/images/official/dressmaker-pattern-cutting-grain.webp"
@@ -199,39 +205,142 @@
           <figcaption class="px-4 py-3 text-sm text-black/60">Official full-version screenshot from the Free Lives Dressmaker press kit.</figcaption>
         </figure>
       </div>
+    </section>
 
-      <!-- 新增：首屏价值主张卡片 -->
-      <div class="mt-10 grid sm:grid-cols-3 gap-4">
-        <div class="bg-white/50 backdrop-blur rounded-xl p-5 shadow-soft">
-          <div class="text-3xl mb-2">📚</div>
-          <div class="font-semibold text-appleBlue mb-1">Complete Guides</div>
-          <p class="text-sm text-black/70">Step-by-step tutorials for cutting, sewing, and scoring 100% quality</p>
+    <!-- 任务入口：只放已上线页面；缩略图为站内真实游戏图（NEEDS_ICON 见 PAGE_ROADMAP） -->
+    <section id="guides" class="mx-auto max-w-6xl px-4 py-8">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-5">Start here</h2>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <a href="/download/" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/screenshots/dressmaker-screenshot-04.png" alt="" width="794" height="445" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Download Guide</h3>
+            <p class="mt-1 text-sm text-black/70">Install on Windows, Mac or Linux and fix common errors.</p>
+          </div>
+        </a>
+        <a href="/how-to-play" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/official/dressmaker-drafting-sketchbook.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">How to Play</h3>
+            <p class="mt-1 text-sm text-black/70">Beginner walkthrough from sketch to customer delivery.</p>
+          </div>
+        </a>
+        <a href="/sewing-tips" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/official/dressmaker-sewing-machine.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Sewing Mastery</h3>
+            <p class="mt-1 text-sm text-black/70">Released-game controls and labeled Prototype 0.5.5 techniques.</p>
+          </div>
+        </a>
+        <a href="/customer-guide" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/official/dressmaker-customer-prudence.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Customer Preferences</h3>
+            <p class="mt-1 text-sm text-black/70">Commission loop, requests, and prototype scoring archive.</p>
+          </div>
+        </a>
+        <a href="/cutting-guide" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/official/dressmaker-pattern-cutting-grain.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Cutting Guide</h3>
+            <p class="mt-1 text-sm text-black/70">Place pattern pieces along the grain to save fabric.</p>
+          </div>
+        </a>
+        <a href="/lace-trim-piping-guide/" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/official/dressmaker-trim-example.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Lace, Trim & Piping</h3>
+            <p class="mt-1 text-sm text-black/70">Choose, place and edit trims on a garment.</p>
+          </div>
+        </a>
+        <a href="/controls/" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/screenshots/dressmaker-screenshot-02.png" alt="" width="794" height="443" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Controls</h3>
+            <p class="mt-1 text-sm text-black/70">Current zoom, pan and selection inputs after Build 443.</p>
+          </div>
+        </a>
+        <a href="/troubleshooting" class="group block bg-white rounded-2xl overflow-hidden shadow-soft hover:shadow-lg transition">
+          <img src="/images/screenshots/dressmaker-screenshot-06.png" alt="" width="794" height="443" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold group-hover:text-appleBlue transition">Troubleshooting</h3>
+            <p class="mt-1 text-sm text-black/70">Installation errors, lace bugs and performance issues.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 数据预览：当前最重要的几项 -->
+    <section id="data" class="mx-auto max-w-6xl px-4 py-6">
+      <dl class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-center">
+        <div class="bg-white rounded-2xl p-4 shadow-soft"><dt class="text-xs text-black/60">Latest patch</dt><dd class="mt-1 font-semibold">Build 443 · Oct 14</dd></div>
+        <div class="bg-white rounded-2xl p-4 shadow-soft"><dt class="text-xs text-black/60">Steam US base price</dt><dd class="mt-1 font-semibold">US$14.99</dd></div>
+        <div class="bg-white rounded-2xl p-4 shadow-soft"><dt class="text-xs text-black/60">Steam achievements</dt><dd class="mt-1 font-semibold">32 names</dd></div>
+        <div class="bg-white rounded-2xl p-4 shadow-soft"><dt class="text-xs text-black/60">Full game RAM minimum</dt><dd class="mt-1 font-semibold">8 GB</dd></div>
+      </dl>
+    </section>
+
+    <!-- 最新更新 -->
+    <section id="current-patch" class="mx-auto max-w-6xl px-4 py-8">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-5">Latest updates</h2>
+      <ol class="space-y-3">
+        <li class="bg-white rounded-2xl p-5 shadow-soft">
+          <p class="text-xs text-black/50">October 14, 2026 · Build 443</p>
+          <p class="mt-1 font-semibold">Continuing a dress after Build 443?</p>
+          <p class="mt-1 text-sm text-black/70">The patch changes familiar controls. Start with the <a href="/controls/#build-443-controls" class="text-appleBlue underline">current zoom and pan inputs</a>, then check <a href="/lace-trim-piping-guide/#edit-trim" class="text-appleBlue underline">trim selection</a> and <a href="/customer-guide#build-443-requirements" class="text-appleBlue underline">commission indicators</a>. The <a href="/patch-notes#build-443" class="text-appleBlue underline">patch task checklist</a> lists the affected stages.</p>
+          <p class="mt-2 text-xs text-black/50">Developer-reported changes, checked October 15; not site-tested. Source: Steam Community</p>
+        </li>
+        <li class="bg-white rounded-2xl p-5 shadow-soft">
+          <p class="text-xs text-black/50">Checked October 15, 2026 · Steam</p>
+          <p class="mt-1 font-semibold">Dressmaker is out now on Steam</p>
+          <p class="mt-1 text-sm text-black/70">The US base price is $14.99. The 10% launch discount ended after September 28; regional prices vary. See the <a href="/steam-release-date" class="text-appleBlue underline">release page</a>.</p>
+        </li>
+        <li class="bg-white rounded-2xl p-5 shadow-soft">
+          <p class="text-xs text-black/50">Checked October 29, 2026 · Mobile</p>
+          <p class="mt-1 font-semibold">Mobile ports are planned, not released</p>
+          <p class="mt-1 text-sm text-black/70">No Android or iOS date or official app download is listed. See <a href="/download/mobile" class="text-appleBlue underline">Android/iOS availability</a>.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 按主题的完整入口（覆盖全部已上线页面，不重复任务入口） -->
+    <section id="popular-faqs" class="mx-auto max-w-6xl px-4 py-10">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">Browse by topic</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold text-lg">Buy & install</h3>
+          <p class="mt-1 text-sm text-black/70">Store details, requirements and official sources.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="/steam-release-date" class="text-appleBlue underline">Steam Release Date</a></li>
+            <li><a href="/system-requirements/" class="text-appleBlue underline">System Requirements</a></li>
+            <li><a href="/itch-io" class="text-appleBlue underline">Official itch.io Download</a></li>
+            <li><a href="/official-links" class="text-appleBlue underline">Official Links & Platforms</a></li>
+          </ul>
         </div>
-        <div class="bg-white/50 backdrop-blur rounded-xl p-5 shadow-soft">
-          <div class="text-3xl mb-2">🎨</div>
-          <div class="font-semibold text-appleBlue mb-1">Design Inspiration</div>
-          <p class="text-sm text-black/70">Customer preferences, fabric combos, and player showcase gallery</p>
+        <div class="bg-white rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold text-lg">Try it first</h3>
+          <p class="mt-1 text-sm text-black/70">Prototype details and ways to try it on other devices.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="/demo" class="text-appleBlue underline">Free prototype demo details</a></li>
+            <li><a href="/play-online" class="text-appleBlue underline">Play Online (Browser)</a></li>
+            <li><a href="/download/mobile" class="text-appleBlue underline">Mobile APK & Android Guide</a></li>
+            <li><a href="/review" class="text-appleBlue underline">Game Review & Playtime</a></li>
+          </ul>
         </div>
-        <div class="bg-white/50 backdrop-blur rounded-xl p-5 shadow-soft">
-          <div class="text-3xl mb-2">🔧</div>
-          <div class="font-semibold text-appleBlue mb-1">Troubleshooting</div>
-          <p class="text-sm text-black/70">Fix Mac warnings, lace bugs, and sewing machine issues</p>
+        <div class="bg-white rounded-2xl p-6 shadow-soft">
+          <h3 class="font-semibold text-lg">Updates & more</h3>
+          <p class="mt-1 text-sm text-black/70">Patch history, achievements, mods and similar games.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="/patch-notes" class="text-appleBlue underline">Patch Notes</a></li>
+            <li><a href="/achievements/" class="text-appleBlue underline">Achievements</a></li>
+            <li><a href="/dressmaker-mods-cheats-guide" class="text-appleBlue underline">Mods & cheats guide</a></li>
+            <li><a href="/games-like-dressmaker" class="text-appleBlue underline">Games Like Dressmaker</a></li>
+          </ul>
         </div>
       </div>
-    </section><section id="current-patch" class="mx-auto max-w-5xl px-4 py-6"><div class="rounded-2xl bg-white border border-black/10 p-6"><h2 class="text-2xl font-bold mb-3">Continuing a Dress After Build 443?</h2><p class="text-black/75 leading-relaxed">The October 14 patch changes familiar controls. Start with the <a href="/controls/#build-443-controls" class="text-appleBlue underline">current zoom and pan inputs</a>, then check <a href="/lace-trim-piping-guide/#edit-trim" class="text-appleBlue underline">trim selection</a> and <a href="/customer-guide#build-443-requirements" class="text-appleBlue underline">commission indicators</a> before reworking a dress. See the <a href="/patch-notes#build-443" class="text-appleBlue underline">patch task checklist</a> for the affected stages.</p><p class="mt-3 text-sm text-black/60">Developer-reported changes, checked October 15; not site-tested. Source: Steam Community</p></div></section>
+    </section>
 
-    <!-- What's New Banner -->
-    <div class="mx-auto max-w-6xl px-4 mb-8">
-      <div class="bg-gradient-to-r from-blue-50 to-purple-50 border border-blue-200 rounded-2xl p-4 flex items-start gap-4">
-        <span class="text-2xl flex-shrink-0">🎉</span>
-        <div class="flex-1 min-w-0">
-          <p class="font-semibold text-appleText">Dressmaker is out now on Steam</p>
-          <p class="text-sm text-black/70 mt-1">The US base price is $14.99. The 10% launch discount ended after September 28; regional prices vary. See the current check and sourced history on our <a href="/steam-release-date" class="text-appleBlue underline">release page</a>.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- About -->
+    <!-- 游戏简介 -->
     <section id="about" class="mx-auto max-w-5xl px-4 py-10">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">About the Game</h2>
       <p class="mt-4 text-black/80">
@@ -244,131 +353,11 @@
       </div>
     </section>
 
-
-
-    <!-- Guides & Resources (新增) -->
-    <section id="guides" class="mx-auto max-w-6xl px-4 py-10">
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">Guides & Resources</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-        <a href="/download/" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">⬇️</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Download Guide</h3>
-          <p class="mt-2 text-sm text-black/70">How to install on Windows, Mac, Linux + fix common errors</p>
-
-
-
-
-        </a>
-
-        <a href="/how-to-play" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🎮</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">How to Play</h3>
-          <p class="mt-2 text-sm text-black/70">Complete beginner's guide from sketch to customer delivery</p>
-        </a>
-
-        <a href="/sewing-tips" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🪡</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Sewing Mastery</h3>
-          <p class="mt-2 text-sm text-black/70">Released-game controls plus clearly labeled Prototype 0.5.5 techniques</p>
-        </a>
-
-        <a href="/customer-guide" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">👗</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Customer Preferences</h3>
-          <p class="mt-2 text-sm text-black/70">Confirmed full-game commission loop and prototype scoring archive</p>
-        </a>
-
-        <a href="/achievements/" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🏆</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Achievements</h3>
-          <p class="mt-2 text-sm text-black/70">All 32 Steam names, public criteria, and spoiler-aware hidden labels</p>
-        </a>
-
-        <a href="/troubleshooting" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🔧</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Troubleshooting</h3>
-          <p class="mt-2 text-sm text-black/70">Fix installation errors, lace bugs, and performance issues</p>
-        </a>
-
-        <a href="/patch-notes" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">📝</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Patch Notes</h3>
-          <p class="mt-2 text-sm text-black/70">Version history from 0.1 to current (regularly updated)</p>
-        </a>
-
-      </div>
-    </section>
-
-
-<!-- Popular FAQs & Features (新增 5 个增量页面入口) -->
-    <section id="popular-faqs" class="mx-auto max-w-6xl px-4 py-10 bg-black/5 rounded-3xl mb-10">
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">Trending Guides & Hot Topics</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-
-        <a href="/steam-release-date" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">📅</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Steam Release Date</h3>
-          <p class="mt-2 text-sm text-black/70">Global September 21 date, local-time difference, price, and live Steam status</p>
-        </a>
-
-        <a href="/system-requirements/" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">💻</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">System Requirements</h3>
-          <p class="mt-2 text-sm text-black/70">Confirmed full-release PC/Mac requirements and separate prototype notes</p>
-        </a>
-
-        <a href="/itch-io" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🟣</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Official itch.io Download</h3>
-          <p class="mt-2 text-sm text-black/70">Verified prototype files, safe download steps, and platform notes</p>
-        </a>
-
-        <a href="/demo" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🎮</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Free prototype demo details</h3>
-          <p class="mt-2 text-sm text-black/70">What Prototype 0.5.5 includes and how to try it safely</p>
-        </a>
-
-        <a href="/games-like-dressmaker" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🏅</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Games Like Dressmaker</h3>
-          <p class="mt-2 text-sm text-black/70">Top 10 tailoring and fashion simulation game alternatives</p>
-        </a>
-
-        <a href="/play-online" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🌐</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Play Online (Browser)</h3>
-          <p class="mt-2 text-sm text-black/70">Can you play without downloading? Browser alternatives</p>
-        </a>
-
-        <a href="/download/mobile" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">📱</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Mobile APK & Android Guide</h3>
-          <p class="mt-2 text-sm text-black/70">Official mobile status, avoiding scams, and Steam Link tips</p>
-        </a>
-
-        <a href="/official-links" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">🔗</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Official Links & Platforms</h3>
-          <p class="mt-2 text-sm text-black/70">Verified itch.io, Steam, Discord, and safe social channels</p>
-        </a>
-
-        <a href="/review" class="group block bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-          <div class="text-3xl mb-3">⭐</div>
-          <h3 class="font-semibold text-lg group-hover:text-appleBlue transition">Game Review & Playtime</h3>
-          <p class="mt-2 text-sm text-black/70">Is the 2-hour cozy prototype worth downloading? Pros & Cons</p>
-        </a>
-      </div>
-    </section>
-
-    <!-- Features -->
-
+    <!-- 核心特色 -->
     <section id="features" class="mx-auto max-w-5xl px-4 py-10">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Key Features</h2>
       <ul class="mt-4 list-disc pl-6 space-y-2 prose-ul">
-        <li><strong>Create with purpose:</strong> Choose dress designs, mix fabrics, and add tasteful accessories.</li>
-        <li><strong>Smart cutting:</strong> Place patterns efficiently to save material—just like in a real studio.</li>
+        <li><strong>Real pattern cutting:</strong> Choose dress designs, mix fabrics, and place patterns efficiently to save material, just like in a real studio.</li>
         <li><strong>Satisfy (or sabotage!) customers:</strong> Meet requests… or have a little mischievous fun.</li>
         <li><strong>Relaxing flow:</strong> A cozy pacing that rewards focus, creativity, and clean stitches.</li>
         <li><strong>Two clearly separated editions:</strong> try Prototype 0.5.5 on itch.io or check the complete commercial release on Steam.</li>
@@ -380,26 +369,10 @@
       </div>
     </section>
 
-    <!-- Why Play -->
-    <section id="why" class="mx-auto max-w-5xl px-4 py-8">
-      <h2 class="text-2xl sm:text-3xl font-bold">Why Play Dressmaker</h2>
-      <ul class="mt-4 grid sm:grid-cols-3 gap-4">
-        <li class="bg-white rounded-2xl p-4 shadow-soft">✂️ Real pattern cutting</li>
-        <li class="bg-white rounded-2xl p-4 shadow-soft">🧵 Relaxing cozy flow</li>
-        <li class="bg-white rounded-2xl p-4 shadow-soft">🎨 Creative fabric mixing</li>
-      </ul>
-    </section>
-
-
-
-    <!-- Screenshots（带 Lightbox） -->
+    <!-- 截图（带 Lightbox，脚本依赖 data-lightbox） -->
     <section id="screenshots" class="mx-auto max-w-6xl px-4 py-10">
-
-
-
-
       <h2 class="text-2xl sm:text-3xl font-bold">Screenshots</h2>
-      <div class="mt-4 grid sm:grid-cols-3 gap-4">
+      <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
         <figure class="bg-white rounded-2xl shadow-soft border border-black/5 overflow-hidden">
           <a href="/images/screenshots/dressmaker-screenshot-01.png" data-lightbox data-index="0" class="block">
             <div class="aspect-[16/9]">
@@ -451,15 +424,12 @@
       </div>
     </section>
 
-
-<!-- Platforms & Status (扩展系统要求) -->
+    <!-- 平台与系统要求 -->
     <section id="platforms" class="mx-auto max-w-5xl px-4 py-10">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">Platforms & System Requirements</h2>
       <div class="grid sm:grid-cols-2 gap-6">
-
-        <!-- Availability -->
         <div class="rounded-2xl bg-appleCard shadow-soft p-6">
-          <h3 class="font-semibold text-lg mb-3">📦 Availability</h3>
+          <h3 class="font-semibold text-lg mb-3">Availability</h3>
           <ul class="space-y-2 text-sm text-black/80">
             <li><strong>Full release:</strong> Windows • macOS on Steam</li>
             <li><strong>Prototype:</strong> Windows • macOS • Linux on itch.io</li>
@@ -467,26 +437,20 @@
             <li><strong>Game Mode:</strong> Single-player</li>
           </ul>
         </div>
-
-        <!-- System Requirements -->
         <div class="rounded-2xl bg-appleCard shadow-soft p-6">
-          <h3 class="font-semibold text-lg mb-3">⚙️ Full Steam Game Minimums</h3>
+          <h3 class="font-semibold text-lg mb-3">Full Steam Game Minimums</h3>
 <ul class="space-y-2 text-sm text-black/80"><li><strong>Windows:</strong> Windows 10+, Intel Core i5 or AMD Ryzen, Intel UHD 630 or better, DirectX 11.</li><li><strong>Mac:</strong> Apple M1.</li><li><strong>RAM:</strong> 8 GB on both platforms.</li><li><strong>Storage:</strong> Windows 2 GB; Mac 1 GB.</li></ul><p class="text-xs text-black/60 mt-3">Steam listing checked October 15, 2026. These are full-game minimums, separate from the smaller prototype. <a href="/system-requirements/" class="text-appleBlue underline">Compare requirements by version</a>. Source: Steam</p>
         </div>
-
-        <!-- Credits -->
         <div class="rounded-2xl bg-appleCard shadow-soft p-6">
-          <h3 class="font-semibold text-lg mb-3">👥 Credits</h3>
+          <h3 class="font-semibold text-lg mb-3">Credits</h3>
           <ul class="space-y-2 text-sm text-black/80">
             <li><strong>Full game developer:</strong> <span class="font-medium">Cozy Lives</span></li>
             <li><strong>Publisher:</strong> <span class="font-medium">Free Lives</span></li>
             <li><strong>Prototype credits:</strong> elyaradine, sarandipityx, and raithza</li>
           </ul>
         </div>
-
-        <!-- Release Information -->
         <div class="rounded-2xl bg-appleCard shadow-soft p-6">
-          <h3 class="font-semibold text-lg mb-3">🚀 Release Information</h3>
+          <h3 class="font-semibold text-lg mb-3">Release Information</h3>
           <ul class="space-y-2 text-sm text-black/80">
             <li><strong>itch.io Prototype:</strong> Current public build 0.5.5</li>
             <li><strong>Steam Version:</strong> Complete commercial release</li>
@@ -495,7 +459,6 @@
             <li>Check the live Steam store</li>
           </ul>
         </div>
-
       </div>
       <div class="mt-8 flex justify-center">
         <a href="/download/" class="inline-flex items-center justify-center rounded-2xl bg-white border border-black/10 px-6 py-3 font-medium text-appleBlue hover:bg-black/5 transition shadow-soft">
@@ -506,71 +469,54 @@
         <strong class="text-appleText">Official sources:</strong>
         Steam store,
         Steam announcements, and
-        <a href="https://freelives.net/dressmaker-presskit/" target="_blank" rel="noopener" aria-label="Free Lives Dressmaker press kit, opens in a new tab" class="text-appleBlue underline">Free Lives press kit ↗</a>.
+        Free Lives press kit (freelives.net, dressmaker-presskit).
       </div>
     </section>
 
-
-
-    <!-- FAQ (扩展) -->
+    <!-- FAQ：问题与原页一致 -->
     <section id="faq" class="mx-auto max-w-5xl px-4 py-10">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-6">FAQ</h2>
       <div class="space-y-3">
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Is Dressmaker free?</summary>
           <p class="mt-2 text-sm text-black/75">The itch.io prototype is name-your-price, including a free download. The separate complete Steam game is paid; check the store for your regional price.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Which platforms are supported?</summary>
           <p class="mt-2 text-sm text-black/75">The full release is confirmed for Windows and macOS. The separate itch.io Prototype 0.5.5 has Windows, macOS, and Linux builds.</p>
-
-
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Will there be a full release?</summary>
           <p class="mt-2 text-sm text-black/75">Yes. Dressmaker released on Steam on September 21, 2026 globally and is available to buy now.</p>
-
-
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">How do I fix the Mac "malicious software" warning?</summary>
           <p class="mt-2 text-sm text-black/75">Go to System Settings → Privacy & Security → scroll down → click "Open Anyway". See our <a href="/troubleshooting" class="text-appleBlue underline">detailed Mac installation guide</a>.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">What's the difference between itch.io and Steam versions?</summary>
           <p class="mt-2 text-sm text-black/75">The itch.io download is the smaller, name-your-price Prototype 0.5.5. Steam is the separate complete commercial release with a larger town, campaign, and design library. <a href="/steam-release-date" class="text-appleBlue underline">See the sourced comparison</a>.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">How do I get 100% quality score when sewing?</summary>
           <p class="mt-2 text-sm text-black/75">Follow the dotted line precisely, slow down at corners, and align pattern pieces to the grain line (arrows pointing left/right). Full tutorial: <a href="/sewing-tips" class="text-appleBlue underline">Sewing Mastery Guide</a>.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Can I play offline?</summary>
           <p class="mt-2 text-sm text-black/75">Yes. Once downloaded, Dressmaker runs entirely offline with no internet connection required.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Is there a mobile version (Android/iOS)?</summary>
           <p class="mt-2 text-sm text-black/75">Mobile ports are planned, but no Android or iOS release date or official app download is listed. The complete game is available for Windows and macOS; the separate prototype also has a Linux build. <a href="/download/mobile" class="text-appleBlue underline">Check Android/iOS availability and download choices</a>. The developer announced the plans in the Steam launch announcement; checked October 29, 2026.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">How long is the prototype?</summary>
           <p class="mt-2 text-sm text-black/75">The prototype is a smaller slice with limited customers and dress patterns. For the full release, the official price announcement describes approximately 35 hours of story commissions, excluding off-the-rack dresses.</p>
         </details>
-
         <details class="rounded-2xl bg-white shadow-soft px-5 py-4">
           <summary class="cursor-pointer font-medium">Where can I get help or report bugs?</summary>
           <p class="mt-2 text-sm text-black/75">Join the official <a href="https://discord.gg/tBa93Rzgj5" target="_blank" rel="noopener" aria-label="Open the official Dressmaker Discord invite in a new tab" class="text-appleBlue underline">Discord community ↗</a> or check our <a href="/troubleshooting" class="text-appleBlue underline">troubleshooting guide</a>.</p>
         </details>
-
       </div>
       <div class="mt-8 flex justify-center">
         <a href="/troubleshooting" class="inline-flex items-center justify-center rounded-2xl bg-white border border-black/10 px-6 py-3 font-medium text-appleBlue hover:bg-black/5 transition shadow-soft">
@@ -579,25 +525,21 @@
       </div>
     </section>
 
-
-<!-- Download -->
+    <!-- 下载与支持 -->
     <section id="download" class="mx-auto max-w-3xl px-4 py-12">
       <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Download & Support</h2>
       <p class="mt-3 text-black/80">
         Get the prototype from itch.io below. If you like it, consider tipping the developers to support future updates.
       </p>
-
       <div class="itchio-embed mt-6 rounded-2xl bg-white shadow-soft p-4 border border-black/5">
         <iframe width="552" height="167" frameborder="0" loading="lazy" src="https://itch.io/embed/3743052">
           <a href="https://elyaradine.itch.io/dressmaker">Dressmaker by elyaradine, sarandipityx, raithza</a>
         </iframe>
       </div>
-
       <div class="mt-6 bg-blue-50 border border-blue-200 rounded-2xl p-4">
-        <p class="font-semibold text-sm mb-2">💡 New to Dressmaker?</p>
+        <p class="font-semibold text-sm mb-2">New to Dressmaker?</p>
         <p class="text-sm text-black/70">Check our <a href="/download/" class="text-appleBlue underline">complete download guide</a> for installation help, system requirements, and Mac troubleshooting.</p>
       </div>
-
       <p class="mt-6 text-xs text-black/50">
         Dressmaker © respective creators. This fan site is not affiliated with itch.io or Free Lives. All trademarks are property of their respective owners.
       </p>
@@ -607,7 +549,7 @@
   <!-- Lightbox -->
   <div id="lightbox"
        class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-    <button id="lb-close" aria-label="Close" class="absolute top-4 right-4 rounded-full bg-white/90 p-2 hover:bg-white shadow-soft">✕</button>
+    <button id="lb-close" aria-label="Close" class="absolute top-4 right-4 rounded-full bg-white/90 p-2 hover:bg-white shadow-soft"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <button id="lb-prev" aria-label="Previous" class="absolute left-4 top-1/2 -translate-y-1/2 rounded-full bg-white/90 p-3 hover:bg-white shadow-soft hidden sm:inline-flex">‹</button>
     <img id="lb-img" src="" alt="Screenshot" class="max-h-[90vh] max-w-[92vw] rounded-2xl shadow-soft border border-white/20 object-contain" />
     <button id="lb-next" aria-label="Next" class="absolute right-4 top-1/2 -translate-y-1/2 rounded-full bg-white/90 p-3 hover:bg-white shadow-soft hidden sm:inline-flex">›</button>
@@ -622,7 +564,7 @@
           <span class="mx-2">•</span><a class="hover:text-appleBlue" href="/terms">Terms</a>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-4 bg-black/5 px-4 py-2 rounded-2xl max-w-full">
-          <span class="font-medium text-black/80">🌍 Region Guides:</span>
+          <span class="font-medium text-black/80">Region Guides:</span>
           <a href="/ru/download/" class="hover:text-appleBlue font-medium">Русская инструкция по скачиванию</a>
           <a href="/tr/download/" class="hover:text-appleBlue font-medium">Türkçe</a>
           <a href="/es/download/" class="hover:text-appleBlue font-medium">Español</a>
