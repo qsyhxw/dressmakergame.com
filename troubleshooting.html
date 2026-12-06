@@ -143,7 +143,7 @@
     "url": "https://dressmakergame.com/troubleshooting",
     "inLanguage": "en",
     "datePublished": "2026-01-19",
-    "dateModified": "2026-09-28"
+    "dateModified": "2026-12-06"
   }
   </script>
 
@@ -200,6 +200,7 @@
       <div class="bg-white rounded-2xl shadow-soft p-6 border border-black/5">
         <h2 class="font-bold text-lg mb-3">📚 On This Page</h2>
         <ul class="grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="#december-save-and-hotfix" class="text-appleBlue hover:underline">→ Dec Update: Save Recovery, Bloom &amp; Hotfix 1</a></li>
           <li><a href="#mac-issues" class="text-appleBlue hover:underline">→ Mac Installation Issues</a></li>
           <li><a href="#windows-issues" class="text-appleBlue hover:underline">→ Windows Issues</a></li>
           <li><a href="#linux-issues" class="text-appleBlue hover:underline">→ Linux Issues</a></li>
@@ -213,6 +214,19 @@
 
     <!-- Main Content -->
     <article class="mx-auto max-w-5xl px-4 py-8 space-y-12">
+<section id="december-save-and-hotfix" class="bg-white rounded-2xl shadow-soft p-6 border border-black/5 mb-8">
+  <h2 class="text-2xl font-bold mb-4">December 2026 Update: Missing Mac Saves, Backups, Flashing Fabrics &amp; Pattern Unlocks</h2>
+  <ul class="list-disc pl-6 space-y-3 text-black/75">
+    <li><strong>New patterns will not unlock:</strong> Update Steam to <strong>December Update - Hotfix 1</strong> (released December 5, 2026), which specifically resolves the new-pattern unlock issue.</li>
+    <li><strong>Mac saves vanished after opening the game on November 30:</strong> Your files are still on disk. Copy (do not delete) all files from <code>~/Library/Application Support/com.Unity-Technologies.com.unity.template.urp-blank/</code> into <code>~/Library/Application Support/Cozy Lives/Dressmaker</code>, then relaunch. If Steam asks between Local and Cloud saves, choose <strong>Local</strong>. Mac Steam Cloud saves are temporarily disabled until a permanent fix ships.</li>
+    <li><strong>Back up saves before updating or modding:</strong> The December 5 update changes the save file format. Export in-game via <code>Ctrl+Shift+C</code> → Pause Menu → <strong>Export Save</strong>, or copy your files manually:
+      <br>Windows: <code>%USERPROFILE%\AppData\LocalLow\Cozy Lives\Dressmaker\player.json</code>
+      <br>Mac: <code>~/Library/Application Support/Cozy Lives/Dressmaker</code>
+    </li>
+    <li><strong>Flashing fabrics or bright pixels (light sensitivity):</strong> Disable <strong>Bloom</strong> in Settings (now off by default after the December 5 update). It only softens sequin sparkle without affecting gameplay. If you need the earlier live build, switch to the <code>semistable</code> branch in Steam Properties → Betas.</li>
+  </ul>
+</section>
+
 <section id="build-443-triage" class="bg-white rounded-2xl shadow-soft p-6 border border-black/5 mb-8"><h2 class="text-2xl font-bold mb-4">After the October 14 Patch: Changed Input or a Bug?</h2><p class="mt-3 leading-relaxed text-black/75">First confirm your installed build. On Build 443, compare a zoom problem with the <a href="/controls/#build-443-controls" class="text-appleBlue underline">new camera inputs</a> and a trim-selection problem with the <a href="/lace-trim-piping-guide/#edit-trim" class="text-appleBlue underline">current trim workflow</a>. Old inputs can fail without proving your save is damaged.</p><p class="mt-3 leading-relaxed text-black/75">For an existing dress, inspect trim fit and the current colour/fabric indicators before recutting. For a missing Gift button, check <a href="/off-the-rack-guide/#manage-off-rack" class="text-appleBlue underline">the later gifting unlock</a> before attempting any reset.</p><p class="mt-3 leading-relaxed text-black/75">If the game will not launch and you use a loader or translation patch, record both versions and check the <a href="/dressmaker-mods-cheats-guide#patch-compatibility" class="text-appleBlue underline">mod compatibility checklist</a>. A working older package does not establish compatibility after a game update. Report whether the failure also occurs with the author’s documented unmodified setup.</p><p class="mt-3 leading-relaxed text-black/75">The developer reports performance improvements but acknowledges continuing crashes. No single fix is established here. Preserve your saves, record platform, build, error and last action, then use the <a href="#reporting" class="text-appleBlue underline">report checklist</a>. Do not delete a save or begin a new game as a diagnostic shortcut.</p></section>
 
 
