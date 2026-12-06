@@ -1,0 +1,27 @@
+{
+  "site": "dressmakergame.com",
+  "label": "auto-sentinel",
+  "sources": [
+    {
+      "id": "steam-news",
+      "name": "Dressmaker Steam 官方公告",
+      "type": "steam_news",
+      "appid": 4019220,
+      "count": 10,
+      "affected": [
+        "/patch-notes (版本公告索引)",
+        "/controls/ (相机/输入与手柄)",
+        "/troubleshooting (更新后故障/存档/闪退)",
+        "/lace-trim-piping-guide/ (饰边与裁剪交互)",
+        "/customer-guide (委托配色/面料权重)",
+        "/cutting-guide (裁剪操作与动画)",
+        "/off-the-rack-guide/ (自由设计/卖出/删除/送礼)",
+        "/dressmaker-mods-cheats-guide (Mod 兼容性边界)",
+        "/how-to-play (自动存档与基础流程)",
+        "/console-release/ (Switch/移动端移植计划)",
+        "/ru/download/ (官方语言与翻译包状态)",
+        "/ (首页当前版本与配置要求)"
+      ]
+    }
+  ]
+}

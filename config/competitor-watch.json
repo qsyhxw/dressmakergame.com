@@ -1,0 +1,18 @@
+{
+  "site": "dressmakergame.com",
+  "label": "competitor-watch",
+  "own_sitemap": "https://dressmakergame.com/sitemap.xml",
+  "max_urls_per_site": 4000,
+  "competitors": [
+    {
+      "name": "dressmakerwiki.site",
+      "sitemap": "https://dressmakerwiki.site/sitemap.xml",
+      "include": "/"
+    },
+    {
+      "name": "howtovideogame.com",
+      "sitemap": "https://howtovideogame.com/sitemap_index.xml",
+      "include": "/dressmaker"
+    }
+  ]
+}
