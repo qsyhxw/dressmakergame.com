@@ -1,0 +1,172 @@
+{
+  "game": "Vortella's Dress Up",
+  "developer": "Devortel",
+  "platform": "Poki (Desktop & Mobile Browser)",
+  "official_url": "https://poki.com/en/g/vortellas-dress-up",
+  "updated": "2026-12-17",
+  "updated_display": "December 17, 2026",
+  "poki_last_modified": "2026-12-15",
+  "codes": [
+    {
+      "code": "VORTELLA",
+      "reward": "Pink Butterfly Wings",
+      "category": "Accessories",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Fairy, Fantasy, Y2K"
+    },
+    {
+      "code": "HYDRO",
+      "reward": "Stanley Cup",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Casual, Cozy, School"
+    },
+    {
+      "code": "PLUSH",
+      "reward": "Handbag with Labubu Keychain",
+      "category": "Bags & Props",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Streetwear, Cute, Pop"
+    },
+    {
+      "code": "METAL",
+      "reward": "Electric Guitar",
+      "category": "Bags & Props",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Rockstar, Concert, Grunge"
+    },
+    {
+      "code": "MOVIE",
+      "reward": "Popcorn",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Movie Night, Cozy, Casual"
+    },
+    {
+      "code": "67",
+      "reward": "Orange Fruit",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Summer, Picnic, Tropical"
+    },
+    {
+      "code": "POP",
+      "reward": "Pink Popsicle",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Summer, Pastel, Beach"
+    },
+    {
+      "code": "SWEET",
+      "reward": "Lollipop",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Candy, Pastel, Cute"
+    },
+    {
+      "code": "SNOW",
+      "reward": "Snowflake Choker Necklace",
+      "category": "Accessories",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Winter, Holiday, Ice Princess"
+    },
+    {
+      "code": "GOOD",
+      "reward": "Pink Eyeshadow",
+      "category": "Makeup & Hair",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Glam, Pop Star, Pink"
+    },
+    {
+      "code": "MATCHA",
+      "reward": "Matcha Cake",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Cafe, Cozy, Pastel"
+    },
+    {
+      "code": "KIND",
+      "reward": "Heart Freckles",
+      "category": "Makeup & Hair",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Cute, Valentine, Soft"
+    },
+    {
+      "code": "BURGER",
+      "reward": "Burger",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Fast Food, Diner, Casual"
+    },
+    {
+      "code": "LUCKY",
+      "reward": "Leprechaun Hat",
+      "category": "Accessories",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Holiday, Green, Costume"
+    },
+    {
+      "code": "TWIST",
+      "reward": "Pretzel",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Festival, Bakery, Casual"
+    },
+    {
+      "code": "BLOOM",
+      "reward": "Hair Flower Accessory",
+      "category": "Makeup & Hair",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Spring, Garden, Beach"
+    },
+    {
+      "code": "CUPPA",
+      "reward": "Coffee Cup",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Autumn, Cafe, Cozy"
+    },
+    {
+      "code": "RAMEN",
+      "reward": "Ramen Cup",
+      "category": "Food & Drink",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Street Food, Cozy, Anime"
+    },
+    {
+      "code": "BUNNY",
+      "reward": "Bunny Plushy",
+      "category": "Bags & Props",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Sleepover, Cute, Pastel"
+    },
+    {
+      "code": "NOODLE",
+      "reward": "Noodle Handbag",
+      "category": "Bags & Props",
+      "status": "active",
+      "expires_at": null,
+      "theme_fit": "Quirky, Streetwear, Fun"
+    }
+  ],
+  "expired_codes": []
+}
