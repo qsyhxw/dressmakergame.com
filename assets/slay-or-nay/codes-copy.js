@@ -26,8 +26,10 @@
         var range = document.createRange();
         range.selectNodeContents(cell);
         var sel = window.getSelection();
-        sel.removeAllRanges();
-        sel.addRange(range);
+        if (sel) {
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
       }
     }
     window.setTimeout(function () { btn.textContent = "Copy"; }, 2200);

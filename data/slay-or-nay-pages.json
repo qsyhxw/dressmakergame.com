@@ -9,7 +9,8 @@
   "root_place_id": "91422368408587",
   "updated": "2026-12-17",
   "updated_display": "December 17, 2026",
-  "status_line": "Roblox · Free to Play · 16.8K+ Playing · Updated Dec 17, 2026",
+  "updated_short": "Dec 2026",
+  "status_line": "Roblox · Free to Play · Updated Dec 17, 2026",
   "contact_email": "contact@dressmakergame.com",
   "nav": [
     { "label": "Overview", "href": "/slay-or-nay-ai-fashion-judges/", "slug": "hub" },
@@ -20,21 +21,21 @@
   "hub_cards": [
     {
       "title": "AI Judges Guide",
-      "desc": "How Vera Voss, Cleo Gloss, and Jett Bravo score outfits out of 30 points plus a 4-minute styling order.",
+      "desc": "How Vera Voss, Cleo Gloss, and Jett Bravo score outfits on the 30-point panel plus a 4-minute styling order.",
       "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/",
       "icon": "/assets/slay-or-nay/icons/judge-vera.webp",
       "badge": "Core Strategy"
     },
     {
       "title": "Codes & Free Coins",
-      "desc": "Verified December 2026 code status plus the fastest legitimate ways to earn Coins, Ribbons, and Fans.",
+      "desc": "Current promo code status plus official currency and unlock overview for Coins, Ribbons, walks, and poses.",
       "href": "/slay-or-nay-ai-fashion-judges/codes/",
       "icon": "/assets/slay-or-nay/icons/cat-rewards.webp",
-      "badge": "0 Active Codes"
+      "badge": "Code Status"
     },
     {
       "title": "Theme Outfit Database",
-      "desc": "Filterable styling formulas for verified in-game themes and common runway prompts with catalog search terms.",
+      "desc": "Filterable styling formulas for verified in-game themes and general runway archetypes with catalog search terms.",
       "href": "/slay-or-nay-ai-fashion-judges/themes/",
       "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
       "badge": "Interactive Tool"
@@ -48,14 +49,14 @@
     },
     {
       "title": "4-Minute Timer Split",
-      "desc": "Minute-by-minute closet checklist so you never run out of time searching the Roblox catalog.",
+      "desc": "Minute-by-minute closet checklist so you stay organized while searching the Roblox catalog.",
       "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/#four-minute-plan",
       "icon": "/assets/slay-or-nay/icons/judge-jett.webp",
       "badge": "Walkthrough"
     },
     {
       "title": "Looks Book & Unlocks",
-      "desc": "See how Ribbons, Coins, walks, poses, and post-show catalog outfit purchases work.",
+      "desc": "See how Coins, Ribbons, walks, poses, and post-show catalog outfit purchases fit into the loop.",
       "href": "/slay-or-nay-ai-fashion-judges/codes/#free-currency-methods",
       "icon": "/assets/slay-or-nay/icons/cat-street.webp",
       "badge": "Progression"
@@ -70,15 +71,15 @@
     },
     {
       "date": "2026-12-17",
-      "title": "Theme Outfit Formula Database (24 Prompts)",
+      "title": "Theme Outfit Formula Database",
       "href": "/slay-or-nay-ai-fashion-judges/themes/",
-      "summary": "Added searchable styling formulas covering 10 official/in-game verified themes and 14 common runway prompts."
+      "summary": "Added searchable styling formulas separating official/in-game verified prompts from general runway archetypes."
     },
     {
       "date": "2026-12-17",
-      "title": "Codes Status & Free Coins/Ribbons Guide",
+      "title": "Codes Status & Official Currency Overview",
       "href": "/slay-or-nay-ai-fashion-judges/codes/",
-      "summary": "Confirmed 0 active promo codes as of Dec 17, 2026, with verified podium, fan rank, and unlock progression routes."
+      "summary": "Checked promo code availability as of Dec 17, 2026 (0 active codes), with official Coins, Ribbons, and unlock notes."
     }
   ],
   "pages": [
@@ -152,11 +153,11 @@
   "hub_faqs": [
     {
       "q": "Who are the three AI judges in Slay or Nay AI Fashion Judges?",
-      "a": "The panel consists of Vera Voss (scores strict theme accuracy), Cleo Gloss (scores color coordination and palette cohesion), and Jett Bravo (rewards one bold statement piece). Each judge rates your outfit from 0.0 to 10.0 for a combined 30-point AI total."
+      "a": "The panel consists of Vera Voss (scores theme accuracy), Cleo Gloss (scores color coordination), and Jett Bravo (rewards one bold statement piece). Each judge rates your outfit from 0.0 to 10.0 for a combined 30-point AI total."
     },
     {
       "q": "Are there any working codes for Slay or Nay AI Fashion Judges?",
-      "a": "No. As of December 17, 2026, Pop Studio Games has not added a promo code redemption menu to Slay or Nay. You earn Coins and Ribbons by finishing runway shows, placing on the podium, and winning the audience favorite vote."
+      "a": "No. As of December 17, 2026, Pop Studio Games has not added a promo code redemption menu to Slay or Nay. Players earn coins and ribbons directly through runway shows."
     },
     {
       "q": "How long do you get to dress up in each round?",
@@ -164,15 +165,15 @@
     },
     {
       "q": "How do you join the next fashion show in Slay or Nay?",
-      "a": "Walk into one of the open closets in the lobby before the intermission ends to lock in your spot for the next 6-model runway round."
+      "a": "Walk into one of the open closets in the lobby before the intermission ends to join the next 6-model runway round."
     },
     {
       "q": "Can you keep or buy the Roblox outfits you style in the game?",
-      "a": "Yes. You can save winning combinations inside your in-game Looks Book for future rounds, and you can also purchase the real Roblox catalog pieces you wore right after the show ends."
+      "a": "Yes. You can save outfits inside your in-game Looks Book, and you can also purchase the real Roblox catalog pieces you wore after the show ends."
     },
     {
       "q": "How is Slay or Nay different from Dress to Impress?",
-      "a": "In Dress to Impress, player voting alone decides the podium. In Slay or Nay, three AI judges evaluate every outfit on a 30-point scale (theme, color harmony, statement piece), while the audience casts separate 1-to-5 star votes for the crowd favorite."
+      "a": "In Dress to Impress, player voting alone decides placements. In Slay or Nay, three AI judges evaluate every outfit on a 30-point scale (theme, color harmony, statement piece), while the audience casts separate 1-to-5 star votes for the audience favorite."
     }
   ],
   "footer": {

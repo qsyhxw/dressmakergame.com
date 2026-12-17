@@ -1,0 +1,5 @@
+assets/slay-or-nay/*.css text eol=lf
+assets/slay-or-nay/*.js text eol=lf
+data/slay-or-nay-*.json text eol=lf
+scripts/build_slay_or_nay_hub.py text eol=lf
+slay-or-nay-ai-fashion-judges/**/*.html text eol=lf
