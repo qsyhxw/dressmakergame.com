@@ -209,4 +209,10 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://dressmakergame.com/off-the-rack-guide/</loc><lastmod>2026-12-06</lastmod></url>
+  <url>
+    <loc>https://dressmakergame.com/vortella-dress-up/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

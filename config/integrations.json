@@ -47,7 +47,8 @@
         "system-requirements/index.html",
         "terms.html",
         "tr/download/index.html",
-        "troubleshooting.html"
+        "troubleshooting.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -108,7 +109,8 @@
         "system-requirements/index.html",
         "terms.html",
         "tr/download/index.html",
-        "troubleshooting.html"
+        "troubleshooting.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -165,7 +167,8 @@
         "system-requirements/index.html",
         "terms.html",
         "tr/download/index.html",
-        "troubleshooting.html"
+        "troubleshooting.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -222,7 +225,8 @@
         "system-requirements/index.html",
         "terms.html",
         "tr/download/index.html",
-        "troubleshooting.html"
+        "troubleshooting.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -469,7 +473,8 @@
         "how-to-get-100-quality-score.html",
         "is-dressmaker-multiplayer.html",
         "official-links.html",
-        "play-online.html"
+        "play-online.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -795,7 +800,8 @@
         "steam-release-date.html",
         "system-requirements/index.html",
         "tr/download/index.html",
-        "troubleshooting.html"
+        "troubleshooting.html",
+        "vortella-dress-up/index.html"
       ],
       "exclude": [
         "404.html",
@@ -814,6 +820,29 @@
           ],
           "location": "head",
           "count": 1
+        }
+      ]
+    },
+    {
+      "id": "vortella-codes-ui",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "Added 2026-12-17 for Vortella Dress Up codes copy and filter table on vortella-dress-up/index.html.",
+      "include": [
+        "vortella-dress-up/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/vortella-codes.js?v=20261217"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
         }
       ]
     }
