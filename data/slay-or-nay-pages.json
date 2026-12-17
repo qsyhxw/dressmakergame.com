@@ -1,0 +1,211 @@
+{
+  "game": "Slay or Nay AI Fashion Judges",
+  "short_name": "Slay or Nay",
+  "slug": "slay-or-nay-ai-fashion-judges",
+  "base_url": "https://dressmakergame.com/slay-or-nay-ai-fashion-judges/",
+  "developer": "Pop Studio Games",
+  "roblox_url": "https://www.roblox.com/games/91422368408587/",
+  "universe_id": "10772471673",
+  "root_place_id": "91422368408587",
+  "updated": "2026-12-17",
+  "updated_display": "December 17, 2026",
+  "status_line": "Roblox · Free to Play · 16.8K+ Playing · Updated Dec 17, 2026",
+  "contact_email": "contact@dressmakergame.com",
+  "nav": [
+    { "label": "Overview", "href": "/slay-or-nay-ai-fashion-judges/", "slug": "hub" },
+    { "label": "AI Judges Guide", "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/", "slug": "ai-judges-guide" },
+    { "label": "Codes & Coins", "href": "/slay-or-nay-ai-fashion-judges/codes/", "slug": "codes" },
+    { "label": "Theme Database", "href": "/slay-or-nay-ai-fashion-judges/themes/", "slug": "themes" }
+  ],
+  "hub_cards": [
+    {
+      "title": "AI Judges Guide",
+      "desc": "How Vera Voss, Cleo Gloss, and Jett Bravo score outfits out of 30 points plus a 4-minute styling order.",
+      "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/",
+      "icon": "/assets/slay-or-nay/icons/judge-vera.webp",
+      "badge": "Core Strategy"
+    },
+    {
+      "title": "Codes & Free Coins",
+      "desc": "Verified December 2026 code status plus the fastest legitimate ways to earn Coins, Ribbons, and Fans.",
+      "href": "/slay-or-nay-ai-fashion-judges/codes/",
+      "icon": "/assets/slay-or-nay/icons/cat-rewards.webp",
+      "badge": "0 Active Codes"
+    },
+    {
+      "title": "Theme Outfit Database",
+      "desc": "Filterable styling formulas for verified in-game themes and common runway prompts with catalog search terms.",
+      "href": "/slay-or-nay-ai-fashion-judges/themes/",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "badge": "Interactive Tool"
+    },
+    {
+      "title": "30-Point Scoring Rubric",
+      "desc": "Jump straight to the side-by-side breakdown of Vera, Cleo, Jett, and the 5-star crowd vote.",
+      "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/#judge-rubric",
+      "icon": "/assets/slay-or-nay/icons/judge-cleo.webp",
+      "badge": "Quick Reference"
+    },
+    {
+      "title": "4-Minute Timer Split",
+      "desc": "Minute-by-minute closet checklist so you never run out of time searching the Roblox catalog.",
+      "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/#four-minute-plan",
+      "icon": "/assets/slay-or-nay/icons/judge-jett.webp",
+      "badge": "Walkthrough"
+    },
+    {
+      "title": "Looks Book & Unlocks",
+      "desc": "See how Ribbons, Coins, walks, poses, and post-show catalog outfit purchases work.",
+      "href": "/slay-or-nay-ai-fashion-judges/codes/#free-currency-methods",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "badge": "Progression"
+    }
+  ],
+  "latest_updates": [
+    {
+      "date": "2026-12-17",
+      "title": "AI Judges 30-Point Scoring & 4-Minute Guide",
+      "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/",
+      "summary": "Documented Vera Voss, Cleo Gloss, and Jett Bravo 0.0–10.0 scoring panels, badge icons, and 5-star audience voting."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Theme Outfit Formula Database (24 Prompts)",
+      "href": "/slay-or-nay-ai-fashion-judges/themes/",
+      "summary": "Added searchable styling formulas covering 10 official/in-game verified themes and 14 common runway prompts."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Codes Status & Free Coins/Ribbons Guide",
+      "href": "/slay-or-nay-ai-fashion-judges/codes/",
+      "summary": "Confirmed 0 active promo codes as of Dec 17, 2026, with verified podium, fan rank, and unlock progression routes."
+    }
+  ],
+  "pages": [
+    {
+      "slug": "hub",
+      "path": "slay-or-nay-ai-fashion-judges/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/",
+      "title": "Slay or Nay AI Fashion Judges Guide & Wiki",
+      "section": "Hub",
+      "format": "hub",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "ai-judges-guide",
+      "path": "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/",
+      "title": "AI Judges Scoring & 4-Minute Guide",
+      "section": "Guides",
+      "format": "beginner",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "codes",
+      "path": "slay-or-nay-ai-fashion-judges/codes/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/codes/",
+      "title": "Codes Status & Free Coins/Ribbons Guide",
+      "section": "Rewards",
+      "format": "codes",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "themes",
+      "path": "slay-or-nay-ai-fashion-judges/themes/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/themes/",
+      "title": "Theme Outfit Formula Database",
+      "section": "Database",
+      "format": "database",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "about",
+      "path": "slay-or-nay-ai-fashion-judges/about/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/about/",
+      "title": "About This Slay or Nay Guide",
+      "section": "Info",
+      "format": "other",
+      "plain": true,
+      "ads": false,
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "contact",
+      "path": "slay-or-nay-ai-fashion-judges/contact/index.html",
+      "url": "/slay-or-nay-ai-fashion-judges/contact/",
+      "title": "Contact & Corrections",
+      "section": "Info",
+      "format": "other",
+      "plain": true,
+      "ads": false,
+      "updated": "2026-12-17"
+    }
+  ],
+  "hub_faqs": [
+    {
+      "q": "Who are the three AI judges in Slay or Nay AI Fashion Judges?",
+      "a": "The panel consists of Vera Voss (scores strict theme accuracy), Cleo Gloss (scores color coordination and palette cohesion), and Jett Bravo (rewards one bold statement piece). Each judge rates your outfit from 0.0 to 10.0 for a combined 30-point AI total."
+    },
+    {
+      "q": "Are there any working codes for Slay or Nay AI Fashion Judges?",
+      "a": "No. As of December 17, 2026, Pop Studio Games has not added a promo code redemption menu to Slay or Nay. You earn Coins and Ribbons by finishing runway shows, placing on the podium, and winning the audience favorite vote."
+    },
+    {
+      "q": "How long do you get to dress up in each round?",
+      "a": "Every round gives you 4 minutes to style a complete look from thousands of real Roblox catalog items before walking the runway with up to 6 models per show."
+    },
+    {
+      "q": "How do you join the next fashion show in Slay or Nay?",
+      "a": "Walk into one of the open closets in the lobby before the intermission ends to lock in your spot for the next 6-model runway round."
+    },
+    {
+      "q": "Can you keep or buy the Roblox outfits you style in the game?",
+      "a": "Yes. You can save winning combinations inside your in-game Looks Book for future rounds, and you can also purchase the real Roblox catalog pieces you wore right after the show ends."
+    },
+    {
+      "q": "How is Slay or Nay different from Dress to Impress?",
+      "a": "In Dress to Impress, player voting alone decides the podium. In Slay or Nay, three AI judges evaluate every outfit on a 30-point scale (theme, color harmony, statement piece), while the audience casts separate 1-to-5 star votes for the crowd favorite."
+    }
+  ],
+  "footer": {
+    "tagline": "Unofficial fan guide, AI judge scoring reference, and theme outfit database for Slay or Nay AI Fashion Judges on Roblox.",
+    "disclaimer": "Not affiliated with Pop Studio Games or Roblox Corporation.",
+    "columns": [
+      {
+        "heading": "Guides & Tools",
+        "links": [
+          { "label": "Hub Overview", "href": "/slay-or-nay-ai-fashion-judges/" },
+          { "label": "AI Judges & 4-Min Guide", "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/" },
+          { "label": "Theme Outfit Database", "href": "/slay-or-nay-ai-fashion-judges/themes/" },
+          { "label": "Codes & Free Coins", "href": "/slay-or-nay-ai-fashion-judges/codes/" }
+        ]
+      },
+      {
+        "heading": "Quick Sections",
+        "links": [
+          { "label": "30-Point Judge Rubric", "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/#judge-rubric" },
+          { "label": "4-Minute Closet Split", "href": "/slay-or-nay-ai-fashion-judges/ai-judges-guide/#four-minute-plan" },
+          { "label": "Free Coins & Ribbons", "href": "/slay-or-nay-ai-fashion-judges/codes/#free-currency-methods" },
+          { "label": "Verified In-Game Themes", "href": "/slay-or-nay-ai-fashion-judges/themes/#theme-database" }
+        ]
+      }
+    ],
+    "official": [
+      { "label": "Play on Roblox", "href": "https://www.roblox.com/games/91422368408587/" }
+    ],
+    "info": [
+      { "label": "About", "href": "/slay-or-nay-ai-fashion-judges/about/" },
+      { "label": "Contact", "href": "/slay-or-nay-ai-fashion-judges/contact/" },
+      { "label": "Privacy", "href": "/privacy#slay-or-nay-ai-fashion-judges" },
+      { "label": "More games", "href": "/games-like-dressmaker" }
+    ]
+  }
+}

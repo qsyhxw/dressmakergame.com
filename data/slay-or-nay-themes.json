@@ -1,0 +1,223 @@
+{
+  "game": "Slay or Nay AI Fashion Judges",
+  "updated": "2026-12-17",
+  "updated_display": "December 17, 2026",
+  "themes": [
+    {
+      "name": "Pirate Prom",
+      "category": "Fantasy & Adventure",
+      "status": "Verified Official",
+      "icon": "/assets/slay-or-nay/icons/cat-fantasy.webp",
+      "vera_keywords": "corset gown, pirate coat, ruffled skirt, lace boots",
+      "cleo_palette": "Deep crimson + black + antique gold",
+      "jett_statement": "Feathered tricorn hat or gold-trimmed captain coat"
+    },
+    {
+      "name": "Y2K Mall Day",
+      "category": "Street & Pop",
+      "status": "Verified Official",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "cropped puffer, low-rise cargo jeans, butterfly clips, platform sneakers",
+      "cleo_palette": "Bubblegum pink + washed denim + white (or lilac + white)",
+      "jett_statement": "Over-ear pink headphones or rhinestone butterfly belt"
+    },
+    {
+      "name": "Mermaid Ball",
+      "category": "Glam & Formal",
+      "status": "Verified Official",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "sequin mermaid gown, pearl jewelry, wavy long hair, iridescent heels",
+      "cleo_palette": "Seafoam aqua + pearl white + pastel lavender",
+      "jett_statement": "Coral crown, seashell tiara, or glowing water aura"
+    },
+    {
+      "name": "Winter Royalty",
+      "category": "Seasonal & Cozy",
+      "status": "Verified Official",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "fur-trimmed cloak, velvet gown, crystal tiara, snow boots or heels",
+      "cleo_palette": "Ice blue + silver + snow white",
+      "jett_statement": "Frosted royal cape or oversized ice crown"
+    },
+    {
+      "name": "Secret Agent",
+      "category": "Street & Pop",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "black blazer, tailored trousers, white dress shirt, dark sunglasses",
+      "cleo_palette": "Jet black + crisp white + metallic silver",
+      "jett_statement": "Black briefcase prop or sleek earpiece"
+    },
+    {
+      "name": "Gymnastics",
+      "category": "Sport & Active",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "athletic leotard, cropped warmup jacket, high ponytail, ribbon bow",
+      "cleo_palette": "Hot pink + blush pink + clean white",
+      "jett_statement": "Metallic ribbon bow or sparkling championship medal"
+    },
+    {
+      "name": "Checkered",
+      "category": "Street & Pop",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "checkerboard skirt, ruffled black dress, plaid blazer, combat boots",
+      "cleo_palette": "Monochrome black + white (optional single red accent)",
+      "jett_statement": "Oversized checkered beret or structured puff-sleeve corset"
+    },
+    {
+      "name": "Fall",
+      "category": "Seasonal & Cozy",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "knit sweater vest, pleated skirt, plaid beret, knee-high boots",
+      "cleo_palette": "Warm rust + cream + cinnamon brown",
+      "jett_statement": "Red plaid apple beret or vintage umbrella prop"
+    },
+    {
+      "name": "Neon",
+      "category": "Glam & Formal",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "neon graphic crop top, glowing cyber pants, fishnet sleeves, chunky boots",
+      "cleo_palette": "Electric magenta + jet black + cyan glow",
+      "jett_statement": "Glowing neon bow/cyber harness or light-up visor"
+    },
+    {
+      "name": "Desert",
+      "category": "Fantasy & Adventure",
+      "status": "Verified In-Game",
+      "icon": "/assets/slay-or-nay/icons/cat-fantasy.webp",
+      "vera_keywords": "draped tan jacket, distressed cargo pants, fringed crossbody bag, suede boots",
+      "cleo_palette": "Sand beige + warm terracotta + bronze gold",
+      "jett_statement": "Studded desert satchel or gold sun headpiece"
+    },
+    {
+      "name": "Red Carpet",
+      "category": "Glam & Formal",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "floor-length evening gown, satin gloves, updo hair, diamond necklace",
+      "cleo_palette": "Emerald green + gold (or ruby red + champagne)",
+      "jett_statement": "Dramatic faux-fur stole or chandelier earrings"
+    },
+    {
+      "name": "Cyberpunk",
+      "category": "Fantasy & Adventure",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-fantasy.webp",
+      "vera_keywords": "techwear jacket, utility straps, metallic visor, platform boots",
+      "cleo_palette": "Matte black + electric blue + neon magenta",
+      "jett_statement": "Holographic cyber wings or LED tech helmet"
+    },
+    {
+      "name": "Cottagecore",
+      "category": "Seasonal & Cozy",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "lace milkmaid dress, straw sunhat, woven basket, mary jane shoes",
+      "cleo_palette": "Sage green + buttercream + soft blush",
+      "jett_statement": "Flower-trimmed straw hat or picnic basket prop"
+    },
+    {
+      "name": "Gothic Glam",
+      "category": "Glam & Formal",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "velvet lace corset, tiered black skirt, silver chains, lace choker",
+      "cleo_palette": "Obsidian black + oxblood + tarnished silver",
+      "jett_statement": "Spiked halo crown or lace Victorian parasol"
+    },
+    {
+      "name": "Fairy Garden",
+      "category": "Fantasy & Adventure",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-fantasy.webp",
+      "vera_keywords": "petal dress, sheer ribbons, braided hair, floral sandals",
+      "cleo_palette": "Pastel lilac + moss green + iridescent gold",
+      "jett_statement": "Translucent butterfly wings or glowing floral staff"
+    },
+    {
+      "name": "Streetwear Icon",
+      "category": "Street & Pop",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "oversized graphic hoodie, parachute cargo pants, beanie, chunky sneakers",
+      "cleo_palette": "Charcoal + stark white + cobalt blue",
+      "jett_statement": "Layered silver wallet chains or bold graffiti varsity jacket"
+    },
+    {
+      "name": "Coquette",
+      "category": "Glam & Formal",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "ribbon corset, ruffled mini skirt, lace leg warmers, ballet flats",
+      "cleo_palette": "Ballet pink + ivory cream + pearl",
+      "jett_statement": "Oversized satin hair bow or heart-shaped quilted purse"
+    },
+    {
+      "name": "Disco Fever",
+      "category": "Glam & Formal",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "sequin jumpsuit, flared trousers, voluminous curls, platform heels",
+      "cleo_palette": "Metallic gold + hot fuchsia + mirror silver",
+      "jett_statement": "Star-shaped tinted sunglasses or oversized metallic hoop earrings"
+    },
+    {
+      "name": "Dark Academia",
+      "category": "Seasonal & Cozy",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "tweed blazer, plaid pleated skirt, turtleneck, loafers with socks",
+      "cleo_palette": "Espresso brown + camel tan + deep burgundy",
+      "jett_statement": "Vintage leather satchel or gold-rimmed spectacles"
+    },
+    {
+      "name": "Beach Resort",
+      "category": "Seasonal & Cozy",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "breezy sundress, woven tote, flower hair clip, strappy sandals",
+      "cleo_palette": "Turquoise + coral + sunlit white",
+      "jett_statement": "Wide-brim beach sunhat or oversized tropical hibiscus flower"
+    },
+    {
+      "name": "Rockstar Stage",
+      "category": "Street & Pop",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "studded leather jacket, ripped jeans, fingerless gloves, buckled boots",
+      "cleo_palette": "Leather black + metallic silver + crimson",
+      "jett_statement": "Electric guitar back accessory or spiked choker"
+    },
+    {
+      "name": "Preppy Tennis",
+      "category": "Sport & Active",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-street.webp",
+      "vera_keywords": "pleated tennis skirt, cable-knit vest, polo collar, white trainers",
+      "cleo_palette": "Crisp white + forest green + navy trim",
+      "jett_statement": "Tennis visor + racket bag or draped shoulder sweater"
+    },
+    {
+      "name": "Royal Masquerade",
+      "category": "Glam & Formal",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-glam.webp",
+      "vera_keywords": "brocade ballgown, opera gloves, gold embroidery, curled updo",
+      "cleo_palette": "Royal purple + gold + ivory",
+      "jett_statement": "Ornate gold masquerade mask or feathered fan"
+    },
+    {
+      "name": "Cozy Pajama Party",
+      "category": "Seasonal & Cozy",
+      "status": "Runway Archetype",
+      "icon": "/assets/slay-or-nay/icons/cat-seasonal.webp",
+      "vera_keywords": "satin pajama set, fluffy slippers, messy bun, plush robe",
+      "cleo_palette": "Pastel sky blue + cloud white + soft pink",
+      "jett_statement": "Plush teddy bear prop or satin sleeping mask on forehead"
+    }
+  ]
+}

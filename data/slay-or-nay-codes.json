@@ -1,0 +1,76 @@
+{
+  "game": "Slay or Nay AI Fashion Judges",
+  "developer": "Pop Studio Games",
+  "official_url": "https://www.roblox.com/games/91422368408587/",
+  "updated": "2026-12-17",
+  "updated_display": "December 17, 2026",
+  "code_system_live": false,
+  "active_codes": [],
+  "expired_codes": [],
+  "currency_methods": [
+    {
+      "method": "AI Podium Finishes (Top 3)",
+      "reward": "Coins + Ribbons + Fans",
+      "how": "Balance all three AI judges (Vera theme, Cleo colors, Jett statement piece) to cross 22+/30 and claim a podium payout every round."
+    },
+    {
+      "method": "Audience Favorite Crown",
+      "reward": "Bonus Ribbons + Fans",
+      "how": "Pair a clean walk animation and runway pose with an immediately readable outfit so spectators rate you 4–5 stars on the Players bar."
+    },
+    {
+      "method": "Consistent Show Participation",
+      "reward": "Steady Coins + Rank Progress",
+      "how": "Walk into a closet during intermission so you never miss a 6-model show. Consecutive rounds build your Fan count from New Face to Rising Star and beyond."
+    },
+    {
+      "method": "Theme Voting & Looks Book Reuse",
+      "reward": "Higher Win Rate per Hour",
+      "how": "Use the Vote Next button to pick themes you already have strong Looks Book templates for, then spend the 4 minutes upgrading accessories for Jett."
+    }
+  ],
+  "unlock_categories": [
+    {
+      "category": "Runway Walks",
+      "currency": "Coins / Ribbons",
+      "priority": "High",
+      "why": "Distinct walks stand out during the runway camera sweep and help win spectator star ratings."
+    },
+    {
+      "category": "Runway Poses",
+      "currency": "Coins / Ribbons",
+      "priority": "High",
+      "why": "Matching your pose to the theme (action pose for Secret Agent, elegant pose for Mermaid Ball) boosts crowd impression."
+    },
+    {
+      "category": "Faces & Body Adjustments",
+      "currency": "Coins / Ribbons",
+      "priority": "Medium",
+      "why": "Lets you match dramatic makeup or proportions to high-fashion, editorial, or Y2K briefs."
+    },
+    {
+      "category": "Looks Book Saves",
+      "currency": "In-Game Feature",
+      "priority": "Essential",
+      "why": "Store 24+/30 winning silhouettes so recurring themes take under 2 minutes to refine."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Slay or Nay AI Fashion Judges have a code redemption button?",
+      "a": "No. As of December 17, 2026, there is no code redemption input box in the lobby or closet UI. If Pop Studio Games adds a Codes button in a future update, verified entries will be listed in the table at the top of this page."
+    },
+    {
+      "q": "Why do some websites claim there are working Slay or Nay codes?",
+      "a": "Many sites confuse Slay or Nay AI Fashion Judges with other Roblox titles such as Dress to Impress, Slay the Runway, or anime Slayer games that do use promo codes. Those codes will not work here."
+    },
+    {
+      "q": "Are Slay or Nay Roblox scripts safe for free Coins or Ribbons?",
+      "a": "No. Third-party exploit scripts violate Roblox Terms of Service and frequently steal accounts or trigger permanent bans. Because rounds take only 4 minutes, podium finishes and crowd votes are the only safe way to farm Coins and Ribbons."
+    },
+    {
+      "q": "How do you level up from New Face to Rising Star?",
+      "a": "Your nameplate rank increases as you accumulate Fans from completing runway shows, earning high AI judge scores, and receiving 1-to-5 star ratings from the audience."
+    }
+  ]
+}
