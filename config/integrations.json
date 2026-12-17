@@ -48,7 +48,13 @@
         "terms.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "slay-or-nay-ai-fashion-judges/index.html",
+        "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
+        "slay-or-nay-ai-fashion-judges/codes/index.html",
+        "slay-or-nay-ai-fashion-judges/themes/index.html",
+        "slay-or-nay-ai-fashion-judges/about/index.html",
+        "slay-or-nay-ai-fashion-judges/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -110,7 +116,13 @@
         "terms.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "slay-or-nay-ai-fashion-judges/index.html",
+        "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
+        "slay-or-nay-ai-fashion-judges/codes/index.html",
+        "slay-or-nay-ai-fashion-judges/themes/index.html",
+        "slay-or-nay-ai-fashion-judges/about/index.html",
+        "slay-or-nay-ai-fashion-judges/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -168,7 +180,13 @@
         "terms.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "slay-or-nay-ai-fashion-judges/index.html",
+        "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
+        "slay-or-nay-ai-fashion-judges/codes/index.html",
+        "slay-or-nay-ai-fashion-judges/themes/index.html",
+        "slay-or-nay-ai-fashion-judges/about/index.html",
+        "slay-or-nay-ai-fashion-judges/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -801,12 +819,18 @@
         "system-requirements/index.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "slay-or-nay-ai-fashion-judges/index.html",
+        "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
+        "slay-or-nay-ai-fashion-judges/codes/index.html",
+        "slay-or-nay-ai-fashion-judges/themes/index.html"
       ],
       "exclude": [
         "404.html",
         "privacy.html",
-        "terms.html"
+        "terms.html",
+        "slay-or-nay-ai-fashion-judges/about/index.html",
+        "slay-or-nay-ai-fashion-judges/contact/index.html"
       ],
       "checks": [
         {
@@ -836,6 +860,52 @@
         {
           "attrs": {
             "src": "/assets/vortella-codes.js?v=20261217"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "slay-or-nay-themes-filter",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-17 Slay or Nay GAME_HUB local client-side theme database filter script.",
+      "include": [
+        "slay-or-nay-ai-fashion-judges/themes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/slay-or-nay/themes-filter.js?v=442edfcb"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "slay-or-nay-codes-copy",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-17 Slay or Nay GAME_HUB local client-side code copy helper script.",
+      "include": [
+        "slay-or-nay-ai-fashion-judges/codes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/slay-or-nay/codes-copy.js?v=07cbacc3"
           },
           "boolean_attrs": [
             "defer"
