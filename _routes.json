@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/config", "/config/*", "/scripts", "/scripts/*", "/tests", "/tests/*", "/_private/*", "/*.md", "/*.py", "/_template", "/_template.html"],
+  "include": ["/config", "/config/*", "/data", "/data/*", "/scripts", "/scripts/*", "/tests", "/tests/*", "/_private/*", "/*.md", "/*.py", "/_template", "/_template.html"],
   "exclude": []
 }

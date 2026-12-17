@@ -3,7 +3,7 @@
 export default {
   async fetch(request, env) {
     const path = decodeURIComponent(new URL(request.url).pathname);
-    if (/^\/(?:config|scripts|tests|_private)(?:\/|$)/.test(path) ||
+    if (/^\/(?:config|data|scripts|tests|_private)(?:\/|$)/.test(path) ||
         /\.(?:md|py|pyc)$/i.test(path) || /^\/_template(?:\.html)?\/?$/.test(path)) {
       return new Response('Not found', {
         status: 404,
