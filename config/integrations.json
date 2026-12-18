@@ -54,7 +54,14 @@
         "slay-or-nay-ai-fashion-judges/codes/index.html",
         "slay-or-nay-ai-fashion-judges/themes/index.html",
         "slay-or-nay-ai-fashion-judges/about/index.html",
-        "slay-or-nay-ai-fashion-judges/contact/index.html"
+        "slay-or-nay-ai-fashion-judges/contact/index.html",
+        "dress-to-impress/index.html",
+        "dress-to-impress/codes/index.html",
+        "dress-to-impress/winter-update/index.html",
+        "dress-to-impress/themes/index.html",
+        "dress-to-impress/ranks-and-style-showdown/index.html",
+        "dress-to-impress/about/index.html",
+        "dress-to-impress/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -122,7 +129,14 @@
         "slay-or-nay-ai-fashion-judges/codes/index.html",
         "slay-or-nay-ai-fashion-judges/themes/index.html",
         "slay-or-nay-ai-fashion-judges/about/index.html",
-        "slay-or-nay-ai-fashion-judges/contact/index.html"
+        "slay-or-nay-ai-fashion-judges/contact/index.html",
+        "dress-to-impress/index.html",
+        "dress-to-impress/codes/index.html",
+        "dress-to-impress/winter-update/index.html",
+        "dress-to-impress/themes/index.html",
+        "dress-to-impress/ranks-and-style-showdown/index.html",
+        "dress-to-impress/about/index.html",
+        "dress-to-impress/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -186,7 +200,14 @@
         "slay-or-nay-ai-fashion-judges/codes/index.html",
         "slay-or-nay-ai-fashion-judges/themes/index.html",
         "slay-or-nay-ai-fashion-judges/about/index.html",
-        "slay-or-nay-ai-fashion-judges/contact/index.html"
+        "slay-or-nay-ai-fashion-judges/contact/index.html",
+        "dress-to-impress/index.html",
+        "dress-to-impress/codes/index.html",
+        "dress-to-impress/winter-update/index.html",
+        "dress-to-impress/themes/index.html",
+        "dress-to-impress/ranks-and-style-showdown/index.html",
+        "dress-to-impress/about/index.html",
+        "dress-to-impress/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -823,14 +844,21 @@
         "slay-or-nay-ai-fashion-judges/index.html",
         "slay-or-nay-ai-fashion-judges/ai-judges-guide/index.html",
         "slay-or-nay-ai-fashion-judges/codes/index.html",
-        "slay-or-nay-ai-fashion-judges/themes/index.html"
+        "slay-or-nay-ai-fashion-judges/themes/index.html",
+        "dress-to-impress/index.html",
+        "dress-to-impress/codes/index.html",
+        "dress-to-impress/winter-update/index.html",
+        "dress-to-impress/themes/index.html",
+        "dress-to-impress/ranks-and-style-showdown/index.html"
       ],
       "exclude": [
         "404.html",
         "privacy.html",
         "terms.html",
         "slay-or-nay-ai-fashion-judges/about/index.html",
-        "slay-or-nay-ai-fashion-judges/contact/index.html"
+        "slay-or-nay-ai-fashion-judges/contact/index.html",
+        "dress-to-impress/about/index.html",
+        "dress-to-impress/contact/index.html"
       ],
       "checks": [
         {
@@ -906,6 +934,99 @@
         {
           "attrs": {
             "src": "/assets/slay-or-nay/codes-copy.js?v=954ef97f"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dress-to-impress-codes-tool",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-18 Dress to Impress GAME_HUB local client-side code filter and clipboard copy helper.",
+      "include": [
+        "dress-to-impress/index.html",
+        "dress-to-impress/codes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dress-to-impress/codes-tool.js?v=c7089422"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dress-to-impress-winter-calc",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-18 Dress to Impress GAME_HUB local client-side Winter Snowflake Shop budget calculator.",
+      "include": [
+        "dress-to-impress/winter-update/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dress-to-impress/winter-calc.js?v=410874bb"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dress-to-impress-themes-tool",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-18 Dress to Impress GAME_HUB local client-side no-VIP theme formula database filter.",
+      "include": [
+        "dress-to-impress/themes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dress-to-impress/themes-tool.js?v=5dce607b"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dress-to-impress-ranks-calc",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-18 Dress to Impress GAME_HUB local client-side Star rank progress calculator.",
+      "include": [
+        "dress-to-impress/ranks-and-style-showdown/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dress-to-impress/ranks-calc.js?v=51410495"
           },
           "boolean_attrs": [
             "defer"
