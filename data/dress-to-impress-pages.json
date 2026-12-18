@@ -1,0 +1,228 @@
+{
+  "game": "Dress to Impress",
+  "short_name": "Dress to Impress",
+  "slug": "dress-to-impress",
+  "base_url": "https://dressmakergame.com/dress-to-impress/",
+  "developer": "Dress To Impress Group",
+  "roblox_url": "https://www.roblox.com/games/15101393044/Dress-To-Impress",
+  "dlc_portal_url": "https://playdresstoimpress.com/",
+  "universe_id": "5203828273",
+  "root_place_id": "15101393044",
+  "updated": "2026-12-18",
+  "updated_display": "December 18, 2026",
+  "updated_short": "Dec 2026",
+  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 18, 2026",
+  "contact_email": "contact@dressmakergame.com",
+  "nav": [
+    { "label": "Overview", "href": "/dress-to-impress/", "slug": "hub" },
+    { "label": "Codes", "href": "/dress-to-impress/codes/", "slug": "codes" },
+    { "label": "Winter Update", "href": "/dress-to-impress/winter-update/", "slug": "winter-update" },
+    { "label": "Themes DB", "href": "/dress-to-impress/themes/", "slug": "themes" },
+    { "label": "Ranks & Showdown", "href": "/dress-to-impress/ranks-and-style-showdown/", "slug": "ranks-and-style-showdown" }
+  ],
+  "hub_cards": [
+    {
+      "title": "Active Codes & Rewards",
+      "desc": "Filterable list of active Roblox codes (including SNOWBALL), expired code checks, and mobile DLC doll code steps.",
+      "href": "/dress-to-impress/codes/",
+      "icon": "/assets/dress-to-impress/icons/icon-codes.webp",
+      "badge": "Updated Dec 18"
+    },
+    {
+      "title": "Winter Update & Snowflakes",
+      "desc": "Interactive Snowflake Shop budget calculator for 11 winter items plus London map minigame farming comparison.",
+      "href": "/dress-to-impress/winter-update/",
+      "icon": "/assets/dress-to-impress/icons/icon-winter.webp",
+      "badge": "Calculator"
+    },
+    {
+      "title": "Advent Calendar (Day 1–6)",
+      "desc": "Jump straight to verified Day 1–Day 6 Lana Elf doll hiding spots, rewards, and missed-day catch-up rules.",
+      "href": "/dress-to-impress/winter-update/#advent-calendar",
+      "icon": "/assets/dress-to-impress/icons/icon-advent.webp",
+      "badge": "Daily Hunt"
+    },
+    {
+      "title": "No-VIP Theme Formula DB",
+      "desc": "Searchable outfit formulas, 2+1 color palettes, and free code pairings for tricky aesthetics and decades.",
+      "href": "/dress-to-impress/themes/",
+      "icon": "/assets/dress-to-impress/icons/icon-themes.webp",
+      "badge": "Interactive DB"
+    },
+    {
+      "title": "Ranks & Star Calculator",
+      "desc": "Enter your current Stars to see your rank, Pro Server gap (3,000 Stars), and all 14 tier rewards up to Fashion Goddess.",
+      "href": "/dress-to-impress/ranks-and-style-showdown/",
+      "icon": "/assets/dress-to-impress/icons/icon-ranks.webp",
+      "badge": "14 Ranks"
+    },
+    {
+      "title": "Style Showdown Guide",
+      "desc": "3-minute elimination rules, mandatory voting penalties, modifier counters, and 1/2/3-win exclusive set unlocks.",
+      "href": "/dress-to-impress/ranks-and-style-showdown/#style-showdown",
+      "icon": "/assets/dress-to-impress/icons/icon-showdown.webp",
+      "badge": "Competitive"
+    }
+  ],
+  "latest_updates": [
+    {
+      "date": "2026-12-18",
+      "title": "December 2026 Active Codes & Expired Cleanup",
+      "href": "/dress-to-impress/codes/",
+      "summary": "Added the Winter Update code SNOWBALL (Puppy pet) and separated recently expired codes such as 3YEARS, ANNIVERSARY, 10BILLION, and KATSEYE."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Winter Update 2026: Snowflake Calculator & Day 1–6 Lana Elf Locations",
+      "href": "/dress-to-impress/winter-update/",
+      "summary": "Built an interactive 11-item Snowflake Shop budget planner, compared all four London map minigames, and logged Day 1 through Day 6 Advent Calendar rewards."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "No-VIP Theme Outfit Formulas & 14-Rank Star Calculator",
+      "href": "/dress-to-impress/themes/",
+      "summary": "Published searchable no-VIP formulas for tricky aesthetics and historical themes alongside the full 14-rank progression calculator and Style Showdown guide."
+    }
+  ],
+  "pages": [
+    {
+      "slug": "hub",
+      "path": "dress-to-impress/index.html",
+      "url": "/dress-to-impress/",
+      "title": "Dress to Impress Guide & Wiki",
+      "section": "Hub",
+      "format": "hub",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "codes",
+      "path": "dress-to-impress/codes/index.html",
+      "url": "/dress-to-impress/codes/",
+      "title": "Dress to Impress Codes (December 2026)",
+      "section": "Codes",
+      "format": "codes",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "winter-update",
+      "path": "dress-to-impress/winter-update/index.html",
+      "url": "/dress-to-impress/winter-update/",
+      "title": "Winter Update 2026: Snowflake Calculator & Advent Calendar",
+      "section": "Events",
+      "format": "database",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "themes",
+      "path": "dress-to-impress/themes/index.html",
+      "url": "/dress-to-impress/themes/",
+      "title": "Dress to Impress Themes & No-VIP Outfit Database",
+      "section": "Database",
+      "format": "database",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "ranks-and-style-showdown",
+      "path": "dress-to-impress/ranks-and-style-showdown/index.html",
+      "url": "/dress-to-impress/ranks-and-style-showdown/",
+      "title": "Ranks, Star Calculator & Style Showdown Guide",
+      "section": "Guides",
+      "format": "beginner",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "about",
+      "path": "dress-to-impress/about/index.html",
+      "url": "/dress-to-impress/about/",
+      "title": "About This Dress to Impress Guide",
+      "section": "Info",
+      "format": "other",
+      "plain": true,
+      "ads": false,
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "contact",
+      "path": "dress-to-impress/contact/index.html",
+      "url": "/dress-to-impress/contact/",
+      "title": "Contact & Corrections",
+      "section": "Info",
+      "format": "other",
+      "plain": true,
+      "ads": false,
+      "updated": "2026-12-18"
+    }
+  ],
+  "hub_faqs": [
+    {
+      "q": "Is Dress to Impress free to play and cross-platform on Roblox?",
+      "a": "Yes. Dress to Impress is free to play through Roblox on PC, mobile, tablet, PlayStation, and Xbox, with up to 13 players per standard server and optional Robux gamepasses such as VIP and Custom Makeup."
+    },
+    {
+      "q": "How many outfits can you save in Dress to Impress after the Winter Update?",
+      "a": "The December 12, 2026 Winter Update increased the dressing booth outfit save limit from 35 to 40 slots."
+    },
+    {
+      "q": "Where did eyelashes and ears move in the Winter Update 2026?",
+      "a": "Eyelashes and ears were moved out of the dressing booths and relocated into Lana's Salon and the makeup layout, replacing the old ear toggle inside settings."
+    },
+    {
+      "q": "How long does the Winter Update 2026 Advent Calendar run?",
+      "a": "The 15-day Winter Advent Calendar launched on December 12, 2026 and runs through December 31, 2026. Finding the hidden Lana Elf doll each day unlocks that day's free item, and collecting all 15 days unlocks the completion bonus outfit."
+    },
+    {
+      "q": "How do you redeem physical Dress to Impress doll DLC codes on mobile or iOS?",
+      "a": "On desktop, click the pink DLC Code button at the top of the in-game Codes popup. On mobile or iOS devices without the in-game DLC button, redeem your token through the official playdresstoimpress.com web portal and log into the game within 24 hours to receive the item."
+    },
+    {
+      "q": "How many Stars do you need to unlock Pro Servers in Dress to Impress?",
+      "a": "You unlock Pro Servers at 3,000 Stars when you reach the Runway Queen rank."
+    }
+  ],
+  "footer": {
+    "tagline": "Unofficial fan guide, active code tracker, Winter Update Snowflake calculator, no-VIP theme database, and rank reference for Dress to Impress on Roblox.",
+    "disclaimer": "Not affiliated with Dress To Impress Group or Roblox Corporation.",
+    "columns": [
+      {
+        "heading": "Guides & Databases",
+        "links": [
+          { "label": "Hub Overview", "href": "/dress-to-impress/" },
+          { "label": "Active Codes & DLC", "href": "/dress-to-impress/codes/" },
+          { "label": "Winter Update & Snowflakes", "href": "/dress-to-impress/winter-update/" },
+          { "label": "No-VIP Themes Database", "href": "/dress-to-impress/themes/" },
+          { "label": "Ranks & Style Showdown", "href": "/dress-to-impress/ranks-and-style-showdown/" }
+        ]
+      },
+      {
+        "heading": "Quick Jump Tools",
+        "links": [
+          { "label": "Copy Active Codes", "href": "/dress-to-impress/codes/#codes-table" },
+          { "label": "Snowflake Shop Calculator", "href": "/dress-to-impress/winter-update/#snowflake-calculator" },
+          { "label": "Day 1–6 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
+          { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" },
+          { "label": "Style Showdown Rewards", "href": "/dress-to-impress/ranks-and-style-showdown/#style-showdown" }
+        ]
+      }
+    ],
+    "official": [
+      { "label": "Play on Roblox", "href": "https://www.roblox.com/games/15101393044/Dress-To-Impress" },
+      { "label": "Official DLC Portal", "href": "https://playdresstoimpress.com/" }
+    ],
+    "info": [
+      { "label": "About", "href": "/dress-to-impress/about/" },
+      { "label": "Contact", "href": "/dress-to-impress/contact/" },
+      { "label": "Privacy", "href": "/privacy#dress-to-impress" },
+      { "label": "More games", "href": "/games-like-dressmaker" }
+    ]
+  }
+}

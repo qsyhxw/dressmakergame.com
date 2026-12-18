@@ -1,0 +1,202 @@
+{
+  "updated": "2026-12-18",
+  "updated_display": "December 18, 2026",
+  "launch_date": "2026-12-12",
+  "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
+  "santas_workshop_payout_ref": 2400,
+  "shop_items": [
+    {
+      "id": "noir-bodysuit",
+      "name": "Noir Bodysuit",
+      "category": "Full Outfit",
+      "cost": 93000,
+      "priority": "High",
+      "note": "Highest-cost winter garment; strong base for Dark Coquette, Avant-Garde, and Gala themes."
+    },
+    {
+      "id": "antlers",
+      "name": "Antlers",
+      "category": "Headwear",
+      "cost": 91000,
+      "priority": "High",
+      "note": "Signature statement headpiece for Winter, Fantasy, Forest, and Holiday themes."
+    },
+    {
+      "id": "frost-baroque-pants",
+      "name": "Frost Baroque Pants",
+      "category": "Bottom",
+      "cost": 90000,
+      "priority": "Medium",
+      "note": "Pairs with Frost Baroque Top for Royal, Rococo, and Ice Queen silhouettes."
+    },
+    {
+      "id": "marine-pleats-top",
+      "name": "Marine Pleats Top",
+      "category": "Top",
+      "cost": 74000,
+      "priority": "Medium",
+      "note": "Structured pleated top for Preppy, Sailor, and Old Money rounds."
+    },
+    {
+      "id": "cozy-cream-ice-skates",
+      "name": "Cozy Cream Ice Skates",
+      "category": "Footwear",
+      "cost": 71000,
+      "priority": "High",
+      "note": "Instant visual read for Winter, Sports, and Ice Skating runway themes."
+    },
+    {
+      "id": "frost-baroque-top",
+      "name": "Frost Baroque Top",
+      "category": "Top",
+      "cost": 65000,
+      "priority": "Medium",
+      "note": "Ornate winter bodice usable even without buying the matching pants."
+    },
+    {
+      "id": "marine-pleats-pants",
+      "name": "Marine Pleats Pants",
+      "category": "Bottom",
+      "cost": 53000,
+      "priority": "Medium",
+      "note": "Clean tailored trousers usable year-round outside holiday themes."
+    },
+    {
+      "id": "marine-pleats-hat",
+      "name": "Marine Pleats Hat",
+      "category": "Headwear",
+      "cost": 45000,
+      "priority": "Low",
+      "note": "Optional headwear piece to complete the Marine Pleats set."
+    },
+    {
+      "id": "marine-pleats-necklace",
+      "name": "Marine Pleats Necklace",
+      "category": "Accessory",
+      "cost": 30000,
+      "priority": "Low",
+      "note": "Subtle accent jewelry; buy after core silhouettes and footwear."
+    },
+    {
+      "id": "diamond-heels",
+      "name": "Diamond Heels",
+      "category": "Footwear",
+      "cost": 25000,
+      "priority": "High",
+      "note": "Returning fan-favorite heels at a modest price; highest cost-to-utility value in the shop."
+    },
+    {
+      "id": "gingerbread-tray",
+      "name": "Gingerbread Tray",
+      "category": "Prop",
+      "cost": 15000,
+      "priority": "Medium",
+      "note": "Cheapest winter prop; easy instant read for Chef, Cozy, and Holiday themes."
+    }
+  ],
+  "minigames": [
+    {
+      "name": "Santa's Workshop (Gift Wrapping & Delivery)",
+      "location": "Behind the red double-decker bus on the Freeplay London map",
+      "speed_tier": "Fastest Repeatable",
+      "reported_yield": "~2,400 Snowflakes per completed delivery (community-reported)",
+      "tip": "Wrap the gift inside the workshop and sprint directly to the marked recipient NPC to chain deliveries back-to-back."
+    },
+    {
+      "name": "Hall of Fame Daily Tasks",
+      "location": "Daily task menu (resets daily)",
+      "speed_tier": "Best Lump Sum",
+      "reported_yield": "~1,000–2,000 Snowflakes per completed task set (community-reported)",
+      "tip": "Clear daily tasks first every session before grinding repeatable minigames."
+    },
+    {
+      "name": "Ice Skating Rink",
+      "location": "Center of the snowy London Freeplay map",
+      "speed_tier": "Steady Passive Loop",
+      "reported_yield": "Continuous respawning pickups on the ice",
+      "tip": "Trace wide outer loops to collect snowflake clusters while keeping distance from patrolling polar bears."
+    },
+    {
+      "name": "Snowman Memory / Lana Elf Shuffle",
+      "location": "Right side of the festive minigames building",
+      "speed_tier": "Medium Burst",
+      "reported_yield": "Completion payout per successful guess",
+      "tip": "Zoom the camera slightly above the snowmen so you never lose sight of the hat containing Lana Elf."
+    },
+    {
+      "name": "Cookie Cutter",
+      "location": "Inside the festive minigames building",
+      "speed_tier": "Slowest for Farming",
+      "reported_yield": "Themed badge + modest snowflake reward",
+      "tip": "Play until you unlock the badge, then switch to Santa's Workshop or Ice Skating for currency grinding."
+    }
+  ],
+  "advent_days": [
+    {
+      "day": 1,
+      "date": "2026-12-12",
+      "server_type": "Freeplay or Regular (Dressing Lobby)",
+      "location": "Behind the Christmas outfit display podium opposite Lana's Salon, hanging on the small Christmas tree between two mannequins.",
+      "reward": "Icy Headpiece / Crown (with gem toggle)"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-13",
+      "server_type": "Regular / Casual (Intermission Lobby)",
+      "location": "Walk outside the intermission lobby into the snowy London street, look at the pink building corner beside the top-hat snowman, and check the top curve of the giant red-and-white candy cane.",
+      "reward": "Contrast Hat"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-14",
+      "server_type": "Freeplay or Regular (Main Lobby)",
+      "location": "Inside the decorated Christmas tree near the skin-tone station / train display area.",
+      "reward": "Cozy Cream Bag (check in-game popup on claim)"
+    },
+    {
+      "day": 4,
+      "date": "2026-12-15",
+      "server_type": "Regular / Casual (Intermission Lobby)",
+      "location": "Inside the between-rounds intermission lobby, directly underneath the Weekly Wins leaderboard.",
+      "reward": "DTI Logo Snowglobe"
+    },
+    {
+      "day": 5,
+      "date": "2026-12-16",
+      "server_type": "Freeplay (Dressing Area)",
+      "location": "Tucked into the green Christmas garland trim on the left side near the skin-tone station.",
+      "reward": "Elf Shoes"
+    },
+    {
+      "day": 6,
+      "date": "2026-12-17",
+      "server_type": "Regular / Casual (Intermission Lobby Outdoor)",
+      "location": "Step outside the post-round intermission lobby and check the festive wooden holiday market stalls; the Lana Elf is tied onto a stall post.",
+      "reward": "Contrast Skirt"
+    }
+  ],
+  "ui_changes": [
+    "Dressing booth outfit save cap increased from 35 to 40 saved slots.",
+    "Lashes and ears relocated out of dressing booths into Lana's Salon / makeup menu (old settings ear toggle removed).",
+    "Patterns menu overhauled with category filtering plus an average-color fallback if a texture fails to load.",
+    "Standard runway rounds do not drop Snowflakes—switch to Freeplay minigames and Daily Tasks to farm winter currency."
+  ],
+  "faqs": [
+    {
+      "q": "Do regular Dress to Impress runway rounds give Snowflakes?",
+      "a": "No. Standard runway voting rounds award Stars and Pink Cash rather than Snowflakes. Farm Snowflakes in Freeplay London minigames (Santa's Workshop, Ice Skating, Snowman Shuffle) and Daily Tasks."
+    },
+    {
+      "q": "How many Snowflakes does it take to buy all 11 core Snowflake Shop items?",
+      "a": "Buying all 11 listed winter items (from the 15,000 Gingerbread Tray up to the 93,000 Noir Bodysuit) totals 652,000 Snowflakes. Start with high-utility pieces like Diamond Heels (25,000), Cozy Cream Ice Skates (71,000), and Antlers (91,000) if you have limited playtime."
+    },
+    {
+      "q": "What happens if you miss a day on the Winter Advent Calendar?",
+      "a": "Missed Advent Calendar days can typically be unlocked using Robux (community-reported at 99 Robux per missed day) so you can still qualify for the 15-day completion bonus outfit before December 31, 2026."
+    },
+    {
+      "q": "Why can I not find the Day 2, Day 4, or Day 6 Lana Elf doll in Freeplay?",
+      "a": "Those dolls spawn in the post-round intermission lobby rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-18",
+  "updated_display": "December 18, 2026",
+  "pro_server_stars": 3000,
+  "ranks": [
+    { "tier": 1, "name": "New Model", "min_stars": 0, "max_stars": 49, "reward": "None (Starting Rank)", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 2, "name": "Rising Star", "min_stars": 50, "max_stars": 199, "reward": "None", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 3, "name": "Aspiring Model", "min_stars": 200, "max_stars": 499, "reward": "None", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 4, "name": "Fashionista", "min_stars": 500, "max_stars": 999, "reward": "None", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 5, "name": "Glamourista", "min_stars": 1000, "max_stars": 1499, "reward": "None", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 6, "name": "Fashion Maven", "min_stars": 1500, "max_stars": 2999, "reward": "Fashion Maven Nails (community-reported)", "server_perk": "Regular & Freeplay Servers" },
+    { "tier": 7, "name": "Runway Queen", "min_stars": 3000, "max_stars": 5999, "reward": "Runway Queen Bag", "server_perk": "Unlocks Pro Servers (3,000+ Stars)" },
+    { "tier": 8, "name": "Trend Setter", "min_stars": 6000, "max_stars": 14999, "reward": "Trend-Setter Skirt (large ruffled gown skirt)", "server_perk": "Pro Servers" },
+    { "tier": 9, "name": "Runway Diva", "min_stars": 15000, "max_stars": 24999, "reward": "Runway Diva Crown (spiked gold headpiece)", "server_perk": "Pro Servers" },
+    { "tier": 10, "name": "Top Model", "min_stars": 25000, "max_stars": 49999, "reward": "Silk Robe", "server_perk": "Pro Servers" },
+    { "tier": 11, "name": "Glamour Elite", "min_stars": 50000, "max_stars": 74999, "reward": "None currently listed", "server_perk": "Pro Servers" },
+    { "tier": 12, "name": "Fashion Mogul", "min_stars": 75000, "max_stars": 99999, "reward": "None currently listed", "server_perk": "Pro Servers" },
+    { "tier": 13, "name": "Supernova", "min_stars": 100000, "max_stars": 149999, "reward": "Supernova Crown", "server_perk": "Pro Servers" },
+    { "tier": 14, "name": "Fashion Goddess", "min_stars": 150000, "max_stars": null, "reward": "Max Rank Status Title", "server_perk": "Pro Servers (Top Ceiling)" }
+  ],
+  "showdown_rewards": [
+    { "wins": 1, "item": "Style Showdown Dress", "note": "First competitive match win reward." },
+    { "wins": 2, "item": "Style Showdown Gloves", "note": "Second match win unlocks matching dark gloves." },
+    { "wins": 3, "item": "Style Showdown Headpiece", "note": "Third win completes the signature Style Showdown 3-piece set." }
+  ],
+  "showdown_modifiers": [
+    {
+      "modifier": "Mystery Themes",
+      "impact": "Part or all of the round brief is obscured or revealed with tight time remaining.",
+      "counter": "Grab a versatile base silhouette (corset + skirt or sleek gown) in the first 45 seconds so you only need color and prop swaps once confirmed."
+    },
+    {
+      "modifier": "Red Light Green Light",
+      "impact": "Movement freezes periodically while dressing, cutting usable closet walk time.",
+      "counter": "Stay inside one clothing wing and use saved color swatches or quick pattern presets instead of sprinting across the map."
+    },
+    {
+      "modifier": "Desaturate",
+      "impact": "Colors are stripped or muted, flattening outfits that rely only on bright hues.",
+      "counter": "Prioritize bold silhouette contrast, layered skirts, lace textures, and visible props so your look still pops in monochrome."
+    },
+    {
+      "modifier": "Out for Lunch / Restricted Items",
+      "impact": "Certain closet areas or item choices are temporarily restricted during the 3-minute round.",
+      "counter": "Open your redeemed Codes tab immediately—free code dresses and outerwear bypass crowded racks and save critical seconds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the highest rank in Dress to Impress?",
+      "a": "Fashion Goddess is the highest rank in Dress to Impress, requiring 150,000 or more Stars."
+    },
+    {
+      "q": "Where do you equip unlocked Dress to Impress rank rewards?",
+      "a": "Step into a dressing booth and open the Trophy / Achievements Collection tab to equip rank unlocks such as the Runway Queen Bag, Trend-Setter Skirt, Runway Diva Crown, Silk Robe, and Supernova Crown."
+    },
+    {
+      "q": "Why did I lose Style Stars in Style Showdown?",
+      "a": "Voting is mandatory in Style Showdown. Failing to cast votes for other contestants during the runway phase triggers a Style Star penalty that can push you into elimination."
+    },
+    {
+      "q": "How many Style Showdown wins do you need for the full exclusive set?",
+      "a": "You need 3 total wins in Style Showdown to unlock the full core set: 1 win for the Dress, 2 wins for the Gloves, and 3 wins for the Headpiece."
+    }
+  ]
+}

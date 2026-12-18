@@ -1,0 +1,384 @@
+{
+  "updated": "2026-12-18",
+  "updated_display": "December 18, 2026",
+  "themes": [
+    {
+      "id": "acubi",
+      "theme": "Acubi",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Fitted baby tee or cutout long sleeve + baggy cargo pants or pleated micro skirt + leg warmers + chunky sneakers + headphones",
+      "palette": "Charcoal gray + washed black + muted off-white",
+      "free_code_item": "LANA (leg warmers) · KREEK (beanie)",
+      "avoid": "Skip neon brights, ballgowns, and oversized glitter—Acubi is minimalist subversive streetwear."
+    },
+    {
+      "id": "avant-garde",
+      "theme": "Avant-Garde",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Structured layered dresses + sculpted shoulder/bow accents + dramatic heels + editorial monochrome makeup",
+      "palette": "Jet black + stark white + 1 metallic silver or crimson accent",
+      "free_code_item": "PIXIIUWU (sculpted long dress) · S3M_0W3N_Y4Y (staff prop)",
+      "avoid": "Do not submit a standard prom gown; push silhouette volume and bold color blocking."
+    },
+    {
+      "id": "coquette",
+      "theme": "Coquette",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Lace corset or cardigan + ruffled mini skirt + knee-high socks + Mary Janes + pearl jewelry",
+      "palette": "Blush pink + ivory cream + soft pearl white",
+      "free_code_item": "LANABOW (pink bow) · TEKKYOOZ (pearl purse) · ELLA (skirt)",
+      "avoid": "Keep hair ribbons and lace clean rather than stacking heavy leather or dark streetwear."
+    },
+    {
+      "id": "dark-coquette",
+      "theme": "Dark Coquette",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Corset bodice + layered lace skirt + tights + heeled boots + ribbon bow recolored deep burgundy",
+      "palette": "Deep oxblood red + jet black + antique lace cream",
+      "free_code_item": "LANABOW (recolored wine red) · LABOOTS (black heeled boots)",
+      "avoid": "Avoid pure punk spikes; keep feminine ribbons and lace intact in a moody palette."
+    },
+    {
+      "id": "old-money",
+      "theme": "Old Money",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Knit sweater vest or collared shirt + tailored pleated skirt or trousers + loafers or low heels + subtle pearls + sunglasses",
+      "palette": "Cream beige + navy blue + warm camel brown",
+      "free_code_item": "1CON1CF4TMA (sweater dress) · TEKKYOOZ (pearl purse)",
+      "avoid": "Skip loud neon patterns, oversized logos, and club glitter—quiet tailoring wins votes."
+    },
+    {
+      "id": "y2k",
+      "theme": "Y2K",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Velour tracksuit or halter top + low-rise denim/cargo skirt + platform boots + tiny tinted sunglasses + mini shoulder bag",
+      "palette": "Baby pink + metallic silver + icy denim blue",
+      "free_code_item": "BELALASLAY (jacket + halter) · LEAHASHE (tracksuit) · D1ORST4R (bag)",
+      "avoid": "Avoid Victorian lace or minimalist beige; lean into shiny textures and early-2000s proportions."
+    },
+    {
+      "id": "gyaru",
+      "theme": "Gyaru",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Off-shoulder top + micro denim skirt + chunky fur-look leg warmers + platform boots + big layered blonde hair + dramatic lashes",
+      "palette": "Hot pink + leopard/warm tan + crisp white",
+      "free_code_item": "LANA (leg warmers) · SUBM15CY (lashes) · IBELLASLAY (pigtails)",
+      "avoid": "Do not pick plain natural makeup—bold eye makeup and volume hair are essential reads."
+    },
+    {
+      "id": "cyberpunk",
+      "theme": "Cyberpunk",
+      "category": "Aesthetics",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Fitted biker jacket + asymmetric skirt or cargo pants + high boots + visor/helmet + neon metallic accents",
+      "palette": "Matte black + electric cyan + neon magenta",
+      "free_code_item": "ANGELT4NKED (cat biker helmet) · ITSJUSTNICHOLAS (biker jacket)",
+      "avoid": "Avoid pastel cottagecore fabrics; stick to dark matte bases with one glowing accent tone."
+    },
+    {
+      "id": "goth",
+      "theme": "Goth",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Corset top + tiered dark maxi/mini skirt + fishnets or tights + platform heeled boots + dark smokey makeup",
+      "palette": "Pitch black + silver hardware + optional plum or crimson",
+      "free_code_item": "LABOOTS (black boots) · KITTYUUHH (black cat companion)",
+      "avoid": "Avoid bright cheerful face presets; swap to pale or smokey lip tones before walking."
+    },
+    {
+      "id": "cottagecore",
+      "theme": "Cottagecore",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Puff-sleeve dress + apron/ribbon waist layering + braided updo + woven basket or floral accessory + flats",
+      "palette": "Sage green + buttercream + dusty rose",
+      "free_code_item": "VANILLAMACE (headscarf) · ELLA (tiered skirt recolored cream)",
+      "avoid": "Avoid glossy vinyl textures or dark neon colors."
+    },
+    {
+      "id": "frutiger-aero",
+      "theme": "Frutiger Aero",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Glossy translucent-look layered dress or sporty Y2K set + iridescent accessories + sleek glossy hair",
+      "palette": "Sky cyan + fresh lime green + glossy white",
+      "free_code_item": "PIXIIUWU (iridescent dress recolored aqua/white) · D1ORST4R (bow/bag)",
+      "avoid": "Skip dark cyberpunk black; Frutiger Aero is bright, optimistic late-2000s aquatic glass."
+    },
+    {
+      "id": "visual-kei",
+      "theme": "Visual Kei",
+      "category": "Aesthetics",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Ruffled blouse + structured dark jacket + asymmetrical layered skirt/pants + dramatic boots + teased spiky or layered hair",
+      "palette": "Black + crimson red + antique silver",
+      "free_code_item": "ITSJUSTNICHOLAS (jacket) · LABOOTS (boots) · S3M_0W3N_Y4Y (staff)",
+      "avoid": "Avoid casual t-shirts; theatrical rock-aristocrat layering is the key visual signal."
+    },
+    {
+      "id": "streetwear",
+      "theme": "Streetwear",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Oversized hoodie or cropped jacket + cargo pants or layered shorts + sneakers + cap/beanie + crossbody bag",
+      "palette": "Black + olive or cobalt blue + crisp white",
+      "free_code_item": "CH00P1E_B4CK_AGA1N (streetwear set) · KREEK (beanie)",
+      "avoid": "Avoid formal ballgowns or heels that break the urban silhouette."
+    },
+    {
+      "id": "clean-girl",
+      "theme": "Clean Girl",
+      "category": "Aesthetics",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Sleek bun + matching neutral athleisure or trench set + gold hoop earrings + minimal neutral handbag",
+      "palette": "Warm taupe + ivory white + brushed gold",
+      "free_code_item": "LEAHASHE (matching set in cream/taupe) · TEKKYOOZ (purse)",
+      "avoid": "Do not over-layer bulky skirts or heavy goth makeup."
+    },
+    {
+      "id": "harajuku",
+      "theme": "Harajuku",
+      "category": "Aesthetics",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Layered graphic top + colorful pleated skirt + leg warmers + chunky shoes + multi-tone pigtails + plush/bow props",
+      "palette": "Pastel pink + lemon yellow + sky blue",
+      "free_code_item": "IBELLASLAY (pigtails) · LANA (leg warmers) · CA11MEHHALEY (bear ears)",
+      "avoid": "Avoid plain monochrome minimalism; playful layering and accessories drive votes."
+    },
+    {
+      "id": "roaring-20s",
+      "theme": "Roaring 20s (1920s)",
+      "category": "Decades & History",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Drop-waist sequined/beaded mini dress + feather or jewel headband + long pearl necklace + short bob or finger-wave hair + heels",
+      "palette": "Champagne gold + jet black + pearl white",
+      "free_code_item": "SUBM15CY (pearl necklace) · UMOYAE (beaded/sparkle mini recolored gold)",
+      "avoid": "Avoid long loose beach hair and modern sneakers."
+    },
+    {
+      "id": "1950s",
+      "theme": "1950s",
+      "category": "Decades & History",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Fitted cardigan or halter bodice + full knee-length polka-dot skirt + scarf + cat-eye makeup + curled updo or ponytail",
+      "palette": "Cherry red + crisp white + pastel sky blue",
+      "free_code_item": "VANILLAMACE (headscarf) · LANABOW (ribbon tie)",
+      "avoid": "Avoid baggy 90s cargos or Y2K metallics."
+    },
+    {
+      "id": "1980s",
+      "theme": "1980s",
+      "category": "Decades & History",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Off-shoulder top or sporty jacket + mini skirt or leggings + bright leg warmers + big voluminous hair + bold blush",
+      "palette": "Electric magenta + bright turquoise + neon yellow",
+      "free_code_item": "LANA (leg warmers recolored neon) · BELALASLAY (off-shoulder top)",
+      "avoid": "Do not use muted beige palettes; high-contrast neon and volume hair sell the era."
+    },
+    {
+      "id": "1990s",
+      "theme": "1990s",
+      "category": "Decades & History",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Plaid flannel/jacket over slip dress or baby tee + distressed denim or plaid skirt + combat boots + choker",
+      "palette": "Washed denim + burgundy plaid + matte black",
+      "free_code_item": "ITSJUSTNICHOLAS (black jacket) · LABOOTS (boots)",
+      "avoid": "Keep fabrics matte and casual rather than glossy Y2K cyber."
+    },
+    {
+      "id": "regency-era",
+      "theme": "Regency Era",
+      "category": "Decades & History",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Empire-waist pastel gown + puff sleeves + opera gloves + pearl necklace + high curly updo with tiara or ribbon",
+      "palette": "Powder blue + soft cream + metallic gold",
+      "free_code_item": "PIXIIUWU (long gown recolored pastel) · TEKKYOOZ (pearl purse) · SUBM15CY (necklace)",
+      "avoid": "Skip modern dark denim, sneakers, and heavy black eyeliner."
+    },
+    {
+      "id": "victorian",
+      "theme": "Victorian",
+      "category": "Decades & History",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "High-neck lace blouse + structured corset + full floor-length skirt + cameo/pearl jewelry + low chignon bun + lace boots",
+      "palette": "Deep emerald or burgundy + ivory lace + charcoal",
+      "free_code_item": "LABOOTS (heeled boots) · PIXIIUWU (long skirt base)",
+      "avoid": "Avoid short club mini dresses; full-length structured coverage defines Victorian styling."
+    },
+    {
+      "id": "rococo",
+      "theme": "Rococo",
+      "category": "Decades & History",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Ornate corset + maximalist layered pastel ballgown + bows + pearls + powdered white/pastel towering updo",
+      "palette": "Powder pink + baby blue + gilded gold",
+      "free_code_item": "LANADOLLDRESS (layered dress base) · LANABOW (hair bow) · SUBM15CY (pearls)",
+      "avoid": "Do not go minimalist; Rococo rewards pastel maximalism and pale high hair."
+    },
+    {
+      "id": "medieval",
+      "theme": "Medieval",
+      "category": "Decades & History",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Long velvet-textured gown + corset bodice + braided hair + headpiece/crown + fantasy staff or lantern prop",
+      "palette": "Forest green + burnished gold + dark brown",
+      "free_code_item": "S3M_0W3N_Y4Y (staff/axe prop) · PIXIIUWU (long dress base)",
+      "avoid": "Avoid modern sunglasses, headphones, or mini handbags."
+    },
+    {
+      "id": "steampunk",
+      "theme": "Steampunk",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Tricky",
+      "no_vip_pieces": "Corset over white ruffled shirt + asymmetric layered skirt + leather-look jacket + laced boots + goggles/hat",
+      "palette": "Warm copper bronze + espresso brown + antique cream",
+      "free_code_item": "ITSJUSTNICHOLAS (jacket recolored brown) · LABOOTS (boots)",
+      "avoid": "Avoid neon cyber colors; stick to Victorian silhouettes in warm brass and leather tones."
+    },
+    {
+      "id": "mermaid-ocean",
+      "theme": "Mermaid / Sirens",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Mermaid tail and matching shell top + pearl jewelry + long wavy hair + shimmering aquatic makeup",
+      "palette": "Seafoam teal + iridescent lavender + pearl silver",
+      "free_code_item": "M3RM4ID (mermaid tail & top) · SUBM15CY (pearl necklace)",
+      "avoid": "Recolor the default orange mermaid set to teal, coral, or pearl so your look stands out from base presets."
+    },
+    {
+      "id": "fairy",
+      "theme": "Fairy / Enchanted",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Layered sheer/pastel gown + delicate floral or ribbon accents + glowing wand + soft pastel makeup",
+      "palette": "Lilac + mint green + soft shimmer gold",
+      "free_code_item": "PIXIIUWU (iridescent pixie dress) · 3NCHANTEDD1ZZY (fairy wand)",
+      "avoid": "Avoid heavy winter boots; keep footwear light and color-matched."
+    },
+    {
+      "id": "vampire",
+      "theme": "Vampire",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Structured dark corset + floor-length gothic dress + choker + dramatic heels + pale skin tone + crimson lip",
+      "palette": "Blood crimson + obsidian black + silver",
+      "free_code_item": "LABOOTS (black boots) · KITTYUUHH (black cat)",
+      "avoid": "Do not forget to adjust skin tone and eye/lip makeup—outfit alone reads as regular prom without vampire face styling."
+    },
+    {
+      "id": "met-gala",
+      "theme": "Met Gala",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "High-drama layered ballgown + sculptural train or headpiece + opera gloves + glittering heels + statement prop",
+      "palette": "Liquid gold + jet black + crystal white",
+      "free_code_item": "PIXIIUWU (long gown) · MEGANPLAYSBOOTS (glitter boots) · 3NCHANTEDD1ZZY (scepter)",
+      "avoid": "Never wear a plain single-layer cocktail dress—Met Gala voters reward dramatic silhouette and theme commitment."
+    },
+    {
+      "id": "red-carpet",
+      "theme": "Red Carpet / Award Show",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Sleek evening gown + pearl or diamond necklace + clutch purse + polished updo + radiant glam makeup",
+      "palette": "Emerald green or champagne gold + metallic silver",
+      "free_code_item": "TEKKYOOZ (pearl handbag) · SUBM15CY (necklace & lashes)",
+      "avoid": "Avoid bulky backpacks, sneakers, or comedy props."
+    },
+    {
+      "id": "winter-wonderland",
+      "theme": "Winter Wonderland / Frost",
+      "category": "Fantasy & Glamour",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Layered winter coat or icy gown + fur-trimmed accessories + ice skates or winter boots + snowflake/silver palette",
+      "palette": "Glacier ice blue + snow white + metallic silver",
+      "free_code_item": "SNOWBALL (winter puppy pet) · KREEK (beanie recolored white)",
+      "avoid": "Do not rely on summer sandals; match outerwear and wintry footwear."
+    },
+    {
+      "id": "boss-ceo",
+      "theme": "Boss / Office Siren",
+      "category": "Events & Everyday",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Tailored blazer or structured sweater dress + pencil skirt or trousers + rectangular glasses + sleek bun + structured handbag + heels",
+      "palette": "Charcoal gray + crisp white + burgundy accent",
+      "free_code_item": "1CON1CF4TMA (structured dress) · TEKKYOOZ (handbag) · LABOOTS (heels)",
+      "avoid": "Skip fantasy wands or casual slippers; crisp glasses and a structured bag immediately signal the brief."
+    },
+    {
+      "id": "going-to-bed",
+      "theme": "Going to Bed / Sleepover",
+      "category": "Events & Everyday",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Oversized sleep shirt or matching silk-look pajama set + plush bunny slippers + messy bun + plush/pet prop",
+      "palette": "Pastel lavender + cloud white + soft pink",
+      "free_code_item": "ASHLEYBUNNI (bunny slippers) · CA11MEHHALEY (bear onesie & ears) · SNOWBALL (puppy)",
+      "avoid": "Avoid heavy evening heels; slippers and a relaxed hairstyle make the character story instantly readable."
+    },
+    {
+      "id": "beach-day",
+      "theme": "Beach Day / Pool Party",
+      "category": "Events & Everyday",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Swimwear base + sheer cover-up skirt + sunglasses + sun hat + sandals + tote bag",
+      "palette": "Coral peach + turquoise + sandy cream",
+      "free_code_item": "ELLA (light cover-up skirt) · D1ORST4R (bag)",
+      "avoid": "Pick a specific persona (surfer, resort guest, lifeguard) instead of wearing plain unstyled swimwear."
+    },
+    {
+      "id": "tennis-sporty",
+      "theme": "Tennis Match / Athletic",
+      "category": "Events & Everyday",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Fitted athletic tank or polo + pleated tennis skirt + high socks + sneakers + high ponytail + headband/visor",
+      "palette": "Crisp white + Wimbledon emerald green + navy trim",
+      "free_code_item": "LANA (athletic top & shorts) · LEAHASHE (tracksuit layers)",
+      "avoid": "Avoid long sweeping gowns or formal clutches."
+    },
+    {
+      "id": "popstar",
+      "theme": "Popstar / Concert",
+      "category": "Events & Everyday",
+      "difficulty": "Popular",
+      "no_vip_pieces": "Sparkly stage minidress + glittery knee boots + high ponytail or waves + bold stage makeup + microphone/star accessory",
+      "palette": "Hot pink + holographic silver + black",
+      "free_code_item": "UMOYAE (stage minidress) · MEGANPLAYSBOOTS (glitter boots)",
+      "avoid": "Avoid muted office colors; shine and dramatic boots read clearly across the runway."
+    },
+    {
+      "id": "detective-spy",
+      "theme": "Detective / Secret Agent",
+      "category": "Events & Everyday",
+      "difficulty": "Medium",
+      "no_vip_pieces": "Long trench coat or sleek black biker jacket + tailored pants + dark sunglasses + sleek hair + heeled boots",
+      "palette": "Camel tan or matte black + deep espresso + crisp white",
+      "free_code_item": "ITSJUSTNICHOLAS (black jacket) · LABOOTS (boots)",
+      "avoid": "Avoid bright pastel bows; stick to sharp monochrome or classic trench styling."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you win Dress to Impress themes without buying VIP?",
+      "a": "Yes. Combining free code items (such as PIXIIUWU, LANA, ITSJUSTNICHOLAS, M3RM4ID, and LABOOTS) with a strict 2+1 color palette and matching makeup consistently outperforms cluttered VIP looks."
+    },
+    {
+      "q": "What is the 2+1 color rule for Dress to Impress runways?",
+      "a": "Pick two main colors for your core garments (for example, black and cream) and one accent color repeated on your bag, jewelry, or hair accessory so the outfit reads cleanly under runway lights."
+    },
+    {
+      "q": "How do you make simple themes like Going to Bed or Beach Day stand out?",
+      "a": "Build around a clear character story—such as a cozy sleepover host with bunny slippers and a pet companion, or a poolside resort guest with sunglasses and a coordinated cover-up—rather than wearing a single plain garment."
+    },
+    {
+      "q": "How many themes exist in Dress to Impress?",
+      "a": "Dress to Impress rotates through more than 350 official themes across aesthetics, historical decades, fantasy genres, and everyday events. This database focuses on the most frequently searched and commonly misunderstood prompts."
+    }
+  ]
+}
