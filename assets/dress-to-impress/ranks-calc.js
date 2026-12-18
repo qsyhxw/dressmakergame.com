@@ -7,6 +7,7 @@
   var outTop = document.getElementById("rank-max-gap");
   if (!starsInput || !table || !outRank || !outNext || !outPro || !outTop) return;
 
+  var PRO_STARS = parseInt(table.getAttribute("data-pro-stars") || "3000", 10) || 3000;
   var rows = Array.prototype.slice.call(table.querySelectorAll("tbody tr[data-min-stars]"));
   var tiers = rows.map(function (tr) {
     return {
@@ -16,14 +17,23 @@
       reward: tr.getAttribute("data-reward") || "None"
     };
   });
+  var MAX_STARS = parseInt(table.getAttribute("data-max-stars") || "", 10) || (tiers.length ? tiers[tiers.length - 1].min : 150000);
+  var MAX_NAME = tiers.length ? tiers[tiers.length - 1].name : "Fashion Goddess";
 
   function fmt(n) {
     return n.toLocaleString("en-US");
   }
 
+  function parseNonNegInt(inputEl) {
+    var raw = (inputEl.value || "").trim();
+    if (!raw) return 0;
+    var n = Number(raw);
+    if (!isFinite(n) || n < 0) return 0;
+    return Math.floor(n);
+  }
+
   function update() {
-    var raw = parseInt(starsInput.value || "0", 10);
-    var stars = isNaN(raw) ? 0 : Math.max(0, raw);
+    var stars = parseNonNegInt(starsInput);
     var idx = 0;
     for (var i = 0; i < tiers.length; i++) {
       if (stars >= tiers[i].min) idx = i;
@@ -41,15 +51,15 @@
     } else {
       outNext.textContent = "Max rank reached";
     }
-    if (stars >= 3000) {
-      outPro.textContent = "Unlocked (3,000+)";
+    if (stars >= PRO_STARS) {
+      outPro.textContent = "Unlocked (" + fmt(PRO_STARS) + "+)";
     } else {
-      outPro.textContent = fmt(3000 - stars) + " Stars needed";
+      outPro.textContent = fmt(PRO_STARS - stars) + " Stars needed";
     }
-    if (stars >= 150000) {
-      outTop.textContent = "Fashion Goddess";
+    if (stars >= MAX_STARS) {
+      outTop.textContent = MAX_NAME;
     } else {
-      outTop.textContent = fmt(150000 - stars) + " Stars";
+      outTop.textContent = fmt(MAX_STARS - stars) + " Stars";
     }
   }
 

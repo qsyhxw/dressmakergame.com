@@ -15,7 +15,7 @@
   var btnClear = document.getElementById("pick-clear-items");
   if (!tbody || !outCount || !outCost || !outRemain || !outRuns) return;
 
-  var PAYOUT = 2400;
+  var PAYOUT = parseInt(table.getAttribute("data-payout") || "2400", 10) || 2400;
   var rows = Array.prototype.slice.call(tbody.querySelectorAll("tr[data-shop-row]"));
   var emptyRow = document.createElement("tr");
   emptyRow.id = "shop-empty-row";
@@ -28,6 +28,15 @@
 
   function fmt(n) {
     return n.toLocaleString("en-US");
+  }
+
+  function parseNonNegInt(inputEl) {
+    if (!inputEl) return 0;
+    var raw = (inputEl.value || "").trim();
+    if (!raw) return 0;
+    var n = Number(raw);
+    if (!isFinite(n) || n < 0) return 0;
+    return Math.floor(n);
   }
 
   function recalc() {
@@ -44,7 +53,7 @@
         tr.classList.remove("is-highlight");
       }
     });
-    var owned = ownedInput ? Math.max(0, parseInt(ownedInput.value || "0", 10) || 0) : 0;
+    var owned = parseNonNegInt(ownedInput);
     var remain = Math.max(0, total - owned);
     var runs = remain > 0 ? Math.ceil(remain / PAYOUT) : 0;
     outCount.textContent = selected + " / " + rows.length;

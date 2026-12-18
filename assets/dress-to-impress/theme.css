@@ -415,7 +415,13 @@ body.dress-to-impress-theme {
   .dti-calc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dti-footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.dti-scroll-hint {
+  display: none; font-size: 0.8rem; font-weight: 600; color: var(--dti-muted);
+  margin: 0 0 6px;
+}
+
 @media (max-width: 600px) {
+  .dti-scroll-hint { display: block; }
   .dti-main { padding: 14px 14px 44px; }
   .dti-main h1 { font-size: 1.48rem; margin-bottom: 6px; }
   .dti-meta { font-size: 0.82rem; margin-bottom: 10px; }

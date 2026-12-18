@@ -5,7 +5,7 @@
   "base_url": "https://dressmakergame.com/dress-to-impress/",
   "developer": "Dress To Impress Group",
   "roblox_url": "https://www.roblox.com/games/15101393044/Dress-To-Impress",
-  "dlc_portal_url": "https://playdresstoimpress.com/",
+  "dlc_portal_url": "https://playdresstoimpress.com/pages/dlc",
   "universe_id": "5203828273",
   "root_place_id": "15101393044",
   "updated": "2026-12-18",
@@ -182,7 +182,7 @@
     },
     {
       "q": "How do you redeem physical Dress to Impress doll DLC codes on mobile or iOS?",
-      "a": "On desktop, click the pink DLC Code button at the top of the in-game Codes popup. On mobile or iOS devices without the in-game DLC button, redeem your token through the official playdresstoimpress.com web portal and log into the game within 24 hours to receive the item."
+      "a": "On desktop, click the pink DLC Code button at the top of the in-game Codes popup. On mobile or iOS devices without the in-game DLC button, redeem your token through the official playdresstoimpress.com/pages/dlc web portal and log into the game within 24 hours to receive the item."
     },
     {
       "q": "How many Stars do you need to unlock Pro Servers in Dress to Impress?",
@@ -216,7 +216,7 @@
     ],
     "official": [
       { "label": "Play on Roblox", "href": "https://www.roblox.com/games/15101393044/Dress-To-Impress" },
-      { "label": "Official DLC Portal", "href": "https://playdresstoimpress.com/" }
+      { "label": "Official DLC Portal", "href": "https://playdresstoimpress.com/pages/dlc" }
     ],
     "info": [
       { "label": "About", "href": "/dress-to-impress/about/" },

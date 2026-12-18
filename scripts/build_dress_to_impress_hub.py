@@ -440,7 +440,7 @@ def build_hub(
       </p>
       <p class="dti-hero-sub">Copy {active_count} active December 2026 codes, budget all {shop_count} Snowflake Shop items ({shop_total:,} Snowflakes total), look up {theme_count} no-VIP theme formulas, and calculate your exact Star gap across {rank_count} ranks.</p>
       <div class="dti-hero-actions">
-        <a class="dti-btn dti-btn-primary" href="/dress-to-impress/codes/">Copy {active_count} Codes</a>
+        <a class="dti-btn dti-btn-primary" href="/dress-to-impress/codes/">View {active_count} Codes</a>
         <a class="dti-btn dti-btn-secondary" href="/dress-to-impress/winter-update/">Snowflake Calc</a>
       </div>
     </div>
@@ -461,6 +461,7 @@ def build_hub(
         <a class="dti-btn dti-btn-primary dti-btn-sm" href="/dress-to-impress/codes/">View All {active_count} Codes</a>
       </div>
     </div>
+    <p class="dti-scroll-hint">Swipe table horizontally to access the Copy buttons &rarr;</p>
     <div class="dti-table-wrap" style="margin:0;">
       <table class="dti-table">
         <thead>
@@ -611,7 +612,7 @@ def build_codes(
   <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(codes_cfg["updated_display"])} &middot; Winter Update 2026 &middot; {active_count} active codes</p>
 
   <div class="dti-answer-box">
-    <p><strong>{active_count} active codes &middot; updated {html.escape(codes_cfg["updated_display"])}.</strong> Listed from official developer drops and cross-checked against expired lists so recently retired codes like <code>3YEARS</code>, <code>ANNIVERSARY</code>, <code>10BILLION</code>, and <code>KATSEYE</code> are kept out of the active table.{html.escape(review_note)}</p>
+    <p><strong>{active_count} active codes &middot; updated {html.escape(codes_cfg["updated_display"])}.</strong> Cross-checked across multiple community trackers and expired-code lists so recently retired codes like <code>3YEARS</code>, <code>ANNIVERSARY</code>, <code>10BILLION</code>, and <code>KATSEYE</code> are kept out of the active table. Availability may change without notice.{html.escape(review_note)}</p>
   </div>
 
   <div class="dti-filter-bar" role="region" aria-label="Filter Dress to Impress codes">
@@ -632,6 +633,7 @@ def build_codes(
     <button id="codes-reset" type="button" class="dti-btn dti-btn-secondary dti-btn-sm">Reset filters</button>
   </div>
 
+  <p class="dti-scroll-hint">Swipe table horizontally to access the Copy buttons &rarr;</p>
   <div id="codes-table" class="dti-table-wrap">
     <table id="dti-codes-table" class="dti-table">
       <thead>
@@ -815,7 +817,7 @@ def build_winter(
     <div class="dti-filter-bar">
       <div class="dti-field">
         <label for="owned-snowflakes">Your Current Snowflakes</label>
-        <input id="owned-snowflakes" type="number" min="0" step="500" value="0" inputmode="numeric">
+        <input id="owned-snowflakes" type="number" min="0" step="1" value="0" inputmode="numeric">
       </div>
       <div class="dti-field">
         <label for="shop-search">Search winter item</label>
@@ -872,7 +874,7 @@ def build_winter(
     </div>
 
     <div class="dti-table-wrap">
-      <table id="snowflake-shop-table" class="dti-table">
+      <table id="snowflake-shop-table" class="dti-table" data-payout="{payout_ref}">
         <thead>
           <tr>
             <th>Item (Tick to Budget)</th>
@@ -940,7 +942,7 @@ def build_winter(
     </div>
     <figure class="dti-figure">
       <img src="{img_map}" alt="In-game Dress to Impress Winter Update 2026 snowy map terrain decorated with oversized red-and-white candy canes" width="{mw}" height="{mh}" loading="lazy">
-      <figcaption>Snowy Winter Update 2026 outdoor event terrain featuring oversized candy canes and festive street landmarks used for daily hunts.</figcaption>
+      <figcaption>Snowy Winter Update 2026 outdoor terrain decorated with oversized red-and-white candy canes.</figcaption>
     </figure>
     <div class="dti-callout-frost">
       <p><strong>Free Winter Code Reminder:</strong> Claim the Puppy Pet code <code>SNOWBALL</code> on our <a href="/dress-to-impress/codes/">Active Codes page</a> before the seasonal event ends.</p>
@@ -1199,7 +1201,7 @@ def build_ranks(
       <li>Use a 2+1 color palette plus matching Lana Salon makeup.</li>
       <li>Reach <strong>3,000 Stars (Runway Queen)</strong> to unlock <strong>Pro Servers</strong>.</li>
       <li>Equip rank rewards inside a booth under <strong>Trophy / Achievements</strong>.</li>
-      <li>Always vote in 3-minute <strong>Style Showdown</strong> rounds to avoid penalties.</li>
+      <li>Always vote in 3-minute <strong>Style Showdown</strong> rounds—skipping votes may result in a Style Star penalty.</li>
     </ol>
   </div>
 
@@ -1215,7 +1217,7 @@ def build_ranks(
     <div class="dti-filter-bar">
       <div class="dti-field">
         <label for="current-stars">Enter Your Current Stars</label>
-        <input id="current-stars" type="number" min="0" step="100" value="0" inputmode="numeric">
+        <input id="current-stars" type="number" min="0" step="1" value="0" inputmode="numeric">
       </div>
     </div>
     <div class="dti-calc-grid" aria-live="polite">
@@ -1246,7 +1248,7 @@ def build_ranks(
     <h2>All {rank_count} Dress to Impress Ranks &amp; Unlocks</h2>
     <p class="dti-prose">Community-verified Star thresholds and unlocks across all {rank_count} ranks. Enter your Star count above to highlight your current tier automatically:</p>
     <div class="dti-table-wrap">
-      <table id="ranks-table" class="dti-table">
+      <table id="ranks-table" class="dti-table" data-pro-stars="{int(ranks_cfg['pro_server_stars'])}" data-max-stars="{int(ranks[-1]['min_stars'])}">
         <thead>
           <tr>
             <th>Rank</th>
@@ -1275,7 +1277,7 @@ def build_ranks(
     <p class="dti-prose"><strong>Style Showdown</strong> is Dress to Impress's multi-round elimination mode (minimum ~6 players to launch). Rounds compress styling time to roughly <strong>3 minutes</strong>, inject random round modifiers, require mandatory runway voting, and eliminate the lowest-scoring contestants until a final jury vote crowns the winner.</p>
     <figure class="dti-figure">
       <img src="{img_stage}" alt="In-game Dress to Impress Style Showdown stage displaying three contestants with the Vote for your 3 favorite outfits prompt" width="{stw}" height="{sth}" loading="lazy">
-      <figcaption>Style Showdown runway voting phase: always select your top choices before the timer expires to avoid automatic Style Star penalties.</figcaption>
+      <figcaption>Style Showdown runway voting phase: cast your votes before the timer ends, as skipping votes may result in a Style Star penalty.</figcaption>
     </figure>
 
     <h3>Exclusive Style Showdown Win Milestones</h3>
@@ -1449,7 +1451,28 @@ def run_self_test(pages_cfg: dict, codes_cfg: dict, winter_cfg: dict, themes_cfg
     if shop_total != 652000:
         raise RuntimeError(f"Self-test failed: Snowflake Shop sum mismatch ({shop_total} != 652000)")
 
-    print("SELF_TEST PASS: historical replay, overdue review_by, 0-active-codes, and Snowflake sum verified.")
+    # 5. Active & expired code uniqueness and zero overlap
+    act_codes = [c["code"] for c in codes_cfg["active_codes"]]
+    exp_codes = [c["code"] for c in codes_cfg["expired_codes"]]
+    if len(act_codes) != len(set(act_codes)):
+        raise RuntimeError("Self-test failed: duplicate active codes found")
+    if len(exp_codes) != len(set(exp_codes)):
+        raise RuntimeError("Self-test failed: duplicate expired codes found")
+    overlap = set(act_codes) & set(exp_codes)
+    if overlap:
+        raise RuntimeError(f"Self-test failed: codes in both active and expired: {sorted(overlap)}")
+
+    # 6. Rank tier continuity (no gaps or overlaps) & Style Showdown 3-win milestones
+    ranks = ranks_cfg["ranks"]
+    if len(ranks) != 14 or ranks[0]["min_stars"] != 0 or ranks[-1]["max_stars"] is not None:
+        raise RuntimeError("Self-test failed: rank tier count or endpoints invalid")
+    for idx in range(len(ranks) - 1):
+        if ranks[idx]["max_stars"] + 1 != ranks[idx + 1]["min_stars"]:
+            raise RuntimeError(f"Self-test failed: rank gap/overlap between tier {idx + 1} and {idx + 2}")
+    if [int(s["wins"]) for s in ranks_cfg["showdown_rewards"]] != [1, 2, 3]:
+        raise RuntimeError("Self-test failed: Style Showdown rewards must cover 1, 2, 3 wins")
+
+    print("SELF_TEST PASS: historical replay, overdue review_by, 0-active-codes, Snowflake sum, code uniqueness, rank continuity, and Showdown milestones verified.")
 
 
 def read_preserve_nl(p: Path) -> tuple[str, str]:

@@ -980,7 +980,7 @@
       "checks": [
         {
           "attrs": {
-            "src": "/assets/dress-to-impress/winter-calc.js?v=410874bb"
+            "src": "/assets/dress-to-impress/winter-calc.js?v=49a6561b"
           },
           "boolean_attrs": [
             "defer"
@@ -1026,7 +1026,7 @@
       "checks": [
         {
           "attrs": {
-            "src": "/assets/dress-to-impress/ranks-calc.js?v=51410495"
+            "src": "/assets/dress-to-impress/ranks-calc.js?v=3ce3d7f2"
           },
           "boolean_attrs": [
             "defer"
