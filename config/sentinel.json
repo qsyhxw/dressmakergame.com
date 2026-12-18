@@ -22,6 +22,27 @@
         "/ru/download/ (官方语言与翻译包状态)",
         "/ (首页当前版本与配置要求)"
       ]
+    },
+    {
+      "id": "dress-to-impress-roblox",
+      "name": "Dress to Impress Roblox 官方版本与活动标题",
+      "type": "json",
+      "url": "https://games.roblox.com/v1/games?universeIds=5203828273",
+      "fields": [
+        "data.0.id",
+        "data.0.name",
+        "data.0.updated"
+      ],
+      "monotonic_date_field": "data.0.updated",
+      "cache_bust": true,
+      "note": "仅监测 Dress To Impress (Universe 5203828273) 官方标题与 updated 时间戳变化，不自动改写页面；变化时请核查最新活动天数、新兑换码与冬季商店变动。",
+      "affected": [
+        "/dress-to-impress/ (专区首页状态栏、最新更新与活跃码预览)",
+        "/dress-to-impress/codes/ (27 个活跃码、新码与过期码核对)",
+        "/dress-to-impress/winter-update/ (2026 冬季雪花商店、小游戏与 Advent Calendar 每日 Lana Elf 位置)",
+        "/dress-to-impress/themes/ (高频主题与新服饰无 VIP 穿搭公式)",
+        "/dress-to-impress/ranks-and-style-showdown/ (14 级段位奖励与 Style Showdown 规则)"
+      ]
     }
   ]
 }
