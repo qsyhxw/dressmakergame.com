@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "updated_display": "December 19, 2026",
+  "updated": "2026-12-20",
+  "updated_display": "December 20, 2026",
   "launch_date": "2026-12-12",
   "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
   "santas_workshop_payout_ref": 2400,
@@ -180,6 +180,13 @@
       "server_type": "Freeplay or Regular (Main Dressing Lobby)",
       "location": "Go directly opposite Lana's Salon toward the large Christmas tree at the far end of the main dressing lobby and look up at the holiday wreath hanging above the male / masc mannequin display; the Lana Elf doll sits in the center of the wreath.",
       "reward": "Aveline Pattern Pack (seasonal deer & custom outfit patterns)"
+    },
+    {
+      "day": 8,
+      "date": "2026-12-19",
+      "server_type": "Freeplay or Regular (Main Lobby — Lana's Salon)",
+      "location": "Enter Lana's Salon next to the VIP room entrance in the main dressing lobby and look behind Lana's chair; the Lana Elf doll sits on the wooden shelf beside a pink present.",
+      "reward": "Light Dress"
     }
   ],
   "ui_changes": [

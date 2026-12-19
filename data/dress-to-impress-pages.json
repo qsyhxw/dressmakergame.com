@@ -8,10 +8,10 @@
   "dlc_portal_url": "https://playdresstoimpress.com/pages/dlc",
   "universe_id": "5203828273",
   "root_place_id": "15101393044",
-  "updated": "2026-12-19",
-  "updated_display": "December 19, 2026",
+  "updated": "2026-12-20",
+  "updated_display": "December 20, 2026",
   "updated_short": "Dec 2026",
-  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 19, 2026",
+  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 20, 2026",
   "contact_email": "contact@dressmakergame.com",
   "nav": [
     { "label": "Overview", "href": "/dress-to-impress/", "slug": "hub" },
@@ -36,11 +36,11 @@
       "badge": "Calculator"
     },
     {
-      "title": "Advent Calendar (Day 1–7)",
-      "desc": "Jump straight to Day 1–Day 7 Lana Elf doll hiding spots, rewards (including Day 7 Aveline Pattern Pack), and missed-day catch-up rules.",
+      "title": "Advent Calendar (Day 1–8)",
+      "desc": "Jump straight to Day 1–Day 8 Lana Elf doll hiding spots, rewards (including Day 8 Light Dress), and missed-day catch-up rules.",
       "href": "/dress-to-impress/winter-update/#advent-calendar",
       "icon": "/assets/dress-to-impress/icons/icon-advent.webp",
-      "badge": "Day 7 Live"
+      "badge": "Day 8 Live"
     },
     {
       "title": "No-VIP Theme Formula DB",
@@ -65,6 +65,12 @@
     }
   ],
   "latest_updates": [
+    {
+      "date": "2026-12-20",
+      "title": "Advent Calendar Day 8 Live: Lana's Salon Elf Spot & Light Dress",
+      "href": "/dress-to-impress/winter-update/#advent-calendar",
+      "summary": "Added the Day 8 Lana Elf hiding spot on the wooden shelf behind Lana's chair inside Lana's Salon (beside a pink present) and logged the Light Dress reward."
+    },
     {
       "date": "2026-12-19",
       "title": "Advent Calendar Day 7 Live: Lana Elf Wreath Spot & Aveline Pattern Pack",
@@ -100,7 +106,7 @@
       "format": "hub",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "slug": "codes",
@@ -122,7 +128,7 @@
       "format": "database",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "slug": "themes",
@@ -214,7 +220,7 @@
         "links": [
           { "label": "Copy Active Codes", "href": "/dress-to-impress/codes/#codes-table" },
           { "label": "Snowflake Shop Calculator", "href": "/dress-to-impress/winter-update/#snowflake-calculator" },
-          { "label": "Day 1–7 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
+          { "label": "Day 1–8 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
           { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" },
           { "label": "Style Showdown Rewards", "href": "/dress-to-impress/ranks-and-style-showdown/#style-showdown" }
         ]
