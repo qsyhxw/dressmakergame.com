@@ -250,11 +250,11 @@ def render_footer(pages_cfg: dict) -> str:
     )
 
 
-def render_related(current_slug: str, active_code_count: int, theme_count: int, rank_count: int) -> str:
+def render_related(current_slug: str, active_code_count: int, theme_count: int, rank_count: int, max_advent_day: int) -> str:
     all_cards = [
         ("hub", "/dress-to-impress/", "Dress to Impress Hub", "Overview, live active codes preview, and Winter 2026 updates."),
         ("codes", "/dress-to-impress/codes/", f"Active Codes ({active_code_count})", "Filterable copyable Roblox codes, expired checks, and mobile DLC steps."),
-        ("winter-update", "/dress-to-impress/winter-update/", "Winter Update & Snowflakes", "11-item Snowflake Shop budget calculator, minigame rates, and Day 1–6 Lana Elf spots."),
+        ("winter-update", "/dress-to-impress/winter-update/", "Winter Update & Snowflakes", f"11-item Snowflake Shop budget calculator, minigame rates, and Day 1–{max_advent_day} Lana Elf spots."),
         ("themes", "/dress-to-impress/themes/", f"No-VIP Theme Database ({theme_count})", "Searchable outfit formulas, 2+1 palettes, and free code pairings."),
         ("ranks-and-style-showdown", "/dress-to-impress/ranks-and-style-showdown/", f"Ranks ({rank_count}) & Style Showdown", "Interactive Star calculator, Pro Server unlock guide, and elimination rewards."),
     ]
@@ -364,6 +364,7 @@ def build_hub(
     theme_count = len(themes_cfg["themes"])
     shop_count = len(winter_cfg["shop_items"])
     shop_total = sum(int(i["cost"]) for i in winter_cfg["shop_items"])
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
     rank_count = len(ranks_cfg["ranks"])
 
     hero_img = "/assets/dress-to-impress/promo/hero-winter-2026.webp"
@@ -496,7 +497,7 @@ def build_hub(
       </div>
       <div class="dti-card">
         <h3>Winter Update 2026 Event</h3>
-        <p>Plan your {shop_total:,}-Snowflake shopping list, compare Santa's Workshop vs. Ice Skating yields, and track Day 1–Day 6 Lana Elf locations.</p>
+        <p>Plan your {shop_total:,}-Snowflake shopping list, compare Santa's Workshop vs. Ice Skating yields, and track Day 1–Day {max_advent_day} Lana Elf locations.</p>
         <p><a href="/dress-to-impress/winter-update/">Open Winter Update &amp; Calculator &rarr;</a></p>
       </div>
       <div class="dti-card">
@@ -539,6 +540,7 @@ def build_hub(
 def build_codes(
     pages_cfg: dict,
     codes_cfg: dict,
+    winter_cfg: dict,
     themes_cfg: dict,
     ranks_cfg: dict,
     ref_dt: dt.datetime,
@@ -604,7 +606,8 @@ def build_codes(
     ui_img = "/assets/dress-to-impress/frames/codes-redeem-ui.webp"
     uw, uh = img_dims(ui_img)
     faq_html, faq_ld = render_faq_section(codes_cfg["faqs"])
-    related_html = render_related("codes", active_count, len(themes_cfg["themes"]), len(ranks_cfg["ranks"]))
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related("codes", active_count, len(themes_cfg["themes"]), len(ranks_cfg["ranks"]), max_advent_day)
     js_v = file_ver("assets/dress-to-impress/codes-tool.js")
 
     main_html = f"""{crumb_html}
@@ -803,7 +806,8 @@ def build_winter(
     pw, ph = img_dims(img_pat)
 
     faq_html, faq_ld = render_faq_section(winter_cfg["faqs"])
-    related_html = render_related("winter-update", active_count, len(themes_cfg["themes"]), len(ranks_cfg["ranks"]))
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related("winter-update", active_count, len(themes_cfg["themes"]), len(ranks_cfg["ranks"]), max_advent_day)
     js_v = file_ver("assets/dress-to-impress/winter-calc.js")
 
     main_html = f"""{crumb_html}
@@ -893,7 +897,7 @@ def build_winter(
 
   <nav class="dti-toc" aria-label="On this page">
     <a href="#farming-minigames">Best Snowflake Farming</a>
-    <a href="#advent-calendar">Day 1–6 Lana Elf Locations</a>
+    <a href="#advent-calendar">Day 1–{max_advent_day} Lana Elf Locations</a>
     <a href="#winter-ui-changes">40 Save Slots &amp; UI Changes</a>
     <a href="#faq">FAQ</a>
   </nav>
@@ -923,8 +927,8 @@ def build_winter(
   </section>
 
   <section id="advent-calendar">
-    <h2>Advent Calendar: Day 1–Day 6 Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, and Day 6 spawn in the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay.</p>
+    <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, and Day 6 spawn in the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7 returns to the main dressing lobby (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>
@@ -967,7 +971,7 @@ def build_winter(
         pages_cfg=pages_cfg,
         slug="winter-update",
         title="Dress to Impress Winter 2026: Snowflake Calc & Elf Spots",
-        description=f"Budget all {total_items} Winter Snowflake Shop items ({total_cost:,} total), compare London minigame farming rates, and find Day 1–6 Lana Elf Advent Calendar spots.",
+        description=f"Budget all {total_items} Winter Snowflake Shop items ({total_cost:,} total), compare London minigame farming rates, and find Day 1–{max_advent_day} Lana Elf Advent Calendar spots.",
         canonical="https://dressmakergame.com/dress-to-impress/winter-update/",
         og_image=img_work,
         data_format="database",
@@ -983,6 +987,7 @@ def build_winter(
 def build_themes(
     pages_cfg: dict,
     codes_cfg: dict,
+    winter_cfg: dict,
     themes_cfg: dict,
     ranks_cfg: dict,
     ref_dt: dt.datetime,
@@ -1031,7 +1036,8 @@ def build_themes(
     pw, ph = img_dims(img_pat)
 
     faq_html, faq_ld = render_faq_section(themes_cfg["faqs"])
-    related_html = render_related("themes", active_count, total, len(ranks_cfg["ranks"]))
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related("themes", active_count, total, len(ranks_cfg["ranks"]), max_advent_day)
     js_v = file_ver("assets/dress-to-impress/themes-tool.js")
 
     main_html = f"""{crumb_html}
@@ -1132,6 +1138,7 @@ def build_themes(
 def build_ranks(
     pages_cfg: dict,
     codes_cfg: dict,
+    winter_cfg: dict,
     themes_cfg: dict,
     ranks_cfg: dict,
     ref_dt: dt.datetime,
@@ -1187,7 +1194,8 @@ def build_ranks(
     cw, ch = img_dims(img_closet)
 
     faq_html, faq_ld = render_faq_section(ranks_cfg["faqs"])
-    related_html = render_related("ranks-and-style-showdown", active_count, len(themes_cfg["themes"]), rank_count)
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related("ranks-and-style-showdown", active_count, len(themes_cfg["themes"]), rank_count, max_advent_day)
     js_v = file_ver("assets/dress-to-impress/ranks-calc.js")
 
     main_html = f"""{crumb_html}
@@ -1435,21 +1443,24 @@ def run_self_test(pages_cfg: dict, codes_cfg: dict, winter_cfg: dict, themes_cfg
     over_dt = parse_iso("2027-01-05")
     if not is_review_overdue(codes_cfg, over_dt):
         raise RuntimeError("Self-test failed: overdue review_by was not detected")
-    over_html = build_codes(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, over_dt)
+    over_html = build_codes(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, over_dt)
     if "Scheduled recheck passed" not in over_html:
         raise RuntimeError("Self-test failed: overdue review notice missing in rendered codes page")
 
     # 3. Zero-active-codes empty state must render cleanly
     empty_cfg = dict(codes_cfg)
     empty_cfg["active_codes"] = []
-    empty_html = build_codes(pages_cfg, empty_cfg, themes_cfg, ranks_cfg, parse_iso(codes_cfg["updated"]))
+    empty_html = build_codes(pages_cfg, empty_cfg, winter_cfg, themes_cfg, ranks_cfg, parse_iso(codes_cfg["updated"]))
     if "0 active codes" not in empty_html:
         raise RuntimeError("Self-test failed: zero-active-codes state missing")
 
-    # 4. Numeric consistency for Snowflake Shop total
+    # 4. Numeric consistency for Snowflake Shop total & Advent Calendar day continuity
     shop_total = sum(int(i["cost"]) for i in winter_cfg["shop_items"])
     if shop_total != 652000:
         raise RuntimeError(f"Self-test failed: Snowflake Shop sum mismatch ({shop_total} != 652000)")
+    advent_nums = [int(d["day"]) for d in winter_cfg["advent_days"]]
+    if advent_nums != list(range(1, len(advent_nums) + 1)):
+        raise RuntimeError(f"Self-test failed: Advent Calendar days not contiguous from 1: {advent_nums}")
 
     # 5. Active & expired code uniqueness and zero overlap
     act_codes = [c["code"] for c in codes_cfg["active_codes"]]
@@ -1584,8 +1595,9 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         ("https://dressmakergame.com/dress-to-impress/about/", "0.4"),
         ("https://dressmakergame.com/dress-to-impress/contact/", "0.4"),
     ]
+    page_updated = {pg["url"]: pg["updated"] for pg in pages_cfg["pages"]}
     blocks = [
-        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{pages_cfg['updated']}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>"
+        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{page_updated.get(u.removeprefix('https://dressmakergame.com'), pages_cfg['updated'])}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>"
         for u, prio in urls
     ]
     t = t.replace("\n</urlset>", "\n" + "\n".join(blocks) + "\n</urlset>", 1)
@@ -1667,10 +1679,10 @@ def main() -> None:
 
     outputs = {
         "dress-to-impress/index.html": build_hub(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
-        "dress-to-impress/codes/index.html": build_codes(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, ref_dt),
+        "dress-to-impress/codes/index.html": build_codes(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/winter-update/index.html": build_winter(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
-        "dress-to-impress/themes/index.html": build_themes(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, ref_dt),
-        "dress-to-impress/ranks-and-style-showdown/index.html": build_ranks(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, ref_dt),
+        "dress-to-impress/themes/index.html": build_themes(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
+        "dress-to-impress/ranks-and-style-showdown/index.html": build_ranks(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/about/index.html": build_about(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/contact/index.html": build_contact(pages_cfg),
     }
