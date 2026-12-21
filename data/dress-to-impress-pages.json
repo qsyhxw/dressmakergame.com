@@ -8,10 +8,10 @@
   "dlc_portal_url": "https://playdresstoimpress.com/pages/dlc",
   "universe_id": "5203828273",
   "root_place_id": "15101393044",
-  "updated": "2026-12-21",
-  "updated_display": "December 21, 2026",
+  "updated": "2026-12-22",
+  "updated_display": "December 22, 2026",
   "updated_short": "Dec 2026",
-  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 21, 2026",
+  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 22, 2026",
   "contact_email": "contact@dressmakergame.com",
   "nav": [
     { "label": "Overview", "href": "/dress-to-impress/", "slug": "hub" },
@@ -36,11 +36,11 @@
       "badge": "Calculator"
     },
     {
-      "title": "Advent Calendar (Day 1–9)",
-      "desc": "Jump straight to Day 1–Day 9 Lana Elf doll hiding spots, rewards (including Day 9 Contrast Top), and missed-day catch-up rules.",
+      "title": "Advent Calendar (Day 1–10)",
+      "desc": "Jump straight to Day 1–Day 10 Lana Elf doll hiding spots, rewards (including Day 10 Bow Earrings), and missed-day catch-up rules.",
       "href": "/dress-to-impress/winter-update/#advent-calendar",
       "icon": "/assets/dress-to-impress/icons/icon-advent.webp",
-      "badge": "Day 9 Live"
+      "badge": "Day 10 Live"
     },
     {
       "title": "No-VIP Theme Formula DB",
@@ -65,6 +65,12 @@
     }
   ],
   "latest_updates": [
+    {
+      "date": "2026-12-22",
+      "title": "Advent Calendar Day 10 Live: Lana's Salon Pillar Spot & Bow Earrings",
+      "href": "/dress-to-impress/winter-update/#advent-calendar",
+      "summary": "Added the Day 10 Lana Elf hiding spot on the pillar directly to the left of Lana's Salon entrance in the main dressing lobby (Freeplay or Regular) and logged the Bow Earrings reward."
+    },
     {
       "date": "2026-12-21",
       "title": "Secret Polar Bear Mini-Quest Live in Freeplay Ice Rink",
@@ -94,12 +100,6 @@
       "title": "December 2026 Active Codes & Expired Cleanup",
       "href": "/dress-to-impress/codes/",
       "summary": "Added the Winter Update code SNOWBALL (Puppy pet) and separated recently expired codes such as 3YEARS, ANNIVERSARY, 10BILLION, and KATSEYE."
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Winter Update 2026: Snowflake Calculator & Day 1–6 Lana Elf Locations",
-      "href": "/dress-to-impress/winter-update/",
-      "summary": "Built an interactive 11-item Snowflake Shop budget planner, compared all four London map minigames, and logged Day 1 through Day 6 Advent Calendar rewards."
     }
   ],
   "pages": [
@@ -112,7 +112,7 @@
       "format": "hub",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "slug": "codes",
@@ -134,7 +134,7 @@
       "format": "database",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-21"
+      "updated": "2026-12-22"
     },
     {
       "slug": "themes",
@@ -226,7 +226,7 @@
         "links": [
           { "label": "Copy Active Codes", "href": "/dress-to-impress/codes/#codes-table" },
           { "label": "Snowflake Shop Calculator", "href": "/dress-to-impress/winter-update/#snowflake-calculator" },
-          { "label": "Day 1–9 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
+          { "label": "Day 1–10 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
           { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" },
           { "label": "Style Showdown Rewards", "href": "/dress-to-impress/ranks-and-style-showdown/#style-showdown" }
         ]
