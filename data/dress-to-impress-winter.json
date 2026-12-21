@@ -196,6 +196,19 @@
       "reward": "Contrast Top"
     }
   ],
+  "secret_quest": {
+    "id": "polar-bear-quest",
+    "title": "Secret Polar Bear Mini-Quest (Freeplay Ice Rink)",
+    "added": "2026-12-20",
+    "reward": "Polar Bear prop / pet (Closet — Achievements, Unisex, with Follow & Hold toggles)",
+    "no_code_note": "There is no promo code for the Polar Bear. Redeeming SNOWBALL unlocks the Winter Puppy Pet instead.",
+    "steps": [
+      "Join a Freeplay Mode server on the snowy London map and walk to the central Ice Skating Rink.",
+      "Gather a group of players (community-reported around 4 players) on the cracked ice patch near the rink entrance and spam jump together in sync.",
+      "Keep jumping until the ice cracks and flips open to reveal a giant frozen Polar Bear underneath.",
+      "Click or interact with the exposed Polar Bear to unlock it, then equip it from your Closet (turn on Follow and Hold toggles as needed). If the ice fails to break, rejoin a fresh Freeplay server."
+    ]
+  },
   "ui_changes": [
     "Dressing booth outfit save cap increased from 35 to 40 saved slots.",
     "Lashes and ears relocated out of dressing booths into Lana's Salon / makeup menu (old settings ear toggle removed).",
@@ -218,6 +231,10 @@
     {
       "q": "Why can I not find the Day 2, Day 4, Day 6, or Day 9 Lana Elf doll in Freeplay?",
       "a": "Those dolls spawn in the post-round intermission lobby (or outside in the intermission street and Café de Diva) rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
+    },
+    {
+      "q": "Is there a promo code for the Polar Bear in Dress to Impress?",
+      "a": "No. There is no promo code for the Polar Bear—SNOWBALL unlocks the Winter Puppy Pet instead. To unlock the Polar Bear prop/pet, join a Freeplay Mode server, head to the central Ice Skating Rink, gather a group (community-reported around 4 players) on the cracked ice near the entrance, spam jump together until the ice breaks to reveal the frozen Polar Bear, and interact with it to claim it in your Closet."
     }
   ]
 }

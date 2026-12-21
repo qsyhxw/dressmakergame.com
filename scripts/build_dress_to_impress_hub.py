@@ -798,6 +798,23 @@ def build_winter(
 
     ui_list = "\n".join(f"      <li>{html.escape(u)}</li>" for u in winter_cfg["ui_changes"])
 
+    secret_quest = winter_cfg.get("secret_quest")
+    secret_toc_link = ""
+    secret_section_html = ""
+    if secret_quest:
+        sq_id = html.escape(secret_quest["id"])
+        sq_steps = "\n".join(f"      <li>{html.escape(st)}</li>" for st in secret_quest["steps"])
+        secret_toc_link = f'\n    <a href="#{sq_id}">Secret Polar Bear Quest</a>'
+        secret_section_html = (
+            f'\n\n  <section id="{sq_id}" class="dti-prose">\n'
+            f'    <h2>{html.escape(secret_quest["title"])}</h2>\n'
+            f'    <p><strong>Reward (Added {html.escape(secret_quest["added"])}):</strong> {html.escape(secret_quest["reward"])}. {html.escape(secret_quest["no_code_note"])}</p>\n'
+            "    <ol>\n"
+            f"{sq_steps}\n"
+            "    </ol>\n"
+            "  </section>"
+        )
+
     img_work = "/assets/dress-to-impress/frames/winter-santas-workshop-ui.webp"
     ww, wh = img_dims(img_work)
     img_map = "/assets/dress-to-impress/frames/winter-candy-cane-map.webp"
@@ -897,7 +914,7 @@ def build_winter(
 
   <nav class="dti-toc" aria-label="On this page">
     <a href="#farming-minigames">Best Snowflake Farming</a>
-    <a href="#advent-calendar">Day 1–{max_advent_day} Lana Elf Locations</a>
+    <a href="#advent-calendar">Day 1–{max_advent_day} Lana Elf Locations</a>{secret_toc_link}
     <a href="#winter-ui-changes">40 Save Slots &amp; UI Changes</a>
     <a href="#faq">FAQ</a>
   </nav>
@@ -951,7 +968,7 @@ def build_winter(
     <div class="dti-callout-frost">
       <p><strong>Free Winter Code Reminder:</strong> Claim the Puppy Pet code <code>SNOWBALL</code> on our <a href="/dress-to-impress/codes/">Active Codes page</a> before the seasonal event ends.</p>
     </div>
-  </section>
+  </section>{secret_section_html}
 
   <section id="winter-ui-changes" class="dti-prose">
     <h2>Winter Update 2026 Quality-of-Life &amp; UI Changes</h2>

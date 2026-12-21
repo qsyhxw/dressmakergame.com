@@ -30,7 +30,7 @@
     },
     {
       "title": "Winter Update & Snowflakes",
-      "desc": "Interactive Snowflake Shop budget calculator for 11 winter items plus London map minigame farming comparison.",
+      "desc": "Interactive Snowflake Shop budget calculator for 11 winter items, London minigame rates, and the secret Polar Bear mini-quest.",
       "href": "/dress-to-impress/winter-update/",
       "icon": "/assets/dress-to-impress/icons/icon-winter.webp",
       "badge": "Calculator"
@@ -67,6 +67,12 @@
   "latest_updates": [
     {
       "date": "2026-12-21",
+      "title": "Secret Polar Bear Mini-Quest Live in Freeplay Ice Rink",
+      "href": "/dress-to-impress/winter-update/#polar-bear-quest",
+      "summary": "Added step-by-step unlock instructions for the Winter 2026 Polar Bear prop/pet on the Freeplay Ice Skating Rink (multiplayer cracked-ice jump trigger; no promo code required)."
+    },
+    {
+      "date": "2026-12-21",
       "title": "Advent Calendar Day 9 Live: Café de Diva Elf Spot & Contrast Top",
       "href": "/dress-to-impress/winter-update/#advent-calendar",
       "summary": "Added the Day 9 Lana Elf hiding spot inside Café de Diva outside the post-round intermission lobby (on the small flower vase above the left-side coffee table) and logged the Contrast Top reward."
@@ -94,12 +100,6 @@
       "title": "Winter Update 2026: Snowflake Calculator & Day 1–6 Lana Elf Locations",
       "href": "/dress-to-impress/winter-update/",
       "summary": "Built an interactive 11-item Snowflake Shop budget planner, compared all four London map minigames, and logged Day 1 through Day 6 Advent Calendar rewards."
-    },
-    {
-      "date": "2026-12-18",
-      "title": "No-VIP Theme Outfit Formulas & 14-Rank Star Calculator",
-      "href": "/dress-to-impress/themes/",
-      "summary": "Published searchable no-VIP formulas for tricky aesthetics and historical themes alongside the full 14-rank progression calculator and Style Showdown guide."
     }
   ],
   "pages": [
