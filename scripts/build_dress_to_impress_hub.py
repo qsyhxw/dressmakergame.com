@@ -431,28 +431,83 @@ def build_hub(
     faq_html, faq_ld = render_faq_section(faqs)
     codes_js_v = file_ver("assets/dress-to-impress/codes-tool.js")
 
-    main_html = f"""  <section class="dti-hero" aria-label="Dress to Impress hub overview">
-    <div class="dti-hero-copy">
-      <h1>Dress to Impress Guide &amp; Wiki</h1>
-      <p class="dti-meta">
-        <span class="dti-pill">Unofficial Fan Guide</span>
-        <span class="dti-status-nowrap">Roblox &middot; Free to Play &middot; Winter Update 2026</span>
-        <span class="dti-status-nowrap">Updated {html.escape(pages_cfg["updated_display"])}</span>
-      </p>
-      <p class="dti-hero-sub">Copy {active_count} active December 2026 codes, budget all {shop_count} Snowflake Shop items ({shop_total:,} Snowflakes total), look up {theme_count} no-VIP theme formulas, and calculate your exact Star gap across {rank_count} ranks.</p>
-      <div class="dti-hero-actions">
-        <a class="dti-btn dti-btn-primary" href="/dress-to-impress/codes/">View {active_count} Codes</a>
-        <a class="dti-btn dti-btn-secondary" href="/dress-to-impress/winter-update/">Snowflake Calc</a>
+    quick_chips = "\n".join(
+        f'          <span class="dti-code-chip"><code>{html.escape(c["code"])}</code>'
+        f'<button type="button" data-copy-code="{html.escape(c["code"])}">Copy</button></span>'
+        for c in active_codes[:3]
+    )
+
+    lead_card = pages_cfg["hub_cards"][0]
+    lead_desc = f"Filterable list of {active_count} active Roblox codes, expired code checks, and mobile DLC doll code steps."
+    redeem_img = "/assets/dress-to-impress/frames/codes-redeem-ui.webp"
+    rw, rh = img_dims(redeem_img)
+
+    index_rows = []
+    for idx, c in enumerate(pages_cfg["hub_cards"][1:], 2):
+        iw, ih = img_dims(c["icon"])
+        desc = c["desc"]
+        if c["href"] == "/dress-to-impress/themes/":
+            desc = f"Searchable outfit formulas, 2+1 color palettes, and free code pairings for {theme_count} tricky aesthetics and decades."
+        index_rows.append(
+            f'      <a class="dti-index-row" href="{html.escape(c["href"])}">\n'
+            f'        <span class="dti-index-num">{idx:02d}</span>\n'
+            f'        <img src="{html.escape(c["icon"])}" alt="" width="{iw}" height="{ih}">\n'
+            '        <div class="dti-index-copy">\n'
+            f'          <strong>{html.escape(c["title"])}</strong>\n'
+            f'          <span>{html.escape(desc)}</span>\n'
+            '        </div>\n'
+            f'        <span class="dti-index-tag">{html.escape(c["badge"])}</span>\n'
+            '      </a>'
+        )
+
+    main_html = f"""  <section class="dti-runway" aria-label="Dress to Impress hub overview">
+    <img class="dti-runway-bg" src="{hero_img}" alt="" width="{hw}" height="{hh}">
+    <div class="dti-wrap dti-runway-in">
+      <div>
+        <p class="dti-issue-line"><span class="dti-issue-tag">Winter Update 2026</span><span>Unofficial Fan Guide &middot; Roblox Free to Play &middot; Updated {html.escape(pages_cfg["updated_display"])}</span></p>
+        <h1>Dress to Impress <em>Guide &amp; Wiki</em></h1>
+        <p class="dti-runway-lead">Copy {active_count} active December 2026 codes, budget all {shop_count} Snowflake Shop items ({shop_total:,} Snowflakes total), search {theme_count} no-VIP theme formulas, and calculate your exact Star gap across {rank_count} ranks.</p>
+        <div class="dti-hero-actions">
+          <a class="dti-btn dti-btn-primary" href="/dress-to-impress/codes/">Copy {active_count} Live Codes</a>
+          <a class="dti-btn dti-btn-secondary" href="/dress-to-impress/winter-update/">Snowflake Calculator</a>
+        </div>
       </div>
+      <figure class="dti-cover-frame">
+        <span class="dti-cover-ribbon">Winter Gala &middot; Day 1&ndash;{max_advent_day}</span>
+        <img src="{hero_img}" alt="Dress to Impress Winter Update 2026 promotional artwork featuring a winter royal avatar with frost crown" width="{hw}" height="{hh}">
+      </figure>
     </div>
-    <figure class="dti-hero-media">
-      <img src="{hero_img}" alt="Dress to Impress Winter Update 2026 promotional artwork featuring a winter royal avatar with frost crown" width="{hw}" height="{hh}">
-    </figure>
   </section>
 
-  <nav class="dti-task-grid" aria-label="Core Dress to Impress guides">
-{chr(10).join(cards_html)}
-  </nav>
+  <div class="dti-wrap dti-code-ribbon-wrap">
+    <div class="dti-code-ribbon" aria-label="Quick copy top active codes">
+      <div class="dti-ribbon-label">
+        <strong>{active_count} Active Codes Live</strong>
+        <span>One-click copy &middot; {html.escape(codes_cfg["updated_display"])}</span>
+      </div>
+      <div class="dti-ribbon-chips">
+{quick_chips}
+      </div>
+      <a class="dti-btn dti-btn-primary dti-btn-sm" href="/dress-to-impress/codes/">All {active_count} Codes &rarr;</a>
+    </div>
+  </div>
+
+  <div class="dti-wrap">
+  <section class="dti-editorial-spread" data-hub-entries aria-label="Core Dress to Impress guides">
+    <a class="dti-lead-feature" href="{html.escape(lead_card["href"])}">
+      <div class="dti-lead-feature-img">
+        <img src="{redeem_img}" alt="" width="{rw}" height="{rh}">
+      </div>
+      <div class="dti-lead-feature-body">
+        <span class="dti-lead-kicker">01 &middot; {html.escape(lead_card["badge"])}</span>
+        <strong>{html.escape(lead_card["title"])}</strong>
+        <p>{html.escape(lead_desc)}</p>
+      </div>
+    </a>
+    <nav class="dti-index-list" aria-label="Runway tools and databases">
+{chr(10).join(index_rows)}
+    </nav>
+  </section>
 
   <section class="dti-preview-box" aria-label="Latest active codes preview">
     <div class="dti-preview-top">
@@ -518,7 +573,8 @@ def build_hub(
     <p>Created by <strong>Dress To Impress Group</strong>, Dress to Impress is a free multiplayer fashion competition on Roblox where up to 13 players per server style outfits around a rotating theme, walk the runway, and vote 1 to 5 stars to earn Ranks and unlock Pro Servers. Play directly on the <a href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">official Dress to Impress Roblox page</a>, or redeem physical doll tokens via the <a href="{html.escape(pages_cfg["dlc_portal_url"])}" target="_blank" rel="noopener noreferrer">official Play Dress to Impress DLC portal</a>.</p>
   </section>
 
-{faq_html}"""
+{faq_html}
+  </div>"""
 
     return render_shell(
         pages_cfg=pages_cfg,
