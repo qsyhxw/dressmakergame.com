@@ -317,19 +317,24 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ref_dt: dt.dat
     hero_path = "/assets/slay-or-nay/promo/hero-judges-runway.webp"
     hero_w, hero_h = img_dims(hero_path)
 
-    cards_html = []
+    console_items = []
     for c in pages_cfg["hub_cards"]:
         badge = f"{len(active_codes)} Active Codes" if c["href"].endswith("/codes/") else c["badge"]
-        cards_html.append(
-            f'    <a class="sn-task-card" href="{html.escape(c["href"])}">\n'
-            f'      <img src="{html.escape(c["icon"])}" alt="" width="48" height="48">\n'
-            '      <div>\n'
-            f'        <div class="sn-task-title">{html.escape(c["title"])}</div>\n'
-            f'        <span class="sn-task-badge">{html.escape(badge)}</span>\n'
-            f'        <p class="sn-task-desc">{html.escape(c["desc"])}</p>\n'
-            '      </div>\n'
-            '    </a>'
+        console_items.append(
+            f'      <a class="sn-console-item" href="{html.escape(c["href"])}">\n'
+            f'        <img src="{html.escape(c["icon"])}" alt="" width="46" height="46">\n'
+            '        <div class="sn-console-copy">\n'
+            f'          <strong>{html.escape(c["title"])}</strong>\n'
+            f'          <p>{html.escape(c["desc"])}</p>\n'
+            '        </div>\n'
+            f'        <span class="sn-console-badge">{html.escape(badge)}</span>\n'
+            '      </a>'
         )
+    runway_bg = "/assets/slay-or-nay/frames/runway-neon-theme.webp"
+    rb_w, rb_h = img_dims(runway_bg)
+    score_shot = "/assets/slay-or-nay/frames/judges-panel-score-30.webp"
+    ss_w, ss_h = img_dims(score_shot)
+
     updates_html = []
     for u in pages_cfg["latest_updates"]:
         updates_html.append(
@@ -340,63 +345,71 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ref_dt: dt.dat
             '    </li>'
         )
     faq_html, faq_ld = render_faq_section(pages_cfg["hub_faqs"])
-    main_html = f"""  <section class="sn-hero" aria-label="Game overview">
-    <div class="sn-hero-copy">
-      <h1>Slay or Nay AI Fashion Judges Guide &amp; Wiki</h1>
-      <p class="sn-meta"><span class="sn-pill">Unofficial Fan Guide</span> <span>{html.escape(pages_cfg["status_line"])}</span></p>
-      <p class="sn-hero-sub">Build outfits for AI judges Vera Voss, Cleo Gloss, and Jett Bravo on the 30-point runway panel, check current code status, and filter {theme_count} styling formulas in under 4 minutes.</p>
-      <div class="sn-hero-actions">
-        <a class="sn-btn sn-btn-primary" href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">AI Judges Scoring Guide</a>
-        <a class="sn-btn sn-btn-secondary" href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">Play on Roblox</a>
+    main_html = f"""  <section class="sn-studio" aria-label="Game overview">
+    <img class="sn-studio-bg" src="{runway_bg}" alt="" width="{rb_w}" height="{rb_h}">
+    <div class="sn-wrap sn-studio-in">
+      <div>
+        <p class="sn-live-badge"><span class="sn-live-pill">30-Point AI Panel</span><span>Unofficial Fan Guide &middot; {html.escape(pages_cfg["status_line"])}</span></p>
+        <h1>Slay or Nay AI Fashion Judges Guide &amp; Wiki</h1>
+        <p class="sn-studio-lead">Beat Vera Voss, Cleo Gloss, and Jett Bravo on the 30-point runway panel, check live code status, and filter {theme_count} outfit formulas in a 4-minute round.</p>
+        <div class="sn-hero-actions">
+          <a class="sn-btn sn-btn-primary" href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">AI Judges Scoring Rubric</a>
+          <a class="sn-btn sn-btn-secondary" href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">Play on Roblox</a>
+        </div>
       </div>
+      <figure class="sn-stage-screen">
+        <img src="{hero_path}" alt="Slay or Nay AI Fashion Judges runway model posing in front of Vera Voss, Cleo Gloss, and Jett Bravo" width="{hero_w}" height="{hero_h}">
+        <div class="sn-score-bar"><span>3 AI Judges &middot; 30.0 Max</span><span>+ 5&#9733; Audience Vote</span></div>
+      </figure>
     </div>
-    <figure class="sn-hero-media">
-      <img src="{hero_path}" alt="Slay or Nay AI Fashion Judges runway model posing in front of Vera Voss, Cleo Gloss, and Jett Bravo" width="{hero_w}" height="{hero_h}">
-    </figure>
   </section>
 
-  <nav class="sn-task-grid" aria-label="Quick guide entries">
-{chr(10).join(cards_html)}
-  </nav>
+  <section class="sn-wrap sn-judges-desk-wrap" aria-label="Meet the 3 AI fashion judges">
+    <div class="sn-judges-desk">
+      <a class="sn-judge-seat seat-vera" href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">
+        <img src="/assets/slay-or-nay/icons/judge-vera.webp" alt="" width="58" height="58">
+        <div>
+          <span class="sn-badge sn-badge-vera">0.0 &ndash; 10.0 pts</span>
+          <strong>Vera Voss</strong>
+          <small>Theme accuracy &middot; Bow badge judge</small>
+        </div>
+      </a>
+      <a class="sn-judge-seat seat-cleo" href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">
+        <img src="/assets/slay-or-nay/icons/judge-cleo.webp" alt="" width="58" height="58">
+        <div>
+          <span class="sn-badge sn-badge-cleo">0.0 &ndash; 10.0 pts</span>
+          <strong>Cleo Gloss</strong>
+          <small>Color harmony &middot; Flower badge judge</small>
+        </div>
+      </a>
+      <a class="sn-judge-seat seat-jett" href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">
+        <img src="/assets/slay-or-nay/icons/judge-jett.webp" alt="" width="58" height="58">
+        <div>
+          <span class="sn-badge sn-badge-jett">0.0 &ndash; 10.0 pts</span>
+          <strong>Jett Bravo</strong>
+          <small>Bold statement piece &middot; Star badge judge</small>
+        </div>
+      </a>
+    </div>
+  </section>
 
-  <section class="sn-preview-box" aria-labelledby="preview-heading">
-    <div class="sn-preview-top">
-      <h2 id="preview-heading" style="margin:0;border:none;padding:0;">Game Snapshot &amp; AI Judge Scoring Preview</h2>
-      <span class="sn-pill">{len(active_codes)} Active Codes &middot; {verified_theme_count} Verified Themes</span>
-    </div>
-    <div class="sn-grid-3">
-      <article class="sn-card">
-        <div class="sn-card-head">
-          <img src="/assets/slay-or-nay/icons/judge-vera.webp" alt="" width="48" height="48">
-          <div>
-            <span class="sn-badge sn-badge-vera">0.0 &ndash; 10.0 pts</span>
-            <h3>Vera Voss</h3>
-          </div>
-        </div>
-        <p><strong>Theme accuracy.</strong> Bow badge judge. Focuses on how well your garments, hair, and props match the round brief.</p>
-      </article>
-      <article class="sn-card">
-        <div class="sn-card-head">
-          <img src="/assets/slay-or-nay/icons/judge-cleo.webp" alt="" width="48" height="48">
-          <div>
-            <span class="sn-badge sn-badge-cleo">0.0 &ndash; 10.0 pts</span>
-            <h3>Cleo Gloss</h3>
-          </div>
-        </div>
-        <p><strong>Color coordination.</strong> Flower badge judge. Evaluates cohesive color palettes across hair, outfit, and footwear.</p>
-      </article>
-      <article class="sn-card">
-        <div class="sn-card-head">
-          <img src="/assets/slay-or-nay/icons/judge-jett.webp" alt="" width="48" height="48">
-          <div>
-            <span class="sn-badge sn-badge-jett">0.0 &ndash; 10.0 pts</span>
-            <h3>Jett Bravo</h3>
-          </div>
-        </div>
-        <p><strong>Bold statement piece.</strong> Star badge judge. Looks for one clear focal item such as wings, a hat, cape, or prop.</p>
-      </article>
-    </div>
-    <p style="margin:0;font-size:0.92rem;color:var(--sn-muted);">Combined AI panel maximum is <strong>30.0 points</strong>, alongside a separate <strong>1&ndash;5 star Players vote</strong> for the audience favorite award. Read the full breakdown in the <a href="/slay-or-nay-ai-fashion-judges/ai-judges-guide/">AI Judges Scoring Guide</a> or check the <a href="/slay-or-nay-ai-fashion-judges/codes/">Codes &amp; Free Coins page</a>.</p>
+  <div class="sn-wrap">
+  <section class="sn-console-grid" data-hub-entries aria-label="Quick guide entries and 4-minute split">
+    <nav class="sn-console-list" aria-label="Quick guide entries">
+{chr(10).join(console_items)}
+    </nav>
+    <aside class="sn-timer-box" aria-label="4-minute styling timer split">
+      <h2>4-Minute Runway Split</h2>
+      <div class="sn-timer-steps">
+        <div class="sn-timer-step"><strong>0:00&ndash;1:30</strong><span>Lock Vera's theme silhouette &amp; hair</span></div>
+        <div class="sn-timer-step"><strong>1:30&ndash;3:00</strong><span>Unify Cleo's 2+1 palette &amp; shoes</span></div>
+        <div class="sn-timer-step"><strong>3:00&ndash;4:00</strong><span>Add Jett's bold focal wings/hat/prop</span></div>
+      </div>
+      <div class="sn-timer-shot">
+        <img src="{score_shot}" alt="Slay or Nay 30-point AI judges panel scoreboard screen" width="{ss_w}" height="{ss_h}">
+      </div>
+      <p style="margin:0;font-size:0.86rem;color:var(--sn-muted);">{len(active_codes)} Active Codes &middot; {verified_theme_count} Verified Themes &middot; <a href="/slay-or-nay-ai-fashion-judges/themes/">Search all {theme_count} formulas &rarr;</a></p>
+    </aside>
   </section>
 
   <section aria-labelledby="updates-heading">
@@ -430,7 +443,8 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ref_dt: dt.dat
     <p>Winning podium spots earns coins and ribbons, and players can unlock new walks and poses, change faces and bodies, save outfits in the Looks Book, or buy the Roblox catalog items they wore after the show.</p>
   </section>
 
-{faq_html}"""
+{faq_html}
+  </div>"""
 
     return render_shell(
         pages_cfg=pages_cfg,
@@ -487,7 +501,8 @@ def build_ai_judges(pages_cfg: dict, theme_count: int) -> str:
   <p class="sn-meta">DressmakerGame.com &middot; Updated {html.escape(pages_cfg["updated_display"])} &middot; Roblox</p>
 
   <div class="sn-answer-box">
-    <p><strong>Recommended 4-minute styling order to cover all three AI judges</strong> (final scores depend on your outfit and the active theme):</p>
+    <h2>Recommended 4-Minute Styling Order</h2>
+    <p>Cover all three AI judges in one round (final scores depend on your outfit and the active theme):</p>
     <ol>
       <li><strong>4:00&ndash;3:00 (Vera Voss):</strong> Read the theme pill at the top, search 1&ndash;2 literal keywords in the Roblox catalog, and lock in your main outfit and hair.</li>
       <li><strong>3:00&ndash;2:00 (Cleo Gloss):</strong> Match shoes, legwear, and face styling to a tight 2&ndash;3 color palette so nothing clashes.</li>
