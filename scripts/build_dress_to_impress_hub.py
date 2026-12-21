@@ -928,7 +928,7 @@ def build_winter(
 
   <section id="advent-calendar">
     <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, and Day 6 spawn in the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7 and Day 8 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, and Day 9 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7 and Day 8 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>

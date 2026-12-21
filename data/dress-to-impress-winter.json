@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updated_display": "December 20, 2026",
+  "updated": "2026-12-21",
+  "updated_display": "December 21, 2026",
   "launch_date": "2026-12-12",
   "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
   "santas_workshop_payout_ref": 2400,
@@ -187,6 +187,13 @@
       "server_type": "Freeplay or Regular (Main Lobby — Lana's Salon)",
       "location": "Enter Lana's Salon next to the VIP room entrance in the main dressing lobby and look behind Lana's chair; the Lana Elf doll sits on the wooden shelf beside a pink present.",
       "reward": "Light Dress"
+    },
+    {
+      "day": 9,
+      "date": "2026-12-20",
+      "server_type": "Regular / Casual (Intermission Lobby Outdoor — Café de Diva)",
+      "location": "After a round ends on a Regular or Casual server, exit the main intermission lobby building and turn right into Café de Diva; step inside and look left to find the Lana Elf doll sitting on top of a small flower vase above the coffee table.",
+      "reward": "Contrast Top"
     }
   ],
   "ui_changes": [
@@ -209,8 +216,8 @@
       "a": "Missed Advent Calendar days can typically be unlocked using Robux (community-reported at 99 Robux per missed day) so you can still qualify for the 15-day completion bonus outfit before December 31, 2026."
     },
     {
-      "q": "Why can I not find the Day 2, Day 4, or Day 6 Lana Elf doll in Freeplay?",
-      "a": "Those dolls spawn in the post-round intermission lobby rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
+      "q": "Why can I not find the Day 2, Day 4, Day 6, or Day 9 Lana Elf doll in Freeplay?",
+      "a": "Those dolls spawn in the post-round intermission lobby (or outside in the intermission street and Café de Diva) rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
     }
   ]
 }
