@@ -61,7 +61,9 @@
         "dress-to-impress/themes/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "dress-to-impress/about/index.html",
-        "dress-to-impress/contact/index.html"
+        "dress-to-impress/contact/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -136,7 +138,9 @@
         "dress-to-impress/themes/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "dress-to-impress/about/index.html",
-        "dress-to-impress/contact/index.html"
+        "dress-to-impress/contact/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -207,7 +211,9 @@
         "dress-to-impress/themes/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "dress-to-impress/about/index.html",
-        "dress-to-impress/contact/index.html"
+        "dress-to-impress/contact/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -265,7 +271,9 @@
         "terms.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -483,7 +491,9 @@
         "review.html",
         "ru/download/android.html",
         "steam-release-date.html",
-        "system-requirements/index.html"
+        "system-requirements/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -849,7 +859,9 @@
         "dress-to-impress/codes/index.html",
         "dress-to-impress/winter-update/index.html",
         "dress-to-impress/themes/index.html",
-        "dress-to-impress/ranks-and-style-showdown/index.html"
+        "dress-to-impress/ranks-and-style-showdown/index.html",
+        "ja/download/index.html",
+        "ja/guide/index.html"
       ],
       "exclude": [
         "404.html",
