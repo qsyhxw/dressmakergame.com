@@ -1001,7 +1001,7 @@ def build_winter(
 
   <section id="advent-calendar">
     <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, and Day 9 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, and Day 10 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, and Day 9 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, and Day 11 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>
@@ -1684,15 +1684,27 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     dti_content = [pg["path"] for pg in pages_cfg["pages"] if pg["ads"]]
     dti_trust = [pg["path"] for pg in pages_cfg["pages"] if not pg["ads"]]
 
+    def replace_prefix_in_place(items: list[str], prefix: str, new_items: list[str]) -> list[str]:
+        first_idx = next((idx for idx, x in enumerate(items) if x.startswith(prefix)), None)
+        cleaned = [x for x in items if not x.startswith(prefix)]
+        if first_idx is None:
+            cleaned.extend(new_items)
+        else:
+            cleaned[first_idx:first_idx] = new_items
+        return cleaned
+
+    dti_integ_idx = next((idx for idx, i in enumerate(cfg["integrations"]) if i["id"].startswith("dress-to-impress-")), None)
     cfg["integrations"] = [i for i in cfg["integrations"] if not i["id"].startswith("dress-to-impress-")]
     for integ in cfg["integrations"]:
-        integ["include"] = [x for x in integ.get("include", []) if not x.startswith("dress-to-impress/")]
-        integ["exclude"] = [x for x in integ.get("exclude", []) if not x.startswith("dress-to-impress/")]
         if integ["id"] in ("script-00", "script-01", "script-02"):
-            integ["include"].extend(dti_all)
+            integ["include"] = replace_prefix_in_place(integ.get("include", []), "dress-to-impress/", dti_all)
+            integ["exclude"] = [x for x in integ.get("exclude", []) if not x.startswith("dress-to-impress/")]
         elif integ["id"] == "adsense-existing-owner":
-            integ["include"].extend(dti_content)
-            integ["exclude"].extend(dti_trust)
+            integ["include"] = replace_prefix_in_place(integ.get("include", []), "dress-to-impress/", dti_content)
+            integ["exclude"] = replace_prefix_in_place(integ.get("exclude", []), "dress-to-impress/", dti_trust)
+        else:
+            integ["include"] = [x for x in integ.get("include", []) if not x.startswith("dress-to-impress/")]
+            integ["exclude"] = [x for x in integ.get("exclude", []) if not x.startswith("dress-to-impress/")]
 
     tool_specs = [
         ("dress-to-impress-codes-tool", "assets/dress-to-impress/codes-tool.js", ["dress-to-impress/index.html", "dress-to-impress/codes/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side code filter and clipboard copy helper."),
@@ -1700,9 +1712,10 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         ("dress-to-impress-themes-tool", "assets/dress-to-impress/themes-tool.js", ["dress-to-impress/themes/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side no-VIP theme formula database filter."),
         ("dress-to-impress-ranks-calc", "assets/dress-to-impress/ranks-calc.js", ["dress-to-impress/ranks-and-style-showdown/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side Star rank progress calculator."),
     ]
+    new_tools = []
     for tid, rel, inc, auth in tool_specs:
         h8 = file_ver(rel)
-        cfg["integrations"].append(
+        new_tools.append(
             {
                 "id": tid,
                 "kind": "runtime",
@@ -1721,6 +1734,10 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
                 ],
             }
         )
+    if dti_integ_idx is None:
+        cfg["integrations"].extend(new_tools)
+    else:
+        cfg["integrations"][dti_integ_idx:dti_integ_idx] = new_tools
     write_preserve_nl(p, json.dumps(cfg, indent=2, ensure_ascii=False) + "\n", nl)
     print("SYNCED shared files: index.html, games-like-dressmaker.html, privacy.html, _redirects, sitemap.xml, config/integrations.json")
 
