@@ -1,0 +1,41 @@
+{
+  "home_max_cards": 8,
+  "games": [
+    {
+      "id": "dress-to-impress",
+      "name": "Dress to Impress",
+      "url": "/dress-to-impress/",
+      "image": "/assets/dress-to-impress/promo/hero-winter-2026.webp",
+      "width": 768,
+      "height": 432,
+      "alt": "Dress to Impress winter runway showcase",
+      "summary": "Active codes, Winter Snowflake Shop calculator, 36 no-VIP theme formulas, and all 14 ranks.",
+      "action": "Open guide hub",
+      "home_featured": true
+    },
+    {
+      "id": "slay-or-nay-ai-fashion-judges",
+      "name": "Slay or Nay: AI Fashion Judges",
+      "url": "/slay-or-nay-ai-fashion-judges/",
+      "image": "/assets/slay-or-nay/promo/hero-judges-runway.webp",
+      "width": 767,
+      "height": 432,
+      "alt": "Slay or Nay AI Fashion Judges runway panel",
+      "summary": "30-point AI judge rubric, 24 theme formulas, and active Roblox redeem codes.",
+      "action": "Open guide hub",
+      "home_featured": true
+    },
+    {
+      "id": "vortella-dress-up",
+      "name": "Vortella's Dress Up",
+      "url": "/vortella-dress-up/",
+      "image": "/assets/vortella-dress-up/vortella-og.webp",
+      "width": 1200,
+      "height": 675,
+      "alt": "Vortella's Dress Up character customization showcase",
+      "summary": "Active Poki codes for free wings, props, and makeup, plus browser redeem steps.",
+      "action": "Open codes guide",
+      "home_featured": true
+    }
+  ]
+}
