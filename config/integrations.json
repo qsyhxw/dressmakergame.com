@@ -63,7 +63,9 @@
         "dress-to-impress/about/index.html",
         "dress-to-impress/contact/index.html",
         "ja/download/index.html",
-        "ja/guide/index.html"
+        "ja/guide/index.html",
+        "about.html",
+        "contact.html"
       ],
       "exclude": [],
       "checks": [
@@ -162,7 +164,9 @@
         "terms.html",
         "tr/download/index.html",
         "troubleshooting.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "about.html",
+        "contact.html"
       ],
       "exclude": [],
       "checks": [
@@ -222,7 +226,9 @@
         "troubleshooting.html",
         "vortella-dress-up/index.html",
         "ja/download/index.html",
-        "ja/guide/index.html"
+        "ja/guide/index.html",
+        "about.html",
+        "contact.html"
       ],
       "exclude": [],
       "checks": [
@@ -600,7 +606,9 @@
       "authorization": "Existing site integrations retained per SITE_PROFILE and user 2026-10-29; GA4 G-RVY53PS7NP, Umami 70babeba-7de2-44a5-a72a-a0d9ac469573; original Adsterra placement authorized 2026-10-22. Exact local UI scripts reviewed; Tailwind configuration, year, menus and TOC. Platform Cloudflare beacon retained.",
       "include": [
         "privacy.html",
-        "terms.html"
+        "terms.html",
+        "about.html",
+        "contact.html"
       ],
       "exclude": [],
       "checks": [
@@ -621,7 +629,9 @@
       "authorization": "Existing site integrations retained per SITE_PROFILE and user 2026-10-29; GA4 G-RVY53PS7NP, Umami 70babeba-7de2-44a5-a72a-a0d9ac469573; original Adsterra placement authorized 2026-10-22. Exact local UI scripts reviewed; Tailwind configuration, year, menus and TOC. Platform Cloudflare beacon retained.",
       "include": [
         "privacy.html",
-        "terms.html"
+        "terms.html",
+        "about.html",
+        "contact.html"
       ],
       "exclude": [],
       "checks": [
@@ -744,7 +754,9 @@
         "terms.html",
         "404.html",
         "official-links.html",
-        "_template.html"
+        "_template.html",
+        "about.html",
+        "contact.html"
       ],
       "checks": [
         {
@@ -819,7 +831,9 @@
         "slay-or-nay-ai-fashion-judges/about/index.html",
         "slay-or-nay-ai-fashion-judges/contact/index.html",
         "dress-to-impress/about/index.html",
-        "dress-to-impress/contact/index.html"
+        "dress-to-impress/contact/index.html",
+        "about.html",
+        "contact.html"
       ],
       "checks": [
         {
