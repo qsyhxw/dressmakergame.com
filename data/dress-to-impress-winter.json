@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "updated_display": "December 24, 2026",
+  "updated": "2026-12-25",
+  "updated_display": "December 25, 2026",
   "launch_date": "2026-12-12",
   "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
   "santas_workshop_payout_ref": 2400,
@@ -215,6 +215,13 @@
       "server_type": "Freeplay or Regular (Main Dressing Lobby — Winter Showcase Arch)",
       "location": "In the main dressing lobby, head to the central winter showcase archway area and look directly up above the display; the Lana Elf doll sits nestled in the middle of the large red bow and festive garland crowning the top of the arch.",
       "reward": "Newspaper Bag (Closet — Bags, Newspaper Set, with Default & Clutch toggles)"
+    },
+    {
+      "day": 13,
+      "date": "2026-12-24",
+      "server_type": "Regular / Casual (Intermission Lobby Outdoor — Patio Planter Wall)",
+      "location": "After a round ends on a Regular or Casual server, exit the intermission lobby building into the snowy plaza and walk past the outdoor ice rink toward the patio café tables; look on top of the long white planter wall lined with holiday garland and red-and-gold ornaments directly to the left of the black wrought-iron gate.",
+      "reward": "Lamb (held animal pet / prop with Cutie Patootie & Handbag toggles)"
     }
   ],
   "secret_quest": {
@@ -250,8 +257,8 @@
       "a": "Missed Advent Calendar days can typically be unlocked using Robux (community-reported at 99 Robux per missed day) so you can still qualify for the 15-day completion bonus outfit before December 31, 2026."
     },
     {
-      "q": "Why can I not find the Day 2, Day 4, Day 6, or Day 9 Lana Elf doll in Freeplay?",
-      "a": "Those dolls spawn in the post-round intermission lobby (or outside in the intermission street and Café de Diva) rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
+      "q": "Why can I not find the Day 2, Day 4, Day 6, Day 9, or Day 13 Lana Elf doll in Freeplay?",
+      "a": "Those dolls spawn in or outside the post-round intermission lobby (such as the intermission street, Café de Diva, and the outdoor patio planter wall beside the black wrought-iron gate) rather than the Freeplay dressing map. Play one round on a Regular or Casual server so you load into the intermission area between shows."
     },
     {
       "q": "Is there a promo code for the Polar Bear in Dress to Impress?",

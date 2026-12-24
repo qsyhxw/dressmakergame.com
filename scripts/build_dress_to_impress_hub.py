@@ -1001,7 +1001,7 @@ def build_winter(
 
   <section id="advent-calendar">
     <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, and Day 9 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, and Day 12 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, Day 9, and Day 13 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, and Day 12 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>
@@ -1579,14 +1579,17 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     # 1. index.html
     p = ROOT / "index.html"
     t, nl = read_preserve_nl(p)
-    marker = '          <li><a href="/slay-or-nay-ai-fashion-judges/">Slay or Nay Guide Hub</a></li>'
-    add_line = '          <li><a href="/dress-to-impress/">Dress to Impress Guide Hub</a></li>'
-    lines = [ln for ln in t.split("\n") if 'href="/dress-to-impress/"' not in ln]
-    t = "\n".join(lines)
-    if marker not in t:
-        raise RuntimeError("Marker not found in index.html")
-    t = t.replace(marker, marker + "\n" + add_line, 1)
-    write_preserve_nl(p, t, nl)
+    if 'id="more-games"' in t and 'href="/dress-to-impress/"' in t:
+        pass  # Managed in-place via data/more-games.json & scripts/sync_more_games.py
+    else:
+        marker = '          <li><a href="/slay-or-nay-ai-fashion-judges/">Slay or Nay Guide Hub</a></li>'
+        add_line = '          <li><a href="/dress-to-impress/">Dress to Impress Guide Hub</a></li>'
+        lines = [ln for ln in t.split("\n") if 'href="/dress-to-impress/"' not in ln]
+        t = "\n".join(lines)
+        if marker not in t:
+            raise RuntimeError("Marker not found in index.html")
+        t = t.replace(marker, marker + "\n" + add_line, 1)
+        write_preserve_nl(p, t, nl)
 
     # 2. games-like-dressmaker.html
     p = ROOT / "games-like-dressmaker.html"
@@ -1655,10 +1658,10 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     t = t.replace(rm, rm + "\n" + "\n".join(dti_redirs), 1)
     write_preserve_nl(p, t, nl)
 
-    # 5. sitemap.xml
+    # 5. sitemap.xml (in-place order-preserving update)
     p = ROOT / "sitemap.xml"
     t, nl = read_preserve_nl(p)
-    t = re.sub(r'\n  <url>\n    <loc>https://dressmakergame\.com/dress-to-impress/[^<]*</loc>[\s\S]*?</url>', "", t)
+    dti_url_pat = re.compile(r'\n  <url>\n    <loc>https://dressmakergame\.com/dress-to-impress/[^<]*</loc>[\s\S]*?</url>')
     urls = [
         ("https://dressmakergame.com/dress-to-impress/", "0.9"),
         ("https://dressmakergame.com/dress-to-impress/codes/", "0.9"),
@@ -1673,7 +1676,14 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{page_updated.get(u.removeprefix('https://dressmakergame.com'), pages_cfg['updated'])}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>"
         for u, prio in urls
     ]
-    t = t.replace("\n</urlset>", "\n" + "\n".join(blocks) + "\n</urlset>", 1)
+    joined_blocks = "\n" + "\n".join(blocks)
+    first_match = dti_url_pat.search(t)
+    if first_match:
+        start_pos = first_match.start()
+        t_clean = dti_url_pat.sub("", t)
+        t = t_clean[:start_pos] + joined_blocks + t_clean[start_pos:]
+    else:
+        t = t.replace("\n</urlset>", joined_blocks + "\n</urlset>", 1)
     write_preserve_nl(p, t, nl)
 
     # 6. config/integrations.json
@@ -1685,6 +1695,9 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     dti_trust = [pg["path"] for pg in pages_cfg["pages"] if not pg["ads"]]
 
     def replace_prefix_in_place(items: list[str], prefix: str, new_items: list[str]) -> list[str]:
+        existing = [x for x in items if x.startswith(prefix)]
+        if set(existing) == set(new_items) and len(existing) == len(new_items):
+            return items
         first_idx = next((idx for idx, x in enumerate(items) if x.startswith(prefix)), None)
         cleaned = [x for x in items if not x.startswith(prefix)]
         if first_idx is None:
@@ -1697,7 +1710,9 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     cfg["integrations"] = [i for i in cfg["integrations"] if not i["id"].startswith("dress-to-impress-")]
     for integ in cfg["integrations"]:
         if integ["id"] in ("script-00", "script-01", "script-02"):
-            integ["include"] = replace_prefix_in_place(integ.get("include", []), "dress-to-impress/", dti_all)
+            inc_list = integ.get("include", [])
+            if "**/*.html" not in inc_list:
+                integ["include"] = replace_prefix_in_place(inc_list, "dress-to-impress/", dti_all)
             integ["exclude"] = [x for x in integ.get("exclude", []) if not x.startswith("dress-to-impress/")]
         elif integ["id"] == "adsense-existing-owner":
             integ["include"] = replace_prefix_in_place(integ.get("include", []), "dress-to-impress/", dti_content)
