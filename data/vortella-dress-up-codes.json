@@ -3,15 +3,35 @@
   "developer": "Devortel",
   "platform": "Poki (Desktop & Mobile Browser)",
   "official_url": "https://poki.com/en/g/vortellas-dress-up",
-  "updated": "2026-12-17",
-  "updated_display": "December 17, 2026",
-  "poki_last_modified": "2026-12-15",
+  "updated": "2026-12-24",
+  "updated_display": "December 24, 2026",
+  "review_by": "2027-01-24",
+  "poki_last_modified": "2026-12-21",
   "codes": [
+    {
+      "code": "POPSTAR",
+      "reward": "Special Popstar Emote",
+      "category": "Emotes",
+      "status": "active",
+      "added": "2026-12-17T17:42:52Z",
+      "expires_at": null,
+      "theme_fit": "Pop Star, Concert, Idol, Stage"
+    },
+    {
+      "code": "CHOC",
+      "reward": "Giant Chocolate Bar",
+      "category": "Food & Drink",
+      "status": "active",
+      "added": "2026-10-14T23:33:05Z",
+      "expires_at": null,
+      "theme_fit": "Halloween, Candy, Sweet, Fun"
+    },
     {
       "code": "VORTELLA",
       "reward": "Pink Butterfly Wings",
       "category": "Accessories",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Fairy, Fantasy, Y2K"
     },
@@ -20,6 +40,7 @@
       "reward": "Stanley Cup",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Casual, Cozy, School"
     },
@@ -28,6 +49,7 @@
       "reward": "Handbag with Labubu Keychain",
       "category": "Bags & Props",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Streetwear, Cute, Pop"
     },
@@ -36,6 +58,7 @@
       "reward": "Electric Guitar",
       "category": "Bags & Props",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Rockstar, Concert, Grunge"
     },
@@ -44,6 +67,7 @@
       "reward": "Popcorn",
       "category": "Food & Drink",
       "status": "active",
+      "added": "2025-08-04",
       "expires_at": null,
       "theme_fit": "Movie Night, Cozy, Casual"
     },
@@ -52,6 +76,7 @@
       "reward": "Orange Fruit",
       "category": "Food & Drink",
       "status": "active",
+      "added": "2025-10-11",
       "expires_at": null,
       "theme_fit": "Summer, Picnic, Tropical"
     },
@@ -60,6 +85,7 @@
       "reward": "Pink Popsicle",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Summer, Pastel, Beach"
     },
@@ -68,6 +94,7 @@
       "reward": "Lollipop",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Candy, Pastel, Cute"
     },
@@ -76,6 +103,7 @@
       "reward": "Snowflake Choker Necklace",
       "category": "Accessories",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Winter, Holiday, Ice Princess"
     },
@@ -84,6 +112,7 @@
       "reward": "Pink Eyeshadow",
       "category": "Makeup & Hair",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Glam, Pop Star, Pink"
     },
@@ -92,6 +121,7 @@
       "reward": "Matcha Cake",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Cafe, Cozy, Pastel"
     },
@@ -100,6 +130,7 @@
       "reward": "Heart Freckles",
       "category": "Makeup & Hair",
       "status": "active",
+      "added": "2026-03-07",
       "expires_at": null,
       "theme_fit": "Cute, Valentine, Soft"
     },
@@ -108,6 +139,7 @@
       "reward": "Burger",
       "category": "Food & Drink",
       "status": "active",
+      "added": "2026-03-09",
       "expires_at": null,
       "theme_fit": "Fast Food, Diner, Casual"
     },
@@ -116,6 +148,7 @@
       "reward": "Leprechaun Hat",
       "category": "Accessories",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Holiday, Green, Costume"
     },
@@ -124,6 +157,7 @@
       "reward": "Pretzel",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Festival, Bakery, Casual"
     },
@@ -132,6 +166,7 @@
       "reward": "Hair Flower Accessory",
       "category": "Makeup & Hair",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Spring, Garden, Beach"
     },
@@ -140,6 +175,7 @@
       "reward": "Coffee Cup",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Autumn, Cafe, Cozy"
     },
@@ -148,6 +184,7 @@
       "reward": "Ramen Cup",
       "category": "Food & Drink",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Street Food, Cozy, Anime"
     },
@@ -156,6 +193,7 @@
       "reward": "Bunny Plushy",
       "category": "Bags & Props",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Sleepover, Cute, Pastel"
     },
@@ -164,6 +202,7 @@
       "reward": "Noodle Handbag",
       "category": "Bags & Props",
       "status": "active",
+      "added": null,
       "expires_at": null,
       "theme_fit": "Quirky, Streetwear, Fun"
     }
