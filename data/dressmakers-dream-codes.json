@@ -1,0 +1,36 @@
+{
+  "game": "Dressmaker's Dream",
+  "developer": "SØRA ⨯ DD",
+  "platform": "Roblox",
+  "official_url": "https://www.roblox.com/games/120680410889596/Dressmakers-Dream",
+  "group_url": "https://www.roblox.com/communities/167853719",
+  "universe_id": 10768079971,
+  "root_place_id": 120680410889596,
+  "updated": "2026-12-24",
+  "updated_display": "December 24, 2026",
+  "game_last_updated": "2026-12-23",
+  "review_by": "2027-01-10",
+  "codes": [
+    {
+      "code": "SEAMSGOOD",
+      "reward": "1,000 Crowns",
+      "crowns": 1000,
+      "category": "Milestone",
+      "added": "2026-10-01",
+      "status": "active",
+      "expires_at": null,
+      "source_level": "community_reported"
+    },
+    {
+      "code": "RELEASE",
+      "reward": "500 Crowns",
+      "crowns": 500,
+      "category": "Launch",
+      "added": "2026-09-26",
+      "status": "active",
+      "expires_at": null,
+      "source_level": "official_description"
+    }
+  ],
+  "expired_codes": []
+}

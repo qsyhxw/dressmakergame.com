@@ -3,3 +3,7 @@ assets/slay-or-nay/*.js text eol=lf
 data/slay-or-nay-*.json text eol=lf
 scripts/build_slay_or_nay_hub.py text eol=lf
 slay-or-nay-ai-fashion-judges/**/*.html text eol=lf
+assets/dressmakers-dream/*.js text eol=lf
+data/dressmakers-dream-codes.json text eol=lf
+scripts/build_dressmakers_dream_page.py text eol=lf
+dressmakers-dream-codes/index.html text eol=lf
