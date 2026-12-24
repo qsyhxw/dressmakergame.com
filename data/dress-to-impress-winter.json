@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "updated_display": "December 23, 2026",
+  "updated": "2026-12-24",
+  "updated_display": "December 24, 2026",
   "launch_date": "2026-12-12",
   "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
   "santas_workshop_payout_ref": 2400,
@@ -208,6 +208,13 @@
       "server_type": "Freeplay or Regular (Main Lobby — Lana's Salon)",
       "location": "Enter Lana's Salon in the main dressing lobby and turn right near the makeup chairs; look up at the upper shelf to find the Lana Elf doll sitting on top.",
       "reward": "Cozy Cream Dress (Closet — Dresses, Cozy Cream Set, with toggles & accessory adjustment)"
+    },
+    {
+      "day": 12,
+      "date": "2026-12-23",
+      "server_type": "Freeplay or Regular (Main Dressing Lobby — Winter Showcase Arch)",
+      "location": "In the main dressing lobby, head to the central winter showcase archway area and look directly up above the display; the Lana Elf doll sits nestled in the middle of the large red bow and festive garland crowning the top of the arch.",
+      "reward": "Newspaper Bag (Closet — Bags, Newspaper Set, with Default & Clutch toggles)"
     }
   ],
   "secret_quest": {
