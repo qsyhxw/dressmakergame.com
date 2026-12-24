@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dressmakergame.com/sitemap.xml
+Sitemap: https://dressmakergame.com/sitemap-recent.xml
+Sitemap: https://dressmakergame.com/feed.xml
