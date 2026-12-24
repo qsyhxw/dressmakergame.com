@@ -65,7 +65,8 @@
         "ja/download/index.html",
         "ja/guide/index.html",
         "about.html",
-        "contact.html"
+        "contact.html",
+        "dressmakers-dream-codes/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -166,7 +167,8 @@
         "troubleshooting.html",
         "vortella-dress-up/index.html",
         "about.html",
-        "contact.html"
+        "contact.html",
+        "dressmakers-dream-codes/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -228,7 +230,8 @@
         "ja/download/index.html",
         "ja/guide/index.html",
         "about.html",
-        "contact.html"
+        "contact.html",
+        "dressmakers-dream-codes/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -478,7 +481,8 @@
         "is-dressmaker-multiplayer.html",
         "official-links.html",
         "play-online.html",
-        "vortella-dress-up/index.html"
+        "vortella-dress-up/index.html",
+        "dressmakers-dream-codes/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -822,7 +826,8 @@
         "dress-to-impress/themes/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "ja/download/index.html",
-        "ja/guide/index.html"
+        "ja/guide/index.html",
+        "dressmakers-dream-codes/index.html"
       ],
       "exclude": [
         "404.html",
@@ -1002,6 +1007,29 @@
         {
           "attrs": {
             "src": "/assets/dress-to-impress/ranks-calc.js?v=3ce3d7f2"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dressmakers-dream-codes-copy",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-24 Dressmaker's Dream LIGHT_CONTENT local client-side code copy helper script.",
+      "include": [
+        "dressmakers-dream-codes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dressmakers-dream/codes-copy.js?v=954ef97f"
           },
           "boolean_attrs": [
             "defer"
