@@ -68,7 +68,9 @@
         "ja/guide/index.html",
         "about.html",
         "contact.html",
-        "dressmakers-dream-codes/index.html"
+        "dressmakers-dream-codes/index.html",
+        "levels-and-commissions/index.html",
+        "hints-and-tips/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -172,7 +174,9 @@
         "vortella-dress-up/index.html",
         "about.html",
         "contact.html",
-        "dressmakers-dream-codes/index.html"
+        "dressmakers-dream-codes/index.html",
+        "levels-and-commissions/index.html",
+        "hints-and-tips/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -235,7 +239,9 @@
         "ja/guide/index.html",
         "about.html",
         "contact.html",
-        "dressmakers-dream-codes/index.html"
+        "dressmakers-dream-codes/index.html",
+        "levels-and-commissions/index.html",
+        "hints-and-tips/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -455,7 +461,9 @@
         "steam-release-date.html",
         "system-requirements/index.html",
         "ja/download/index.html",
-        "ja/guide/index.html"
+        "ja/guide/index.html",
+        "levels-and-commissions/index.html",
+        "hints-and-tips/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -833,7 +841,9 @@
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "ja/download/index.html",
         "ja/guide/index.html",
-        "dressmakers-dream-codes/index.html"
+        "dressmakers-dream-codes/index.html",
+        "levels-and-commissions/index.html",
+        "hints-and-tips/index.html"
       ],
       "exclude": [
         "404.html",

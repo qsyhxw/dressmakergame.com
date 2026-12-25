@@ -85,6 +85,10 @@ http://dressmakergame.com/*       https://dressmakergame.com/:splat  301!
 /dress-to-impress/about/index.html  /dress-to-impress/about/  301
 /dress-to-impress/contact.html  /dress-to-impress/contact/  301
 /dress-to-impress/contact/index.html  /dress-to-impress/contact/  301
+/levels-and-commissions.html  /levels-and-commissions/  301
+/levels-and-commissions/index.html  /levels-and-commissions/  301
+/hints-and-tips.html  /hints-and-tips/  301
+/hints-and-tips/index.html  /hints-and-tips/  301
 /data/*  /404.html  404
 /scripts/*  /404.html  404
 /config/*  /404.html  404
