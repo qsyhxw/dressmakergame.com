@@ -32,7 +32,7 @@
     },
     {
       "title": "Gamepasses & Robux Calc",
-      "desc": "All 16 official Roblox API gamepass prices, Dec 24 clothing set sale drops, interactive Robux planner, and S–C priority tiers.",
+      "desc": "All 16 official Roblox API gamepass prices, 8 Dec 24 clothing set sale drops, interactive Robux planner, and S–C priority tiers.",
       "href": "/dress-to-impress/gamepasses/",
       "icon": "/assets/dress-to-impress/icons/gp-custom-makeup.webp",
       "badge": "16 Passes · Sale"
@@ -83,9 +83,9 @@
   "latest_updates": [
     {
       "date": "2026-12-25",
-      "title": "New DTI Gamepasses Calculator (Dec 24 Sale Prices) & Beginner Layering Guide",
+      "title": "Holiday Sale ([SALE + DAY 13]): 8 Robux Sets Discounted & Gamepasses Calculator",
       "href": "/dress-to-impress/gamepasses/",
-      "summary": "Added a 16-pass official Roblox API Gamepasses database with interactive Robux budget calculator (covering the Dec 24 clothing set sale) plus a Beginner, Layering & Accessory Adjustment guide."
+      "summary": "Synced all 8 discounted Robux clothing sets under the [SALE + DAY 13] holiday event (saving 760 R$ total, including Haunting Beauty 449→359 and Moonlight Butterfly 379→279) in the 16-pass Robux calculator, alongside the Beginner & Layering guide."
     },
     {
       "date": "2026-12-25",

@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-25",
   "updated_display": "December 25, 2026",
-  "api_checked_utc": "2026-12-25T00:50:00Z",
+  "api_checked_utc": "2026-12-25T07:05:00Z",
   "starter_budget_robux": 478,
   "core_utility_robux": 1725,
-  "sale_note": "Prices below reflect Roblox Games API base Robux listings checked December 25, 2026 (including the December 24 holiday sale reductions on 6 Robux clothing sets). Individual players may see slightly different numbers due to Roblox regional pricing, while in-game gifting props always charge full base price.",
+  "sale_note": "Prices below reflect Roblox Games API base Robux listings checked December 25, 2026 under the [SALE + DAY 13] holiday event, covering all 8 discounted Robux clothing sets (1,992 R$ total vs. 2,752 R$ regular; saving 760 R$). All 6 feature passes and Winter 2026's Royal Regalia (399 R$) remain full price. Individual players may see different checkout amounts due to Roblox regional pricing, while in-game gifting props always charge full base price.",
   "gamepasses": [
     {
       "id": 646065677,
@@ -208,13 +208,13 @@
       "category": "Clothing Set",
       "is_for_sale": true,
       "price_robux": 279,
-      "regular_price_robux": 279,
-      "on_sale": false,
+      "regular_price_robux": 379,
+      "on_sale": true,
       "tier": "C",
       "icon": "/assets/dress-to-impress/icons/gp-moonlight-butterfly.webp",
       "updated_api": "2026-12-24",
-      "what_it_unlocks": "Red-carpet butterfly gown set for formal and fairy-inspired rounds.",
-      "verdict": "Pretty silhouette, but free code PIXIIUWU already covers iridescent long gowns well without spending 279 Robux."
+      "what_it_unlocks": "5-piece red-carpet butterfly set (Dress, Earrings, Necklace, Butterfly headpiece, Armlet; Summer 2026 rework).",
+      "verdict": "Down 100 Robux from 379 to 279 during the Dec 24 holiday sale, though free code PIXIIUWU still covers iridescent long gowns well if you are saving Robux."
     },
     {
       "id": 1526122083,
@@ -223,13 +223,13 @@
       "category": "Clothing Set",
       "is_for_sale": true,
       "price_robux": 359,
-      "regular_price_robux": 359,
-      "on_sale": false,
+      "regular_price_robux": 449,
+      "on_sale": true,
       "tier": "C",
       "icon": "/assets/dress-to-impress/icons/gp-haunting-beauty.webp",
       "updated_api": "2026-12-24",
-      "what_it_unlocks": "6-piece gothic set (Dress, Hair, Headpiece, Shoes, Sleeves, Neckpiece; reworked October 2026).",
-      "verdict": "Detailed for Goth and Vampire themes, yet 359 Robux is better spent on Custom Makeup (349 Robux) first."
+      "what_it_unlocks": "7-piece gothic set plus Classic Makeup (Skirt, Corset, Hair, Bonnet, Shoes, Sleeves, Neckpiece; reworked October 2026).",
+      "verdict": "Down 90 Robux from 449 to 359 on Dec 24—detailed for Goth and Vampire rounds, yet Custom Makeup (349 Robux) remains the stronger first buy."
     },
     {
       "id": 662838771,

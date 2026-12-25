@@ -2052,6 +2052,19 @@ def run_self_test(
         raise RuntimeError(f"Self-test failed: starter Robux sum mismatch ({starter_sum})")
     if utility_sum != int(gp_cfg["core_utility_robux"]) or utility_sum != 1725:
         raise RuntimeError(f"Self-test failed: core utility Robux sum mismatch ({utility_sum})")
+    sale_items = [g for g in for_sale if g.get("on_sale")]
+    for g in sale_items:
+        reg = g.get("regular_price_robux")
+        cur = g.get("price_robux")
+        if reg is None or cur is None or int(reg) <= int(cur):
+            raise RuntimeError(f"Self-test failed: on_sale pass {g['slug']} has invalid price drop ({reg} -> {cur})")
+    gp_html = build_gamepasses(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, parse_iso(codes_cfg["updated"]))
+    if f"({len(sale_items)} holiday sale drops)" not in gp_html or f"Dec 24 Sale Sets ({len(sale_items)})" not in gp_html:
+        raise RuntimeError("Self-test failed: gamepasses sale count did not render accurately")
+    for g in sale_items:
+        save = int(g["regular_price_robux"]) - int(g["price_robux"])
+        if f"Sale -{save} R$" not in gp_html:
+            raise RuntimeError(f"Self-test failed: missing sale badge for {g['slug']} (-{save} R$)")
     mut_gp = dict(gp_cfg)
     mut_gp["gamepasses"] = passes[:-1]
     mut_html = build_gamepasses(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, mut_gp, parse_iso(codes_cfg["updated"]))
