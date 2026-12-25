@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "updated_display": "December 25, 2026",
+  "updated": "2026-12-26",
+  "updated_display": "December 26, 2026",
   "launch_date": "2026-12-12",
   "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
   "santas_workshop_payout_ref": 2400,
@@ -222,6 +222,13 @@
       "server_type": "Regular / Casual (Intermission Lobby Outdoor — Patio Planter Wall)",
       "location": "After a round ends on a Regular or Casual server, exit the intermission lobby building into the snowy plaza and walk past the outdoor ice rink toward the patio café tables; look on top of the long white planter wall lined with holiday garland and red-and-gold ornaments directly to the left of the black wrought-iron gate.",
       "reward": "Lamb (held animal pet / prop with Cutie Patootie & Handbag toggles)"
+    },
+    {
+      "day": 14,
+      "date": "2026-12-25",
+      "server_type": "Freeplay or Regular (Main Dressing Lobby — Central Corridor Garland)",
+      "location": "In the main dressing lobby, walk past the shoe display wall toward the wide central hallway leading to the VIP area and look up at the overhead archway beam; the Lana Elf doll sits perched right on the large red bow in the center of the hanging green garland (zoom out and tilt your camera up to click it).",
+      "reward": "Winter Makeup Pack 2026 (2 icy Classic Makeup faces in Lana's Salon—including an Open/Closed Eyes toggle—plus separate Custom Makeup parts)"
     }
   ],
   "secret_quest": {

@@ -1040,7 +1040,7 @@ def build_winter(
 
   <section id="advent-calendar">
     <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, Day 9, and Day 13 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, and Day 12 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, Day 9, and Day 13 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, Day 12, and Day 14 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>
@@ -2016,6 +2016,11 @@ def run_self_test(
     advent_nums = [int(d["day"]) for d in winter_cfg["advent_days"]]
     if advent_nums != list(range(1, len(advent_nums) + 1)):
         raise RuntimeError(f"Self-test failed: Advent Calendar days not contiguous from 1: {advent_nums}")
+    max_day = advent_nums[-1]
+    winter_html = build_winter(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, parse_iso(codes_cfg["updated"]))
+    hub_html = build_hub(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, parse_iso(codes_cfg["updated"]))
+    if f"Day 1–Day {max_day}" not in winter_html or f"Day {max_day}" not in hub_html:
+        raise RuntimeError(f"Self-test failed: latest Advent Calendar day {max_day} missing in rendered winter/hub HTML")
 
     # 5. Active & expired code uniqueness and zero overlap
     act_codes = [c["code"] for c in codes_cfg["active_codes"]]
