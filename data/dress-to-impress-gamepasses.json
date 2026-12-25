@@ -1,0 +1,298 @@
+{
+  "updated": "2026-12-25",
+  "updated_display": "December 25, 2026",
+  "api_checked_utc": "2026-12-25T00:50:00Z",
+  "starter_budget_robux": 478,
+  "core_utility_robux": 1725,
+  "sale_note": "Prices below reflect Roblox Games API base Robux listings checked December 25, 2026 (including the December 24 holiday sale reductions on 6 Robux clothing sets). Individual players may see slightly different numbers due to Roblox regional pricing, while in-game gifting props always charge full base price.",
+  "gamepasses": [
+    {
+      "id": 646065677,
+      "slug": "custom-makeup",
+      "name": "Custom Makeup",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 349,
+      "regular_price_robux": 349,
+      "on_sale": false,
+      "tier": "S",
+      "icon": "/assets/dress-to-impress/icons/gp-custom-makeup.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Mix-and-match eyes, lips, brows, blush, and skin details instead of preset faces, plus custom face saves.",
+      "verdict": "Best first purchase in DTI—transforms almost every theme more noticeably than a single clothing rack."
+    },
+    {
+      "id": 934358381,
+      "slug": "increased-item-limit",
+      "name": "Increased Item Limit",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 129,
+      "regular_price_robux": 129,
+      "on_sale": false,
+      "tier": "S",
+      "icon": "/assets/dress-to-impress/icons/gp-increased-item-limit.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Raises the maximum wearable outfit cap from 18 items to 24 items per round.",
+      "verdict": "Cheapest permanent upgrade and top value for layered fits, hair combos, and jewelry stacking."
+    },
+    {
+      "id": 647191068,
+      "slug": "vip-pass",
+      "name": "VIP Pass (Permanent)",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 799,
+      "regular_price_robux": 799,
+      "on_sale": false,
+      "tier": "A",
+      "icon": "/assets/dress-to-impress/icons/gp-vip-pass.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Permanent VIP room access with exclusive gowns, wings, props, VIP nametag, and 1 extra Custom Hair slot (monthly VIP costs 399 Robux/month in-game).",
+      "verdict": "Strong long-term library for fantasy and formal rounds—skip monthly VIP since permanent pays off after 2 months."
+    },
+    {
+      "id": 1700703530,
+      "slug": "materials-plus",
+      "name": "Materials+",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 299,
+      "regular_price_robux": 299,
+      "on_sale": false,
+      "tier": "A",
+      "icon": "/assets/dress-to-impress/icons/gp-materials-plus.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Unlocks 24 additional special fabric and surface materials applicable to wearable items.",
+      "verdict": "High impact for editorial, historical, and monochrome rounds where texture contrast wins votes."
+    },
+    {
+      "id": 662806020,
+      "slug": "run-faster",
+      "name": "Run Faster",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 149,
+      "regular_price_robux": 149,
+      "on_sale": false,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-run-faster.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Adjustable walk-speed slider from 0% to 100% speed across the dressing lobby (can also be trialed free for 2 minutes by watching an in-game ad).",
+      "verdict": "Great quality-of-life pick for tight 3-minute Style Showdown rounds; test the 2-minute ad trial before buying."
+    },
+    {
+      "id": 886484135,
+      "slug": "x2-money",
+      "name": "x2 Money",
+      "category": "Feature Pass",
+      "is_for_sale": true,
+      "price_robux": 399,
+      "regular_price_robux": 399,
+      "on_sale": false,
+      "tier": "C",
+      "icon": "/assets/dress-to-impress/icons/gp-x2-money.webp",
+      "updated_api": "2026-11-25",
+      "what_it_unlocks": "Doubles Pink Cash picked up from floor spawns around the dressing room and lobby.",
+      "verdict": "Low priority at 399 Robux—once you own core Pink Cash items, x2 Money loses value while Custom Makeup stays useful forever."
+    },
+    {
+      "id": 2118392570,
+      "slug": "royal-regalia",
+      "name": "Royal Regalia",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 399,
+      "regular_price_robux": 399,
+      "on_sale": false,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-royal-regalia.webp",
+      "updated_api": "2026-12-12",
+      "what_it_unlocks": "Winter 2026 6-piece Queen Set: Crown, Corset, Skirt, Cape, Necklace, and Heels.",
+      "verdict": "Strongest standalone set for Royal, Rococo, Fantasy, and Winter Gala themes, though pricey compared to Custom Makeup."
+    },
+    {
+      "id": 665604712,
+      "slug": "french-luxury-set",
+      "name": "French Luxury Set",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 199,
+      "regular_price_robux": 279,
+      "on_sale": true,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-french-luxury-set.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Parisian corset, beret, and jacket set upgraded in Winter 2026 with new top/skirt/necklace/flower/pearl/chain sub-toggles.",
+      "verdict": "Best-value clothing set during the December 24 sale (down from 279 to 199 Robux) with high versatility for Old Money and Coquette."
+    },
+    {
+      "id": 690730133,
+      "slug": "denim-set",
+      "name": "Denim Set (Denim Star)",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 179,
+      "regular_price_robux": 299,
+      "on_sale": true,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-denim-set.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Early-2000s Y2K denim outfit and Denim Star Bag set (reworked in 2025).",
+      "verdict": "Sharp discount from 299 to 179 Robux on Dec 24; worthwhile mainly if you love Y2K, Popstar, and Streetwear rounds."
+    },
+    {
+      "id": 672950406,
+      "slug": "rich-girl-set",
+      "name": "Rich Girl Set",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 179,
+      "regular_price_robux": 299,
+      "on_sale": true,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-rich-girl-set.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Glam designer handbag and statement luxury outfit pieces.",
+      "verdict": "Discounted 120 Robux on Dec 24; neat accent pieces for Old Money and Celebrity themes, optional if you own TEKKYOOZ."
+    },
+    {
+      "id": 767077894,
+      "slug": "moongazer-set",
+      "name": "Moongazer Set",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 219,
+      "regular_price_robux": 299,
+      "on_sale": true,
+      "tier": "B",
+      "icon": "/assets/dress-to-impress/icons/gp-moongazer-set.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Celestial Moongazer top, skirt, and matching galaxy accessories (reworked in 2025).",
+      "verdict": "Solid layering skirt and top for Fantasy, Celestial, and Ethereal themes at its 219 Robux sale price (was 299)."
+    },
+    {
+      "id": 1055701288,
+      "slug": "queen-of-hearts",
+      "name": "Queen Of Hearts",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 279,
+      "regular_price_robux": 399,
+      "on_sale": true,
+      "tier": "C",
+      "icon": "/assets/dress-to-impress/icons/gp-queen-of-hearts.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Fairytale Queen of Hearts top, pants, and royal statement pieces (reworked February 2026).",
+      "verdict": "Steep 120-Robux drop from 399 to 279 on Dec 24, but still a cosmetic niche set—buy only after core feature passes."
+    },
+    {
+      "id": 1781260068,
+      "slug": "sweet-berry-set",
+      "name": "Sweet Berry Set",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 299,
+      "regular_price_robux": 349,
+      "on_sale": true,
+      "tier": "C",
+      "icon": "/assets/dress-to-impress/icons/gp-sweet-berry-set.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Sweet lolita ruffled berry-and-cream dress set released in April 2026.",
+      "verdict": "Down 50 Robux from 349 to 299 on Dec 24; ideal only for Lolita, Kawaii, and Pastel themes."
+    },
+    {
+      "id": 659850359,
+      "slug": "moonlight-butterfly",
+      "name": "Moonlight Butterfly",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 279,
+      "regular_price_robux": 279,
+      "on_sale": false,
+      "tier": "C",
+      "icon": "/assets/dress-to-impress/icons/gp-moonlight-butterfly.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "Red-carpet butterfly gown set for formal and fairy-inspired rounds.",
+      "verdict": "Pretty silhouette, but free code PIXIIUWU already covers iridescent long gowns well without spending 279 Robux."
+    },
+    {
+      "id": 1526122083,
+      "slug": "haunting-beauty",
+      "name": "Haunting Beauty",
+      "category": "Clothing Set",
+      "is_for_sale": true,
+      "price_robux": 359,
+      "regular_price_robux": 359,
+      "on_sale": false,
+      "tier": "C",
+      "icon": "/assets/dress-to-impress/icons/gp-haunting-beauty.webp",
+      "updated_api": "2026-12-24",
+      "what_it_unlocks": "6-piece gothic set (Dress, Hair, Headpiece, Shoes, Sleeves, Neckpiece; reworked October 2026).",
+      "verdict": "Detailed for Goth and Vampire themes, yet 359 Robux is better spent on Custom Makeup (349 Robux) first."
+    },
+    {
+      "id": 662838771,
+      "slug": "futuristic-suit",
+      "name": "Futuristic Suit",
+      "category": "Off-Sale",
+      "is_for_sale": false,
+      "price_robux": null,
+      "regular_price_robux": null,
+      "on_sale": false,
+      "tier": "Off-Sale",
+      "icon": "/assets/dress-to-impress/icons/gp-futuristic-suit.webp",
+      "updated_api": "2026-08-06",
+      "what_it_unlocks": "Legacy sci-fi bodysuit pass originally released in November 2023.",
+      "verdict": "Currently off-sale on the Roblox API (isForSale: false)—cannot be purchased new."
+    }
+  ],
+  "budget_plans": [
+    {
+      "tier_label": "Under 500 Robux (Best Starter)",
+      "total_robux": 478,
+      "picks": "Custom Makeup (349) + Increased Item Limit (129)",
+      "why": "Gives you full face control plus 24 wearable slots—the biggest jump in runway scores per Robux spent."
+    },
+    {
+      "tier_label": "Under 1,000 Robux (Utility Route)",
+      "total_robux": 926,
+      "picks": "Custom Makeup (349) + Increased Item Limit (129) + Run Faster (149) + Materials+ (299)",
+      "why": "Unlocks every high-impact creative and speed tool before paying 799 Robux for the VIP clothing room."
+    },
+    {
+      "tier_label": "Under 1,000 Robux (VIP Route)",
+      "total_robux": 928,
+      "picks": "VIP Pass Permanent (799) + Increased Item Limit (129)",
+      "why": "Pick this path if you mostly want VIP gowns, wings, and fantasy props first and plan to add Custom Makeup later."
+    },
+    {
+      "tier_label": "Complete Core Utility (Skip x2 Money)",
+      "total_robux": 1725,
+      "picks": "VIP (799) + Custom Makeup (349) + Materials+ (299) + Run Faster (149) + Increased Item Limit (129)",
+      "why": "Every permanent gameplay advantage without spending 399 Robux on x2 Money or single-theme clothing sets."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should you buy Custom Makeup or VIP first in Dress to Impress (DTI)?",
+      "a": "Buy Custom Makeup (349 Robux) first if you want the highest score impact per Robux. You can cover many outfits with free code items and standard racks, whereas preset faces limit almost every theme. Pair it with Increased Item Limit (129 Robux) for 478 Robux total."
+    },
+    {
+      "q": "Why do DTI gamepass prices look different for some players or when gifting?",
+      "a": "Roblox applies regional pricing based on your account region and local currency, so your in-game Shop may display lower or higher Robux amounts than the standard base prices listed here. However, in-game gifting props are not affected by regional pricing and always charge the standard base price."
+    },
+    {
+      "q": "Is monthly VIP worth buying over permanent VIP in Dress to Impress?",
+      "a": "No unless you only want to test VIP for a single month. Monthly VIP costs 399 Robux per month, while permanent VIP is a one-time 799 Robux purchase—just 1 Robux more than two months of recurring access."
+    },
+    {
+      "q": "Do you have to pay Robux to unlock Item Adjustment (Accessory Adjustment) in DTI?",
+      "a": "No. Accessory Adjustment unlocks completely free after you complete 30 regular rounds (Style Showdown rounds do not count). An optional 399-Robux instant unlock developer product exists, so avoid paying unless you do not want to play 30 rounds."
+    },
+    {
+      "q": "Are any Dress to Impress gamepasses free with promo codes?",
+      "a": "No. Promo codes only grant free clothing, pets, hair, and accessories—no DTI code unlocks permanent VIP, Custom Makeup, or other Robux gamepasses."
+    }
+  ]
+}
