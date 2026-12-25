@@ -59,6 +59,8 @@
         "dress-to-impress/codes/index.html",
         "dress-to-impress/winter-update/index.html",
         "dress-to-impress/themes/index.html",
+        "dress-to-impress/gamepasses/index.html",
+        "dress-to-impress/beginners-and-layering-guide/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "dress-to-impress/about/index.html",
         "dress-to-impress/contact/index.html",
@@ -123,13 +125,15 @@
         "demo.html",
         "download/index.html",
         "download/mobile.html",
-        "dress-to-impress/about/index.html",
-        "dress-to-impress/codes/index.html",
-        "dress-to-impress/contact/index.html",
         "dress-to-impress/index.html",
-        "dress-to-impress/ranks-and-style-showdown/index.html",
-        "dress-to-impress/themes/index.html",
+        "dress-to-impress/codes/index.html",
         "dress-to-impress/winter-update/index.html",
+        "dress-to-impress/themes/index.html",
+        "dress-to-impress/gamepasses/index.html",
+        "dress-to-impress/beginners-and-layering-guide/index.html",
+        "dress-to-impress/ranks-and-style-showdown/index.html",
+        "dress-to-impress/about/index.html",
+        "dress-to-impress/contact/index.html",
         "dressmaker-mods-cheats-guide.html",
         "es/download/index.html",
         "fabric-budget-guide/index.html",
@@ -824,6 +828,8 @@
         "dress-to-impress/codes/index.html",
         "dress-to-impress/winter-update/index.html",
         "dress-to-impress/themes/index.html",
+        "dress-to-impress/gamepasses/index.html",
+        "dress-to-impress/beginners-and-layering-guide/index.html",
         "dress-to-impress/ranks-and-style-showdown/index.html",
         "ja/download/index.html",
         "ja/guide/index.html",
@@ -984,6 +990,29 @@
         {
           "attrs": {
             "src": "/assets/dress-to-impress/themes-tool.js?v=5dce607b"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dress-to-impress-gamepasses-calc",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-25 Dress to Impress GAME_HUB local client-side Robux gamepass budget calculator.",
+      "include": [
+        "dress-to-impress/gamepasses/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dress-to-impress/gamepasses-calc.js?v=1472e9b4"
           },
           "boolean_attrs": [
             "defer"
