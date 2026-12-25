@@ -67,8 +67,11 @@
       font-size: 0.875rem;
       font-weight: 600;
       background: rgba(0,122,255,0.1);
-      color: #005bb5;
+      color: #003b82;
     }
+    main img { display: block; max-width: 100%; height: auto; max-height: min(60vh, 520px); object-fit: contain; }
+    .overflow-x-auto { overflow-x: auto; max-width: 100%; }
+    a.block { text-decoration: none; }
     .timeline-item::before {
       content: '';
       position: absolute;
@@ -89,7 +92,7 @@
     "url": "https://dressmakergame.com/patch-notes",
     "name": "Dressmaker Patch Notes: Public Devlog & Prototype Update Index",
     "description": "Public index of Dressmaker devlog posts, prototype updates, and Steam status notes.",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-25",
     "about": {
       "@type": "VideoGame",
       "name": "Dressmaker",
@@ -125,13 +128,53 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Dressmaker have an official roadmap?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No fixed date-based roadmap is published. In the official Dressmaker FAQ, Cozy Lives states that the team has shifted toward building quietly and does not announce roadmaps or work-in-progress features until they are ready."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What updates are confirmed for Dressmaker in 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Official Steam announcements and the official FAQ confirm work on Nintendo Switch and mobile ports (2027 porting focus), full controller support and key rebinding, German and Ukrainian translations, cross-platform save support, a previously mentioned online challenge mode, and an unannounced 2027 update teased on December 11, 2026. None of these items have a confirmed release date."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there any official DLC for Dressmaker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No paid DLC is listed on Steam for Dressmaker (App ID 4019220) as of December 25, 2026. Major post-launch additions such as sheer fabrics, New Game Plus, and 150+ new fabrics and trims shipped as free Steam updates, while packages like the Halloween Expansion are community mods on Nexus Mods rather than official DLC."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When will the Dressmaker team resume updates after the holiday break?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The developers announced a studio break until January 11, 2027. Bug reports, support emails, and new patch news resume after that date."
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="/assets/site-nav.css?v=20261015">
   <link rel="stylesheet" href="/assets/site-theme-v3.css">
 <!-- Adsterra Native Banner: original dashboard code, direct integration -->
   <script defer src="https://stats.megabonk.org/script.js" data-website-id="70babeba-7de2-44a5-a72a-a0d9ac469573"></script>
 </head>
 
-<body class="bg-appleBg apple-gradient text-appleText antialiased">
+<body data-format="other" class="bg-appleBg apple-gradient text-appleText antialiased">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 bg-white px-3 py-2 rounded shadow-soft">Skip to content</a>
 
   <header class="site-header"><div class="site-header-inner"><a class="site-brand" href="/" aria-label="Dressmaker Game home">Dressmaker</a><nav class="site-nav" aria-label="Primary"><div class="site-nav-wide"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a></div><details class="site-menu"><summary>Guides &amp; downloads</summary><div class="site-nav-small"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a><a href="/official-links">Official links</a></div></details></nav></div></header>
@@ -156,7 +199,8 @@
       <div class="mt-6 flex flex-wrap gap-3">
         <span class="version-badge">Steam latest: December Update + Hotfix 1</span>
         <span class="version-badge">Steam: out now</span>
-        <span class="version-badge">Updated: December 13, 2026</span>
+        <span class="version-badge">Updated: December 25, 2026</span>
+        <a href="#roadmap" class="version-badge hover:underline">Jump to 2027 Roadmap Status</a>
       </div>
     </section>
 
@@ -188,6 +232,63 @@
 
 
     <article class="mx-auto max-w-5xl px-4 py-8">
+<section id="roadmap" class="bg-white rounded-2xl shadow-soft p-6 border border-black/5 mb-8">
+  <p class="text-sm font-semibold uppercase tracking-wide text-appleBlue">Official roadmap status · December 25, 2026</p>
+  <h2 class="mt-2 text-2xl sm:text-3xl font-bold mb-4">Dressmaker Roadmap &amp; Confirmed 2027 Plans</h2>
+  <p class="leading-relaxed text-black/80"><strong>Short answer:</strong> Dressmaker does <strong>not</strong> have a public date-by-date roadmap graphic. In the official Dressmaker FAQ, Cozy Lives states that the studio has shifted toward building quietly and does not announce roadmaps or work-in-progress features until they are ready. The team is on holiday break until <strong>January 11, 2027</strong>, after which porting and post-launch updates resume.</p>
+  <p class="mt-3 leading-relaxed text-black/80">Below is the consolidated status of every planned feature, port, and language confirmed across official Steam announcements and the official FAQ—separated from unannounced platforms and community mods.</p>
+  <div class="mt-5 overflow-x-auto rounded-xl border border-black/10">
+    <table class="min-w-[600px] w-full text-sm border-collapse">
+      <thead>
+        <tr class="bg-black/5 border-b border-black/10 text-left">
+          <th class="p-3 font-semibold">Planned Item</th>
+          <th class="p-3 font-semibold">Official Status</th>
+          <th class="p-3 font-semibold">Confirmed Details &amp; Where to Check</th>
+        </tr>
+      </thead>
+      <tbody class="text-black/80">
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">Nintendo Switch &amp; Mobile Ports</td>
+          <td class="p-3">2027 porting focus (no date)</td>
+          <td class="p-3">Confirmed as a priority for 2027 in the December 11 announcement and official FAQ; no release order or launch date yet. Track status on the <a href="/console-release/" class="text-appleBlue underline">console release page</a>.</td>
+        </tr>
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">Full Controller Support &amp; Key Rebinding</td>
+          <td class="p-3">High priority (no date)</td>
+          <td class="p-3">Confirmed for gamepads and Steam Deck alongside full input rebinding. Steam Deck currently holds Valve's Playable rating via Proton; see <a href="/controls/#build-443-controls" class="text-appleBlue underline">controls</a> and <a href="/system-requirements/#steam-deck" class="text-appleBlue underline">Steam Deck notes</a>.</td>
+        </tr>
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">German &amp; Ukrainian Languages</td>
+          <td class="p-3">Confirmed upcoming (no date)</td>
+          <td class="p-3">Listed in the December 9 patch notes as the next official translations after the 8 languages already live on Steam (English, Simplified Chinese, Japanese, French, Spanish - Spain, Korean, Portuguese - Brazil, Russian).</td>
+        </tr>
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">Cross-Platform Saves &amp; Mac Steam Cloud</td>
+          <td class="p-3">In progress / Cloud paused</td>
+          <td class="p-3">Official FAQ confirms cross-platform saves are not yet supported and are being worked on, while Steam Cloud remains temporarily paused to prevent save loss. Back up saves via <a href="/troubleshooting#december-save-and-hotfix" class="text-appleBlue underline">our save recovery guide</a>.</td>
+        </tr>
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">Online Challenge Mode</td>
+          <td class="p-3">Mentioned at launch (no date)</td>
+          <td class="p-3">Described in the September 21 launch post as a future mode to share dresses and vote on favourites (not co-op multiplayer). See <a href="/is-dressmaker-multiplayer" class="text-appleBlue underline">multiplayer status</a>.</td>
+        </tr>
+        <tr class="border-b border-black/5">
+          <td class="p-3 font-medium">Unannounced 2027 Feature</td>
+          <td class="p-3">Teased for 2027 (details unannounced)</td>
+          <td class="p-3">The December 11 break post teased a new unannounced addition for 2027 alongside porting work, with details held until ready.</td>
+        </tr>
+        <tr>
+          <td class="p-3 font-medium">Official Paid DLC vs Community Mods</td>
+          <td class="p-3">No paid DLC released</td>
+          <td class="p-3">Steam lists no paid DLC for Dressmaker as of December 25, 2026. Sheer fabrics, New Game Plus, and 150+ new fabrics and trims arrived as free updates. Packages such as the Halloween Expansion are community mods—see <a href="/dressmaker-mods-cheats-guide#popular-mods" class="text-appleBlue underline">the mods guide</a>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="mt-5 rounded-xl bg-blue-50 border border-blue-200 p-4 text-sm text-blue-950">
+    <strong>Shipped milestones so far (2026):</strong> Sep 21 Steam full release &rarr; Sep 22–24 Builds 403 &amp; 410 &rarr; Oct 14 Build 443 (camera zoom/pan, trim tools, off-the-rack controls) &rarr; Nov 23 Bloom hotfix &rarr; Dec 5 December Update &amp; Hotfix 1 (sheer fabrics, 150+ fabrics/trims, New Game Plus, Mail-order Commissions, 5 new languages).
+  </div>
+</section>
 <section id="holiday-break" class="bg-white rounded-2xl shadow-soft p-6 border border-black/5 mb-8">
   <h2 class="text-2xl font-bold mb-4">December 11, 2026: Developer break and support options</h2>
   <p class="leading-relaxed">The December 11 announcement leaves the game at December Update + Hotfix 1. The team will be away until January 11, 2027 and won’t reply to bug reports, email or social posts during the break. For missing saves or a dress that won’t complete, start with the <a class="text-appleBlue underline" href="/troubleshooting#holiday-help">recovery instructions and FAQ</a>.</p>
@@ -399,7 +500,29 @@
           View official post
         </div>
       </div>
-    
+
+      <section id="faq" class="mt-10 bg-white border border-black/5 rounded-2xl p-6 shadow-soft">
+        <h2 class="text-2xl font-bold mb-4">Roadmap &amp; Updates FAQ</h2>
+        <div class="space-y-4">
+          <details class="rounded-xl border border-black/10 p-4" open>
+            <summary class="cursor-pointer font-semibold">Does Dressmaker have an official roadmap?</summary>
+            <p class="mt-2 text-sm text-black/75">No fixed date-based roadmap is published. In the official Dressmaker FAQ, Cozy Lives states that the team has shifted toward building quietly and does not announce roadmaps or work-in-progress features until they are ready.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold">What updates are confirmed for Dressmaker in 2027?</summary>
+            <p class="mt-2 text-sm text-black/75">Official Steam announcements and the official FAQ confirm work on Nintendo Switch and mobile ports (2027 porting focus), full controller support and key rebinding, German and Ukrainian translations, cross-platform save support, a previously mentioned online challenge mode, and an unannounced 2027 update teased on December 11, 2026. None of these items have a confirmed release date.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold">Is there any official DLC for Dressmaker?</summary>
+            <p class="mt-2 text-sm text-black/75">No paid DLC is listed on Steam for Dressmaker (App ID 4019220) as of December 25, 2026. Major post-launch additions such as sheer fabrics, New Game Plus, and 150+ new fabrics and trims shipped as free Steam updates, while packages like the Halloween Expansion are community mods on Nexus Mods rather than official DLC.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold">When will the Dressmaker team resume updates after the holiday break?</summary>
+            <p class="mt-2 text-sm text-black/75">The developers announced a studio break until January 11, 2027. Bug reports, support emails, and new patch news resume after that date.</p>
+          </details>
+        </div>
+      </section>
+
 </article>
 
     <section class="mx-auto max-w-5xl px-4 py-10">
