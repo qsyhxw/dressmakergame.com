@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "updated_display": "December 18, 2026",
+  "updated": "2026-12-25",
+  "updated_display": "December 25, 2026",
   "review_by": "2026-12-31",
   "code_system_live": true,
   "official_url": "https://www.roblox.com/games/15101393044/Dress-To-Impress",
@@ -353,12 +353,12 @@
   ],
   "faqs": [
     {
-      "q": "Why does a Dress to Impress code say Invalid Code?",
+      "q": "Why does a Dress to Impress (DTI) code say Invalid Code?",
       "a": "Most errors come from look-alike characters (0 vs O in S3M_0W3N_Y4Y, 11 vs LL in CA11MEHHALEY, or 00 in CH00P1E_B4CK_AGA1N), trailing spaces pasted at the end, or entering recently expired codes such as 3YEARS, ANNIVERSARY, 10BILLION, or KATSEYE."
     },
     {
-      "q": "Is there any free VIP code in Dress to Impress?",
-      "a": "No. Dress to Impress has never released a promo code that unlocks permanent VIP or Custom Makeup. Permanent VIP is purchased with Robux or gifted by another player in-game."
+      "q": "Is there any free VIP code in Dress to Impress (DTI)?",
+      "a": "No. Dress to Impress (DTI) has never released a promo code that unlocks permanent VIP or Custom Makeup. Permanent VIP (799 Robux) and Custom Makeup (349 Robux) are optional gamepasses purchased with Robux or gifted in-game."
     },
     {
       "q": "How do you redeem physical Dress to Impress doll DLC codes on iOS or mobile?",

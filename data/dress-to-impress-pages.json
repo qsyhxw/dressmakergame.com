@@ -16,17 +16,33 @@
   "nav": [
     { "label": "Overview", "href": "/dress-to-impress/", "slug": "hub" },
     { "label": "Codes", "href": "/dress-to-impress/codes/", "slug": "codes" },
-    { "label": "Winter Update", "href": "/dress-to-impress/winter-update/", "slug": "winter-update" },
-    { "label": "Themes DB", "href": "/dress-to-impress/themes/", "slug": "themes" },
-    { "label": "Ranks & Showdown", "href": "/dress-to-impress/ranks-and-style-showdown/", "slug": "ranks-and-style-showdown" }
+    { "label": "Winter", "href": "/dress-to-impress/winter-update/", "slug": "winter-update" },
+    { "label": "Themes", "href": "/dress-to-impress/themes/", "slug": "themes" },
+    { "label": "Gamepasses", "href": "/dress-to-impress/gamepasses/", "slug": "gamepasses" },
+    { "label": "Beginners", "href": "/dress-to-impress/beginners-and-layering-guide/", "slug": "beginners-and-layering-guide" },
+    { "label": "Ranks", "href": "/dress-to-impress/ranks-and-style-showdown/", "slug": "ranks-and-style-showdown" }
   ],
   "hub_cards": [
     {
       "title": "Active Codes & Rewards",
-      "desc": "Filterable list of active Roblox codes (including SNOWBALL), expired code checks, and mobile DLC doll code steps.",
+      "desc": "Filterable list of active Roblox DTI codes (including SNOWBALL), expired code checks, and mobile DLC doll code steps.",
       "href": "/dress-to-impress/codes/",
       "icon": "/assets/dress-to-impress/icons/icon-codes.webp",
-      "badge": "Updated Dec 18"
+      "badge": "Updated Dec 25"
+    },
+    {
+      "title": "Gamepasses & Robux Calc",
+      "desc": "All 16 official Roblox API gamepass prices, Dec 24 clothing set sale drops, interactive Robux planner, and S–C priority tiers.",
+      "href": "/dress-to-impress/gamepasses/",
+      "icon": "/assets/dress-to-impress/icons/gp-custom-makeup.webp",
+      "badge": "16 Passes · Sale"
+    },
+    {
+      "title": "Beginner & Layering Guide",
+      "desc": "First 30-minute DTI roadmap, free 30-round Accessory Adjustment unlock, 18→24 layering rules, hair combos, and 40/100 save limits.",
+      "href": "/dress-to-impress/beginners-and-layering-guide/",
+      "icon": "/assets/dress-to-impress/icons/gp-increased-item-limit.webp",
+      "badge": "30-Round Unlock"
     },
     {
       "title": "Winter Update & Snowflakes",
@@ -65,6 +81,12 @@
     }
   ],
   "latest_updates": [
+    {
+      "date": "2026-12-25",
+      "title": "New DTI Gamepasses Calculator (Dec 24 Sale Prices) & Beginner Layering Guide",
+      "href": "/dress-to-impress/gamepasses/",
+      "summary": "Added a 16-pass official Roblox API Gamepasses database with interactive Robux budget calculator (covering the Dec 24 clothing set sale) plus a Beginner, Layering & Accessory Adjustment guide."
+    },
     {
       "date": "2026-12-25",
       "title": "Advent Calendar Day 13 Live: Intermission Patio Planter Spot & Lamb",
@@ -123,7 +145,7 @@
       "format": "codes",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-25"
     },
     {
       "slug": "winter-update",
@@ -145,7 +167,29 @@
       "format": "database",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-18"
+      "updated": "2026-12-25"
+    },
+    {
+      "slug": "gamepasses",
+      "path": "dress-to-impress/gamepasses/index.html",
+      "url": "/dress-to-impress/gamepasses/",
+      "title": "Dress to Impress (DTI) Gamepasses & Robux Calculator",
+      "section": "Database",
+      "format": "database",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-25"
+    },
+    {
+      "slug": "beginners-and-layering-guide",
+      "path": "dress-to-impress/beginners-and-layering-guide/index.html",
+      "url": "/dress-to-impress/beginners-and-layering-guide/",
+      "title": "Dress to Impress (DTI) Beginner, Layering & Item Adjustment Guide",
+      "section": "Guides",
+      "format": "beginner",
+      "plain": false,
+      "ads": true,
+      "updated": "2026-12-25"
     },
     {
       "slug": "ranks-and-style-showdown",
@@ -183,12 +227,16 @@
   ],
   "hub_faqs": [
     {
-      "q": "Is Dress to Impress free to play and cross-platform on Roblox?",
-      "a": "Yes. Dress to Impress is free to play through Roblox on PC, mobile, tablet, PlayStation, and Xbox, with up to 13 players per standard server and optional Robux gamepasses such as VIP and Custom Makeup."
+      "q": "Is Dress to Impress (DTI) free to play and cross-platform on Roblox?",
+      "a": "Yes. Dress to Impress (commonly shortened to DTI) is free to play through Roblox on PC, mobile, tablet, PlayStation, and Xbox, with up to 13 players per standard server and optional Robux gamepasses such as Custom Makeup, Increased Item Limit, and VIP."
     },
     {
-      "q": "How many outfits can you save in Dress to Impress after the Winter Update?",
-      "a": "The December 12, 2026 Winter Update increased the dressing booth outfit save limit from 35 to 40 slots."
+      "q": "Which DTI gamepass should you buy first—Custom Makeup or VIP?",
+      "a": "Start with Custom Makeup (349 Robux) plus Increased Item Limit (129 Robux) for 478 Robux total if you want the highest styling jump per Robux; choose Permanent VIP (799 Robux) over monthly VIP (399 Robux/month) if you mainly want exclusive fantasy and formal gowns."
+    },
+    {
+      "q": "How many outfits and patterns can you save in Dress to Impress after the Winter Update?",
+      "a": "The December 12, 2026 Winter Update increased Dressing Booth saved outfits from 35 to 40 slots and expanded saved patterns from 20 to 100."
     },
     {
       "q": "Where did eyelashes and ears move in the Winter Update 2026?",
@@ -218,6 +266,8 @@
           { "label": "Active Codes & DLC", "href": "/dress-to-impress/codes/" },
           { "label": "Winter Update & Snowflakes", "href": "/dress-to-impress/winter-update/" },
           { "label": "No-VIP Themes Database", "href": "/dress-to-impress/themes/" },
+          { "label": "Gamepasses & Robux Calc", "href": "/dress-to-impress/gamepasses/" },
+          { "label": "Beginner & Layering Guide", "href": "/dress-to-impress/beginners-and-layering-guide/" },
           { "label": "Ranks & Style Showdown", "href": "/dress-to-impress/ranks-and-style-showdown/" }
         ]
       },
@@ -225,10 +275,11 @@
         "heading": "Quick Jump Tools",
         "links": [
           { "label": "Copy Active Codes", "href": "/dress-to-impress/codes/#codes-table" },
+          { "label": "Robux Gamepass Calculator", "href": "/dress-to-impress/gamepasses/#gamepass-calculator" },
+          { "label": "30-Round Item Adjustment", "href": "/dress-to-impress/beginners-and-layering-guide/#item-adjustment" },
           { "label": "Snowflake Shop Calculator", "href": "/dress-to-impress/winter-update/#snowflake-calculator" },
           { "label": "Day 1–13 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
-          { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" },
-          { "label": "Style Showdown Rewards", "href": "/dress-to-impress/ranks-and-style-showdown/#style-showdown" }
+          { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" }
         ]
       }
     ],

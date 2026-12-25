@@ -5,8 +5,8 @@ import datetime as dt
 import hashlib
 import html
 import json
+import struct
 from pathlib import Path
-from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -46,11 +46,29 @@ def file_ver(rel_path: str) -> str:
 
 
 def img_dims(rel_path: str) -> tuple[int, int]:
+    """Pure-stdlib PNG/WebP pixel dimension reader (zero third-party CI deps)."""
     p = ROOT / rel_path.lstrip("/")
     if not p.exists():
         raise FileNotFoundError(f"Required image asset missing: {rel_path}")
-    with Image.open(p) as im:
-        return im.size
+    data = p.read_bytes()
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        return struct.unpack(">II", data[16:24])
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP" and len(data) >= 30:
+        chunk = data[12:16]
+        if chunk == b"VP8X" and len(data) >= 30:
+            w = 1 + int.from_bytes(data[24:27], "little")
+            h = 1 + int.from_bytes(data[27:30], "little")
+            return (w, h)
+        if chunk == b"VP8 " and len(data) >= 30:
+            w = struct.unpack("<H", data[26:28])[0] & 0x3FFF
+            h = struct.unpack("<H", data[28:30])[0] & 0x3FFF
+            return (w, h)
+        if chunk == b"VP8L" and len(data) >= 25:
+            bits = struct.unpack("<I", data[21:25])[0]
+            w = (bits & 0x3FFF) + 1
+            h = ((bits >> 14) & 0x3FFF) + 1
+            return (w, h)
+    raise ValueError(f"Unsupported image format for stdlib dimension reader: {rel_path}")
 
 
 def parse_iso(value: str) -> dt.datetime:
@@ -250,15 +268,24 @@ def render_footer(pages_cfg: dict) -> str:
     )
 
 
-def render_related(current_slug: str, active_code_count: int, theme_count: int, rank_count: int, max_advent_day: int) -> str:
+def render_related(
+    current_slug: str,
+    active_code_count: int,
+    theme_count: int,
+    rank_count: int,
+    max_advent_day: int,
+    gamepass_count: int = 16,
+) -> str:
     all_cards = [
-        ("hub", "/dress-to-impress/", "Dress to Impress Hub", "Overview, live active codes preview, and Winter 2026 updates."),
-        ("codes", "/dress-to-impress/codes/", f"Active Codes ({active_code_count})", "Filterable copyable Roblox codes, expired checks, and mobile DLC steps."),
+        ("hub", "/dress-to-impress/", "Dress to Impress (DTI) Hub", "Overview, live active codes preview, and Winter 2026 updates."),
+        ("codes", "/dress-to-impress/codes/", f"Active DTI Codes ({active_code_count})", "Filterable copyable Roblox codes, expired checks, and mobile DLC steps."),
+        ("gamepasses", "/dress-to-impress/gamepasses/", f"Gamepasses ({gamepass_count}) & Robux Calc", "Official Roblox API prices, Dec 24 set sale drops, and S–C priority planner."),
+        ("beginners-and-layering-guide", "/dress-to-impress/beginners-and-layering-guide/", "Beginner, Layering & Item Adjustment", "First 30-minute DTI plan, free 30-round Adjustment unlock, hair combos, and save caps."),
         ("winter-update", "/dress-to-impress/winter-update/", "Winter Update & Snowflakes", f"11-item Snowflake Shop budget calculator, minigame rates, and Day 1–{max_advent_day} Lana Elf spots."),
         ("themes", "/dress-to-impress/themes/", f"No-VIP Theme Database ({theme_count})", "Searchable outfit formulas, 2+1 palettes, and free code pairings."),
         ("ranks-and-style-showdown", "/dress-to-impress/ranks-and-style-showdown/", f"Ranks ({rank_count}) & Style Showdown", "Interactive Star calculator, Pro Server unlock guide, and elimination rewards."),
     ]
-    picked = [c for c in all_cards if c[0] != current_slug]
+    picked = [c for c in all_cards if c[0] != current_slug][:5]
     items = "\n".join(
         "      <a class=\"dti-related-card\" href=\"" + html.escape(href) + "\">\n"
         f'        <span class="dti-related-title">{html.escape(title)}</span>\n'
@@ -356,6 +383,7 @@ def build_hub(
     winter_cfg: dict,
     themes_cfg: dict,
     ranks_cfg: dict,
+    gp_cfg: dict,
     ref_dt: dt.datetime,
 ) -> str:
     active_codes = [c for c in codes_cfg["active_codes"] if is_active_as_of(c, ref_dt)]
@@ -366,6 +394,7 @@ def build_hub(
     shop_total = sum(int(i["cost"]) for i in winter_cfg["shop_items"])
     max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
     rank_count = len(ranks_cfg["ranks"])
+    gp_count = len(gp_cfg["gamepasses"])
 
     hero_img = "/assets/dress-to-impress/promo/hero-winter-2026.webp"
     hw, hh = img_dims(hero_img)
@@ -464,9 +493,9 @@ def build_hub(
     <img class="dti-runway-bg" src="{hero_img}" alt="" width="{hw}" height="{hh}">
     <div class="dti-wrap dti-runway-in">
       <div>
-        <p class="dti-issue-line"><span class="dti-issue-tag">Winter Update 2026</span><span>Unofficial Fan Guide &middot; Roblox Free to Play &middot; Updated {html.escape(pages_cfg["updated_display"])}</span></p>
+        <p class="dti-issue-line"><span class="dti-issue-tag">Winter Update 2026</span><span>Unofficial DTI Fan Guide &middot; Roblox Free to Play &middot; Updated {html.escape(pages_cfg["updated_display"])}</span></p>
         <h1>Dress to Impress <em>Guide &amp; Wiki</em></h1>
-        <p class="dti-runway-lead">Copy {active_count} active December 2026 codes, budget all {shop_count} Snowflake Shop items ({shop_total:,} Snowflakes total), search {theme_count} no-VIP theme formulas, and calculate your exact Star gap across {rank_count} ranks.</p>
+        <p class="dti-runway-lead">Copy {active_count} active December 2026 Dress to Impress (DTI) codes, compare all {gp_count} official gamepass prices, budget {shop_count} Snowflake Shop items ({shop_total:,} Snowflakes total), master 30-round Item Adjustment layering, search {theme_count} no-VIP theme formulas, and calculate your exact Star gap across {rank_count} ranks.</p>
         <div class="dti-hero-actions">
           <a class="dti-btn dti-btn-primary" href="/dress-to-impress/codes/">Copy {active_count} Live Codes</a>
           <a class="dti-btn dti-btn-secondary" href="/dress-to-impress/winter-update/">Snowflake Calculator</a>
@@ -561,6 +590,16 @@ def build_hub(
         <p><a href="/dress-to-impress/themes/">Open Theme Formula Database &rarr;</a></p>
       </div>
       <div class="dti-card">
+        <h3>Gamepasses &amp; Robux Planner</h3>
+        <p>Compare all {gp_count} official Roblox API DTI gamepasses (including Dec 24 clothing set sale prices), S–C priority tiers, and Robux starter budgets.</p>
+        <p><a href="/dress-to-impress/gamepasses/">Open Gamepasses Calculator &rarr;</a></p>
+      </div>
+      <div class="dti-card">
+        <h3>Beginner, Layering &amp; Adjustment</h3>
+        <p>Follow a 30-minute DTI roadmap, unlock Accessory Adjustment free in 30 rounds, master 18&ndash;24 item layering, hair combos, and 40/100 save limits.</p>
+        <p><a href="/dress-to-impress/beginners-and-layering-guide/">Open Beginner &amp; Layering Guide &rarr;</a></p>
+      </div>
+      <div class="dti-card">
         <h3>Ranks &amp; Style Showdown</h3>
         <p>Check your distance to Pro Servers (3,000 Stars), Trend Setter (6,000), Top Model (25,000), and Fashion Goddess (150,000) plus 1–3 win Showdown rules.</p>
         <p><a href="/dress-to-impress/ranks-and-style-showdown/">Open Rank Calculator &amp; Showdown Guide &rarr;</a></p>
@@ -569,8 +608,8 @@ def build_hub(
   </section>
 
   <section class="dti-prose" aria-label="About Dress to Impress">
-    <h2>About Dress to Impress on Roblox</h2>
-    <p>Created by <strong>Dress To Impress Group</strong>, Dress to Impress is a free multiplayer fashion competition on Roblox where up to 13 players per server style outfits around a rotating theme, walk the runway, and vote 1 to 5 stars to earn Ranks and unlock Pro Servers. Play directly on the <a href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">official Dress to Impress Roblox page</a>, or redeem physical doll tokens via the <a href="{html.escape(pages_cfg["dlc_portal_url"])}" target="_blank" rel="noopener noreferrer">official Play Dress to Impress DLC portal</a>.</p>
+    <h2>About Dress to Impress (DTI) on Roblox</h2>
+    <p>Created by <strong>Dress To Impress Group</strong>, Dress to Impress (widely shortened to <strong>DTI</strong>) is a free multiplayer fashion competition on Roblox where up to 13 players per server style outfits around a rotating theme, walk the runway, and vote 1 to 5 stars to earn Ranks and unlock Pro Servers. Play directly on the <a href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">official Dress to Impress Roblox page</a>, or redeem physical doll tokens via the <a href="{html.escape(pages_cfg["dlc_portal_url"])}" target="_blank" rel="noopener noreferrer">official Play Dress to Impress DLC portal</a>.</p>
   </section>
 
 {faq_html}
@@ -671,7 +710,7 @@ def build_codes(
   <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(codes_cfg["updated_display"])} &middot; Winter Update 2026 &middot; {active_count} active codes</p>
 
   <div class="dti-answer-box">
-    <p><strong>{active_count} active codes &middot; updated {html.escape(codes_cfg["updated_display"])}.</strong> Cross-checked across multiple community trackers and expired-code lists so recently retired codes like <code>3YEARS</code>, <code>ANNIVERSARY</code>, <code>10BILLION</code>, and <code>KATSEYE</code> are kept out of the active table. Availability may change without notice.{html.escape(review_note)}</p>
+    <p><strong>{active_count} active Dress to Impress (DTI) codes &middot; updated {html.escape(codes_cfg["updated_display"])}.</strong> Cross-checked across multiple community trackers and expired-code lists so recently retired codes like <code>3YEARS</code>, <code>ANNIVERSARY</code>, <code>10BILLION</code>, and <code>KATSEYE</code> are kept out of the active table. Availability may change without notice.{html.escape(review_note)}</p>
   </div>
 
   <div class="dti-filter-bar" role="region" aria-label="Filter Dress to Impress codes">
@@ -761,8 +800,8 @@ def build_codes(
   </section>
 
   <section id="where-new-codes" class="dti-prose">
-    <h2>Where New Codes Are Posted</h2>
-    <p>Dress To Impress Group drops new codes alongside major seasonal events (such as the December 12 Winter Update code <code>SNOWBALL</code>), milestone visit targets, and creator collaborations. New items and event dates are announced on the official Roblox experience page and community channels. Pair your unlocked free items with our <a href="/dress-to-impress/themes/">No-VIP Theme Formula Database</a> or plan your holiday items with the <a href="/dress-to-impress/winter-update/">Winter Update Snowflake Calculator</a>.</p>
+    <h2>Where New DTI Codes Are Posted</h2>
+    <p>Dress To Impress Group drops new DTI codes alongside major seasonal events (such as the December 12 Winter Update code <code>SNOWBALL</code>), milestone visit targets, and creator collaborations. New items and event dates are announced on the official Roblox experience page and community channels. Pair your unlocked free items with our <a href="/dress-to-impress/themes/">No-VIP Theme Formula Database</a>, learn clean 18-item layering in our <a href="/dress-to-impress/beginners-and-layering-guide/">Beginner &amp; Layering Guide</a>, or compare paid passes in the <a href="/dress-to-impress/gamepasses/">DTI Gamepasses &amp; Robux Calculator</a>.</p>
   </section>
 
 {faq_html}
@@ -887,7 +926,7 @@ def build_winter(
   <h1>Dress to Impress Winter Update 2026: Snowflake Calculator &amp; Advent Calendar</h1>
   <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(winter_cfg["updated_display"])} &middot; Launched Dec 12, 2026 &middot; {total_items} Snowflake Shop items</p>
 
-  <p class="dti-prose">Use the interactive Snowflake Shop budget planner below to tick the winter items you want and estimate how many <strong>Santa's Workshop</strong> deliveries (~{payout_ref:,} Snowflakes each, community-reported) you still need. Standard runway rounds do not drop Snowflakes—farm Freeplay London minigames and Daily Tasks instead.</p>
+  <p class="dti-prose">Use the interactive Dress to Impress (DTI) Snowflake Shop budget planner below to tick the winter items you want and estimate how many <strong>Santa's Workshop</strong> deliveries (~{payout_ref:,} Snowflakes each, community-reported) you still need. Standard runway rounds do not drop Snowflakes—farm Freeplay London minigames and Daily Tasks instead. Looking for the new Royal Regalia pass or December 24 Robux set sale prices? Check the <a href="/dress-to-impress/gamepasses/">DTI Gamepasses Calculator</a>.</p>
 
   <section id="snowflake-calculator" aria-label="Snowflake Shop budget calculator">
     <h2 style="margin-top:16px;">Snowflake Shop Budget Calculator</h2>
@@ -1117,7 +1156,7 @@ def build_themes(
   <h1>Dress to Impress Themes &amp; No-VIP Outfit Database ({total} Formulas)</h1>
   <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(themes_cfg["updated_display"])} &middot; {total} curated runway prompts &middot; 4 style groups</p>
 
-  <p class="dti-prose">Search any prompt below for a fast <strong>no-VIP outfit formula</strong>, a 2+1 color palette, and exact free code items that fit the brief. Tricky aesthetics and historical eras are pinned to the top by default.</p>
+  <p class="dti-prose">Search any Dress to Impress (DTI) prompt below for a fast <strong>no-VIP outfit formula</strong>, a 2+1 color palette, and exact free code items that fit the brief.</p>
 
   <div class="dti-filter-bar" role="region" aria-label="Filter Dress to Impress themes">
     <div class="dti-field">
@@ -1175,7 +1214,7 @@ def build_themes(
     <ol>
       <li><strong>Pick a recognizable character:</strong> Turn broad prompts like <em>Beach</em> or <em>Going to Bed</em> into a specific role (surfer, resort guest, sleepover host) so voters read the silhouette immediately.</li>
       <li><strong>Apply the 2+1 color rule:</strong> Use two primary colors across your main top/bottom or gown and repeat one accent color on shoes, bag, and hair ribbons.</li>
-      <li><strong>Pull free code staples first:</strong> Redeemed items from our <a href="/dress-to-impress/codes/">Active Codes page</a> (<code>PIXIIUWU</code>, <code>ITSJUSTNICHOLAS</code>, <code>LANA</code>, <code>LABOOTS</code>) give high-detail textures without VIP.</li>
+      <li><strong>Pull free code staples first:</strong> Redeemed items from our <a href="/dress-to-impress/codes/">Active Codes page</a> (<code>PIXIIUWU</code>, <code>ITSJUSTNICHOLAS</code>, <code>LANA</code>, <code>LABOOTS</code>) give high-detail textures without VIP—and see our <a href="/dress-to-impress/beginners-and-layering-guide/">DTI Beginner &amp; Layering Guide</a> for 18-item layering and free 30-round Accessory Adjustment tips.</li>
       <li><strong>Match hair and Lana Salon makeup last:</strong> Swap eye/lip presets to match the mood (smokey for Goth/Vampire, soft blush for Coquette, crisp natural for Old Money).</li>
     </ol>
     <figure class="dti-figure">
@@ -1414,6 +1453,441 @@ def build_ranks(
     )
 
 
+def build_gamepasses(
+    pages_cfg: dict,
+    codes_cfg: dict,
+    winter_cfg: dict,
+    themes_cfg: dict,
+    ranks_cfg: dict,
+    gp_cfg: dict,
+    ref_dt: dt.datetime,
+) -> str:
+    active_count = len([c for c in codes_cfg["active_codes"] if is_active_as_of(c, ref_dt)])
+    passes = gp_cfg["gamepasses"]
+    total_passes = len(passes)
+    for_sale = [g for g in passes if g["is_for_sale"]]
+    sale_sets = [g for g in for_sale if g.get("on_sale")]
+    starter_slugs = {"custom-makeup", "increased-item-limit"}
+    starter_cost = sum(int(g["price_robux"]) for g in for_sale if g["slug"] in starter_slugs)
+    utility_slugs = {"vip-pass", "custom-makeup", "materials-plus", "run-faster", "increased-item-limit"}
+    utility_cost = sum(int(g["price_robux"]) for g in for_sale if g["slug"] in utility_slugs)
+
+    crumb_html, crumb_ld = render_breadcrumbs(
+        "https://dressmakergame.com/dress-to-impress/gamepasses/",
+        [
+            ("Dress to Impress Hub", "/dress-to-impress/"),
+            ("Gamepasses & Robux Calc", None),
+        ],
+    )
+
+    cats = ["Feature Pass", "Clothing Set", "Off-Sale"]
+    cat_opts = "\n".join(
+        f'        <option value="{html.escape(c)}">{html.escape(c)} ({sum(1 for g in passes if g["category"] == c)})</option>'
+        for c in cats
+    )
+    tiers = ["S", "A", "B", "C", "Off-Sale"]
+    tier_opts = "\n".join(
+        f'        <option value="{html.escape(t)}">Tier {html.escape(t)} ({sum(1 for g in passes if g["tier"] == t)})</option>'
+        if t != "Off-Sale"
+        else f'        <option value="Off-Sale">Off-Sale ({sum(1 for g in passes if g["tier"] == "Off-Sale")})</option>'
+        for t in tiers
+    )
+
+    rows = []
+    for g in passes:
+        iw, ih = img_dims(g["icon"])
+        is_sale = bool(g["is_for_sale"])
+        price = g["price_robux"]
+        reg_price = g["regular_price_robux"]
+        checked = " checked" if g["slug"] in starter_slugs else ""
+        disabled = "" if is_sale else " disabled"
+        tier = g["tier"]
+        tier_cls = "dti-tag dti-tag-new" if tier in ("S", "A") else ("dti-tag dti-tag-frost" if tier == "B" else "dti-tag")
+        if is_sale and price is not None:
+            price_cell = f"<strong>{int(price):,}</strong>"
+            if g.get("on_sale") and reg_price and int(reg_price) > int(price):
+                save = int(reg_price) - int(price)
+                price_cell += f'<br><span class="dti-tag dti-tag-new" style="margin-top:3px;">Sale -{save} R$</span>'
+        else:
+            price_cell = '<span class="dti-tag">Off-Sale</span>'
+
+        rows.append(
+            f'        <tr data-gp-row data-slug="{html.escape(g["slug"])}" data-name="{html.escape(g["name"])}" '
+            f'data-category="{html.escape(g["category"])}" data-tier="{html.escape(tier)}" '
+            f'data-for-sale="{"true" if is_sale else "false"}" data-on-sale="{"true" if g.get("on_sale") else "false"}" '
+            f'data-price="{int(price) if price is not None else 0}">\n'
+            f'          <td><div class="dti-cell-entity"><input class="dti-check" type="checkbox" aria-label="Select {html.escape(g["name"])}"{checked}{disabled}>'
+            f'<img class="dti-cell-icon" src="{html.escape(g["icon"])}" alt="" width="{iw}" height="{ih}">'
+            f'<div><strong>{html.escape(g["name"])}</strong><br><span style="font-size:0.8rem;color:var(--dti-muted);">{html.escape(g["category"])}</span></div></div></td>\n'
+            f'          <td>{price_cell}</td>\n'
+            f'          <td><span class="{tier_cls}">{html.escape(tier)}</span></td>\n'
+            f'          <td>{html.escape(g["what_it_unlocks"])}</td>\n'
+            f'          <td>{html.escape(g["verdict"])}</td>\n'
+            "        </tr>"
+        )
+
+    plan_rows = "\n".join(
+        "        <tr>\n"
+        f'          <td><strong>{html.escape(p["tier_label"])}</strong></td>\n'
+        f'          <td><strong>{int(p["total_robux"]):,} R$</strong></td>\n'
+        f'          <td>{html.escape(p["picks"])}</td>\n'
+        f'          <td>{html.escape(p["why"])}</td>\n'
+        "        </tr>"
+        for p in gp_cfg["budget_plans"]
+    )
+
+    faq_html, faq_ld = render_faq_section(gp_cfg["faqs"])
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related("gamepasses", active_count, len(themes_cfg["themes"]), len(ranks_cfg["ranks"]), max_advent_day, total_passes)
+    js_v = file_ver("assets/dress-to-impress/gamepasses-calc.js")
+
+    main_html = f"""{crumb_html}
+  <h1>Dress to Impress (DTI) Gamepasses: All {total_passes} Official Prices &amp; Robux Calculator</h1>
+  <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(gp_cfg["updated_display"])} &middot; {len(for_sale)} on sale ({len(sale_sets)} holiday sale drops) &middot; 1 off-sale</p>
+
+  <p class="dti-prose">Compare all {total_passes} official Roblox API gamepasses in <strong>Dress to Impress (DTI)</strong>, filter by S&ndash;C value tier, and tick passes below to plan your Robux budget. If you are spending under 500 Robux, start with <strong>Custom Makeup (349 R$) + Increased Item Limit (129 R$)</strong> ({starter_cost:,} R$ total) before buying VIP or clothing sets.</p>
+
+  <section id="gamepass-calculator" aria-label="Robux gamepass budget calculator">
+    <h2 style="margin-top:16px;">Interactive DTI Robux Gamepass Calculator</h2>
+    <div class="dti-filter-bar">
+      <div class="dti-field">
+        <label for="robux-budget">Your Robux Budget</label>
+        <input id="robux-budget" type="number" min="0" step="1" value="500" inputmode="numeric">
+      </div>
+      <div class="dti-field">
+        <label for="gp-search">Search pass or set</label>
+        <input id="gp-search" type="search" placeholder="e.g. Custom Makeup, VIP, Royal...">
+      </div>
+      <div class="dti-field">
+        <label for="gp-category">Pass Type</label>
+        <select id="gp-category">
+          <option value="all">All Types ({total_passes})</option>
+{cat_opts}
+        </select>
+      </div>
+      <div class="dti-field">
+        <label for="gp-tier">Value Tier</label>
+        <select id="gp-tier">
+          <option value="all">All Tiers ({total_passes})</option>
+{tier_opts}
+        </select>
+      </div>
+      <div class="dti-field">
+        <label for="gp-sort">Sort by</label>
+        <select id="gp-sort">
+          <option value="tier">Priority Tier (S &rarr; C)</option>
+          <option value="price-asc">Price (Low to High)</option>
+          <option value="price-desc">Price (High to Low)</option>
+          <option value="name">Name (A&ndash;Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="dti-count-bar">
+      <p id="gp-count" class="dti-count-line" aria-live="polite">Showing {total_passes} of {total_passes} official gamepasses</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <button id="pick-starter" type="button" class="dti-btn dti-btn-secondary dti-btn-sm">Best Starter ({starter_cost:,} R$)</button>
+        <button id="pick-utility" type="button" class="dti-btn dti-btn-secondary dti-btn-sm">Core Utility ({utility_cost:,} R$)</button>
+        <button id="pick-sale" type="button" class="dti-btn dti-btn-secondary dti-btn-sm">Dec 24 Sale Sets ({len(sale_sets)})</button>
+        <button id="pick-clear" type="button" class="dti-btn dti-btn-secondary dti-btn-sm">Clear</button>
+      </div>
+    </div>
+
+    <div class="dti-calc-grid" aria-live="polite">
+      <div class="dti-calc-stat">
+        <p class="dti-calc-label">Selected Passes</p>
+        <p id="gp-selected-count" class="dti-calc-val">2 / {len(for_sale)} on sale</p>
+        <p class="dti-calc-sub">Best starter pre-selected</p>
+      </div>
+      <div class="dti-calc-stat">
+        <p class="dti-calc-label">Total Base Price</p>
+        <p id="gp-total-cost" class="dti-calc-val">{starter_cost:,} R$</p>
+        <p class="dti-calc-sub">Roblox API base Robux</p>
+      </div>
+      <div class="dti-calc-stat">
+        <p class="dti-calc-label">Budget Balance</p>
+        <p id="gp-budget-diff" class="dti-calc-val">{500 - starter_cost:,} R$ left</p>
+        <p class="dti-calc-sub">Budget minus selected</p>
+      </div>
+      <div class="dti-calc-stat">
+        <p class="dti-calc-label">Budget Status</p>
+        <p id="gp-budget-status" class="dti-calc-val">Within Budget</p>
+        <p class="dti-calc-sub">Check live in-game checkout</p>
+      </div>
+    </div>
+
+    <p class="dti-scroll-hint">Swipe table horizontally to compare unlocks and verdicts &rarr;</p>
+    <div class="dti-table-wrap">
+      <table id="gamepasses-table" class="dti-table">
+        <thead>
+          <tr>
+            <th>Gamepass (Tick to Budget)</th>
+            <th>Base Robux</th>
+            <th>Tier</th>
+            <th>What It Unlocks</th>
+            <th>Buying Verdict</th>
+          </tr>
+        </thead>
+        <tbody>
+{chr(10).join(rows)}
+        </tbody>
+      </table>
+    </div>
+    <p class="dti-prose" style="font-size:0.88rem;color:var(--dti-muted);">{html.escape(gp_cfg["sale_note"])}</p>
+  </section>
+
+  <nav class="dti-toc" aria-label="On this page">
+    <a href="#budget-plans">Recommended Buy Order</a>
+    <a href="#regional-and-gifting">Regional Pricing, Gifting &amp; Free Traps</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section id="budget-plans">
+    <h2>Best DTI Gamepasses to Buy First (By Robux Budget)</h2>
+    <p class="dti-prose">Feature gamepasses improve every single round you play, whereas Robux clothing sets only fit narrow themes. Follow the exact buy order matching your budget:</p>
+    <div class="dti-table-wrap">
+      <table class="dti-table">
+        <thead>
+          <tr>
+            <th>Budget Tier</th>
+            <th>Base Cost</th>
+            <th>Recommended Passes</th>
+            <th>Why This Order Wins</th>
+          </tr>
+        </thead>
+        <tbody>
+{plan_rows}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="regional-and-gifting" class="dti-prose">
+    <h2>Regional Pricing, Gifting Props &amp; What Not to Buy</h2>
+    <ul>
+      <li><strong>Do not pay 399 Robux for Accessory Adjustment:</strong> You can unlock Item Adjustment permanently for free by finishing 30 regular rounds (Style Showdown excluded). See exact steps in our <a href="/dress-to-impress/beginners-and-layering-guide/#item-adjustment">Beginner &amp; Item Adjustment Guide</a>.</li>
+      <li><strong>Skip Monthly VIP (399 R$/month):</strong> Permanent VIP costs 799 Robux on the <a href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">official Dress to Impress Roblox page</a>—just 1 Robux more than two months of recurring access.</li>
+      <li><strong>Test Run Faster free first:</strong> Watch an in-game ad to activate the 0%&ndash;100% walk-speed slider free for 2 minutes before spending 149 Robux.</li>
+      <li><strong>Regional Pricing vs. Gifting Props:</strong> Roblox adjusts individual checkout prices by country, so your personal Shop may display lower or higher Robux amounts than the base prices above. In-game gifting props always charge full base price regardless of regional pricing.</li>
+      <li><strong>Grab free items before spending Robux:</strong> Redeem all {active_count} working codes on our <a href="/dress-to-impress/codes/">Active DTI Codes page</a> and farm free holiday pieces with the <a href="/dress-to-impress/winter-update/">Winter Update Snowflake Calculator</a> first.</li>
+    </ul>
+  </section>
+
+{faq_html}
+{related_html}"""
+
+    return render_shell(
+        pages_cfg=pages_cfg,
+        slug="gamepasses",
+        title=f"DTI Gamepasses: All {total_passes} Prices & Robux Budget Calculator",
+        description=f"Compare all {total_passes} official Roblox Dress to Impress (DTI) gamepasses, Dec 24 sale drops, S–C priority tiers, and calculate your exact Robux budget.",
+        canonical="https://dressmakergame.com/dress-to-impress/gamepasses/",
+        og_image="/assets/dress-to-impress/icons/gp-custom-makeup.webp",
+        data_format="database",
+        body_class="dress-to-impress-guide",
+        include_hub_css=False,
+        include_ads=True,
+        extra_ld=[crumb_ld, faq_ld],
+        main_html=main_html,
+        body_scripts=[f'  <script defer src="/assets/dress-to-impress/gamepasses-calc.js?v={js_v}"></script>'],
+    )
+
+
+def build_beginners(
+    pages_cfg: dict,
+    codes_cfg: dict,
+    winter_cfg: dict,
+    themes_cfg: dict,
+    ranks_cfg: dict,
+    gp_cfg: dict,
+    beg_cfg: dict,
+    ref_dt: dt.datetime,
+) -> str:
+    active_count = len([c for c in codes_cfg["active_codes"] if is_active_as_of(c, ref_dt)])
+    crumb_html, crumb_ld = render_breadcrumbs(
+        "https://dressmakergame.com/dress-to-impress/beginners-and-layering-guide/",
+        [
+            ("Dress to Impress Hub", "/dress-to-impress/"),
+            ("Beginner & Layering Guide", None),
+        ],
+    )
+
+    steps_html = "\n".join(f"      <li>{html.escape(s)}</li>" for s in beg_cfg["first_30_min"])
+    axes_rows = "\n".join(
+        "        <tr>\n"
+        f'          <td><strong>{html.escape(a["control"])}</strong></td>\n'
+        f'          <td><code>{html.escape(a["range"])}</code></td>\n'
+        f'          <td>{html.escape(a["best_use"])}</td>\n'
+        "        </tr>"
+        for a in beg_cfg["adjustment_axes"]
+    )
+    limits_rows = "\n".join(
+        "        <tr>\n"
+        f'          <td><strong>{html.escape(r["system"])}</strong></td>\n'
+        f'          <td><strong>{html.escape(r["limit"])}</strong></td>\n'
+        f'          <td>{html.escape(r["how_to_expand"])}</td>\n'
+        f'          <td>{html.escape(r["notes"])}</td>\n'
+        "        </tr>"
+        for r in beg_cfg["limits_table"]
+    )
+    layer_cards = "\n".join(
+        '      <div class="dti-card">\n'
+        f'        <h3>{html.escape(lr["rule"])}</h3>\n'
+        f'        <p>{html.escape(lr["how"])}</p>\n'
+        "      </div>"
+        for lr in beg_cfg["layering_rules"]
+    )
+    hair_rows = "\n".join(
+        "        <tr>\n"
+        f'          <td><strong>{html.escape(h["name"])}</strong></td>\n'
+        f'          <td><span class="dti-tag{" dti-tag-frost" if h["needs_adjustment"].startswith("No") else ""}">{html.escape(h["needs_adjustment"])}</span></td>\n'
+        f'          <td>{html.escape(h["pieces"])}</td>\n'
+        f'          <td>{html.escape(h["best_for"])}</td>\n'
+        "        </tr>"
+        for h in beg_cfg["hair_combos"]
+    )
+    mistakes_html = "\n".join(f"      <li>{html.escape(m)}</li>" for m in beg_cfg["mistakes"])
+
+    img_closet = "/assets/dress-to-impress/frames/closet-skirts-styling-ui.webp"
+    cw, ch = img_dims(img_closet)
+    img_pat = "/assets/dress-to-impress/frames/winter-patterns-closet-ui.webp"
+    pw, ph = img_dims(img_pat)
+    img_salon = "/assets/dress-to-impress/frames/salon-makeup-winter-ui.webp"
+    sw, sh = img_dims(img_salon)
+
+    faq_html, faq_ld = render_faq_section(beg_cfg["faqs"])
+    max_advent_day = max(int(d["day"]) for d in winter_cfg["advent_days"])
+    related_html = render_related(
+        "beginners-and-layering-guide",
+        active_count,
+        len(themes_cfg["themes"]),
+        len(ranks_cfg["ranks"]),
+        max_advent_day,
+        len(gp_cfg["gamepasses"]),
+    )
+
+    main_html = f"""{crumb_html}
+  <h1>Dress to Impress (DTI) Beginner, Layering &amp; Item Adjustment Guide</h1>
+  <p class="dti-meta">DressmakerGame.com &middot; Updated {html.escape(beg_cfg["updated_display"])} &middot; Winter Update 2026 &middot; 18&rarr;24 items &middot; 40 outfit &amp; 100 pattern saves</p>
+
+  <div class="dti-answer-box">
+    <p><strong>First 30 minutes in Dress to Impress (DTI) &mdash; do these 6 things in order:</strong></p>
+    <ol style="margin-bottom:0;">
+{steps_html}
+    </ol>
+  </div>
+
+  <nav class="dti-toc" aria-label="On this page">
+    <a href="#item-adjustment">Free 30-Round Item Adjustment</a>
+    <a href="#layering-and-hair">Layering &amp; Hair Combos</a>
+    <a href="#save-limits">Save Caps (40 / 100 / Hair)</a>
+    <a href="#common-mistakes">Beginner Mistakes</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <section id="item-adjustment">
+    <h2>Accessory Adjustment (Item Adjustment): Free 30-Round Unlock &amp; Controls</h2>
+    <p class="dti-prose">You do <strong>not</strong> need to buy the optional 399-Robux unlock to customize item placement. Complete <strong>30 full rounds in standard servers</strong> (Style Showdown does not count) and Accessory Adjustment unlocks permanently for free, letting you scale, rotate, and reposition compatible accessories and hairstyles:</p>
+    <div class="dti-table-wrap">
+      <table class="dti-table">
+        <thead>
+          <tr>
+            <th>Adjustment Control</th>
+            <th>Slider Range</th>
+            <th>How to Use It Without Clipping</th>
+          </tr>
+        </thead>
+        <tbody>
+{axes_rows}
+        </tbody>
+      </table>
+    </div>
+    <figure class="dti-figure">
+      <img src="{img_closet}" alt="In-game Dress to Impress dressing room showing the left-hand Wearing item slots alongside skirt racks for clean layering" width="{cw}" height="{ch}" loading="lazy">
+      <figcaption>Track active item slots in the left-hand Wearing sidebar so you stay cleanly under the 18-item default cap (or 24 items with the Increased Item Limit pass).</figcaption>
+    </figure>
+  </section>
+
+  <section id="layering-and-hair">
+    <h2>Clean Layering Rules &amp; Starter Hair Combos (No VIP Required)</h2>
+    <div class="dti-info-grid">
+{layer_cards}
+    </div>
+    <figure class="dti-figure">
+      <img src="{img_pat}" alt="In-game Dress to Impress Winter 2026 Patterns tab displaying filtered prints alongside the Wearing sidebar" width="{pw}" height="{ph}" loading="lazy">
+      <figcaption>Use the Winter 2026 Patterns filter and 100-pattern save limit to pair one focal print with two matching solid colors across layered pieces.</figcaption>
+    </figure>
+
+    <h3>6 Reliable DTI Hair Combos (Beginner &amp; Adjusted)</h3>
+    <p class="dti-prose">Save your two favorite starter combos inside your 2 free <strong>Custom Hair</strong> slots so you can equip layered hair in one click with 60 seconds left. Need outfit pairings for specific prompts? Search our <a href="/dress-to-impress/themes/">36-Theme No-VIP Database</a> or redeem all {active_count} staples on the <a href="/dress-to-impress/codes/">Active DTI Codes page</a>.</p>
+    <div class="dti-table-wrap">
+      <table class="dti-table">
+        <thead>
+          <tr>
+            <th>Hair Combo</th>
+            <th>Item Adjustment?</th>
+            <th>Layering Pieces</th>
+            <th>Best Runway Themes</th>
+          </tr>
+        </thead>
+        <tbody>
+{hair_rows}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="save-limits">
+    <h2>DTI Item Caps, Outfit Saves &amp; Custom Hair Slots (Winter 2026)</h2>
+    <p class="dti-prose">Winter Update 2026 expanded Dressing Booth saves to 40 outfits and saved patterns to 100, and relocated eyelashes and ears into Lana's Salon. Keep this quick reference handy when deciding whether to grind Ranks/Pink Cash or check our <a href="/dress-to-impress/gamepasses/">DTI Gamepasses Calculator</a>:</p>
+    <div class="dti-table-wrap">
+      <table class="dti-table">
+        <thead>
+          <tr>
+            <th>System</th>
+            <th>Current Limit</th>
+            <th>How to Expand</th>
+            <th>Practical Tip</th>
+          </tr>
+        </thead>
+        <tbody>
+{limits_rows}
+        </tbody>
+      </table>
+    </div>
+    <figure class="dti-figure">
+      <img src="{img_salon}" alt="In-game Dress to Impress Lana Salon makeup station showing eye options and color wheel inside the Winter 2026 lobby" width="{sw}" height="{sh}" loading="lazy">
+      <figcaption>Reserve the final 60&ndash;75 seconds of each round for Lana's Salon—eyelashes (including SUBM15CY), ears, hair, and makeup all live here after Winter 2026.</figcaption>
+    </figure>
+  </section>
+
+  <section id="common-mistakes" class="dti-prose">
+    <h2>5 Beginner Mistakes That Cost Runway Stars</h2>
+    <ul>
+{mistakes_html}
+    </ul>
+    <p>Ready to climb toward <strong>Pro Servers (3,000 Stars)</strong> or launch <a href="{html.escape(pages_cfg["roblox_url"])}" target="_blank" rel="noopener noreferrer">Dress to Impress on Roblox</a>? Track your exact promotion distance on our <a href="/dress-to-impress/ranks-and-style-showdown/">Ranks &amp; Style Showdown Guide</a>.</p>
+  </section>
+
+{faq_html}
+{related_html}"""
+
+    return render_shell(
+        pages_cfg=pages_cfg,
+        slug="beginners-and-layering-guide",
+        title="DTI Beginner Guide: Layering, Hair Combos & Item Adjustment",
+        description="Master Dress to Impress (DTI) fast: first 30-minute plan, free 30-round Accessory Adjustment unlock, 18–24 layering rules, hair combos, and 40/100 save caps.",
+        canonical="https://dressmakergame.com/dress-to-impress/beginners-and-layering-guide/",
+        og_image=img_closet,
+        data_format="beginner",
+        body_class="dress-to-impress-guide",
+        include_hub_css=False,
+        include_ads=True,
+        extra_ld=[crumb_ld, faq_ld],
+        main_html=main_html,
+    )
+
+
 def build_about(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_cfg: dict, ref_dt: dt.datetime) -> str:
     active_count = len([c for c in codes_cfg["active_codes"] if is_active_as_of(c, ref_dt)])
     crumb_html, crumb_ld = render_breadcrumbs(
@@ -1502,7 +1976,15 @@ def build_contact(pages_cfg: dict) -> str:
     )
 
 
-def run_self_test(pages_cfg: dict, codes_cfg: dict, winter_cfg: dict, themes_cfg: dict, ranks_cfg: dict) -> None:
+def run_self_test(
+    pages_cfg: dict,
+    codes_cfg: dict,
+    winter_cfg: dict,
+    themes_cfg: dict,
+    ranks_cfg: dict,
+    gp_cfg: dict,
+    beg_cfg: dict,
+) -> None:
     """In-memory dual-clock & numeric consistency regression assertions (no assert statements)."""
     # 1. Historical replay before SNOWBALL release (2026-12-01) must exclude SNOWBALL
     hist_dt = parse_iso("2026-12-01")
@@ -1556,7 +2038,34 @@ def run_self_test(pages_cfg: dict, codes_cfg: dict, winter_cfg: dict, themes_cfg
     if [int(s["wins"]) for s in ranks_cfg["showdown_rewards"]] != [1, 2, 3]:
         raise RuntimeError("Self-test failed: Style Showdown rewards must cover 1, 2, 3 wins")
 
-    print("SELF_TEST PASS: historical replay, overdue review_by, 0-active-codes, Snowflake sum, code uniqueness, rank continuity, and Showdown milestones verified.")
+    # 7. Gamepasses single-source-of-truth & arithmetic + in-memory mutation test
+    passes = gp_cfg["gamepasses"]
+    if len(passes) != 16:
+        raise RuntimeError(f"Self-test failed: expected 16 official gamepasses, got {len(passes)}")
+    for_sale = [g for g in passes if g["is_for_sale"]]
+    off_sale = [g for g in passes if not g["is_for_sale"]]
+    if len(for_sale) != 15 or len(off_sale) != 1:
+        raise RuntimeError(f"Self-test failed: expected 15 on-sale and 1 off-sale gamepass, got {len(for_sale)}/{len(off_sale)}")
+    starter_sum = sum(int(g["price_robux"]) for g in for_sale if g["slug"] in ("custom-makeup", "increased-item-limit"))
+    utility_sum = sum(int(g["price_robux"]) for g in for_sale if g["slug"] in ("vip-pass", "custom-makeup", "materials-plus", "run-faster", "increased-item-limit"))
+    if starter_sum != int(gp_cfg["starter_budget_robux"]) or starter_sum != 478:
+        raise RuntimeError(f"Self-test failed: starter Robux sum mismatch ({starter_sum})")
+    if utility_sum != int(gp_cfg["core_utility_robux"]) or utility_sum != 1725:
+        raise RuntimeError(f"Self-test failed: core utility Robux sum mismatch ({utility_sum})")
+    mut_gp = dict(gp_cfg)
+    mut_gp["gamepasses"] = passes[:-1]
+    mut_html = build_gamepasses(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, mut_gp, parse_iso(codes_cfg["updated"]))
+    if "All 15 Official Prices" not in mut_html or "All 16 Official Prices" in mut_html:
+        raise RuntimeError("Self-test failed: gamepasses mutation test did not propagate count dynamically")
+
+    # 8. Beginners & Layering guide structural assertions
+    if len(beg_cfg["first_30_min"]) < 5 or len(beg_cfg["adjustment_axes"]) != 3 or len(beg_cfg["hair_combos"]) < 5:
+        raise RuntimeError("Self-test failed: beginners guide required sections incomplete")
+    beg_html = build_beginners(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, beg_cfg, parse_iso(codes_cfg["updated"]))
+    if "30 full rounds" not in beg_html or "40 saved slots" not in beg_html or "100 saved patterns" not in beg_html:
+        raise RuntimeError("Self-test failed: beginners guide missing core verified limits")
+
+    print("SELF_TEST PASS: historical replay, overdue review_by, 0-active-codes, Snowflake sum, code uniqueness, rank continuity, Showdown milestones, 16 gamepasses (+ mutation), and beginners guide verified.")
 
 
 def read_preserve_nl(p: Path) -> tuple[str, str]:
@@ -1624,7 +2133,7 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
     pm = '  <h2 class="mt-10 text-2xl font-bold">Contact</h2>'
     pa = (
         '  <h2 id="dress-to-impress" class="mt-10 text-2xl font-bold">Dress to Impress Guide Hub</h2>\n'
-        '  <p class="mt-4">The Dress to Impress hub (<code>/dress-to-impress/</code>) uses the same site-wide Cloudflare hosting, Google Analytics 4, Umami analytics, and Google AdSense settings described above (with ads excluded from hub About and Contact pages). Its code filter/copy helper, Winter Snowflake budget calculator, theme database filter, and Star rank calculator run locally in your browser without sending personal data to external servers.</p>\n\n'
+        '  <p class="mt-4">The Dress to Impress hub (<code>/dress-to-impress/</code>) uses the same site-wide Cloudflare hosting, Google Analytics 4, Umami analytics, and Google AdSense settings described above (with ads excluded from hub About and Contact pages). Its code filter/copy helper, Winter Snowflake budget calculator, Robux gamepass budget calculator, theme database filter, and Star rank calculator run locally in your browser without sending personal data to external servers.</p>\n\n'
     )
     if pm not in t:
         raise RuntimeError("Contact marker not found in privacy.html")
@@ -1646,6 +2155,10 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         "/dress-to-impress/winter-update/index.html  /dress-to-impress/winter-update/  301",
         "/dress-to-impress/themes.html  /dress-to-impress/themes/  301",
         "/dress-to-impress/themes/index.html  /dress-to-impress/themes/  301",
+        "/dress-to-impress/gamepasses.html  /dress-to-impress/gamepasses/  301",
+        "/dress-to-impress/gamepasses/index.html  /dress-to-impress/gamepasses/  301",
+        "/dress-to-impress/beginners-and-layering-guide.html  /dress-to-impress/beginners-and-layering-guide/  301",
+        "/dress-to-impress/beginners-and-layering-guide/index.html  /dress-to-impress/beginners-and-layering-guide/  301",
         "/dress-to-impress/ranks-and-style-showdown.html  /dress-to-impress/ranks-and-style-showdown/  301",
         "/dress-to-impress/ranks-and-style-showdown/index.html  /dress-to-impress/ranks-and-style-showdown/  301",
         "/dress-to-impress/about.html  /dress-to-impress/about/  301",
@@ -1667,6 +2180,8 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         ("https://dressmakergame.com/dress-to-impress/codes/", "0.9"),
         ("https://dressmakergame.com/dress-to-impress/winter-update/", "0.9"),
         ("https://dressmakergame.com/dress-to-impress/themes/", "0.8"),
+        ("https://dressmakergame.com/dress-to-impress/gamepasses/", "0.8"),
+        ("https://dressmakergame.com/dress-to-impress/beginners-and-layering-guide/", "0.8"),
         ("https://dressmakergame.com/dress-to-impress/ranks-and-style-showdown/", "0.8"),
         ("https://dressmakergame.com/dress-to-impress/about/", "0.4"),
         ("https://dressmakergame.com/dress-to-impress/contact/", "0.4"),
@@ -1725,6 +2240,7 @@ def sync_shared_files(pages_cfg: dict, codes_cfg: dict, themes_cfg: dict, ranks_
         ("dress-to-impress-codes-tool", "assets/dress-to-impress/codes-tool.js", ["dress-to-impress/index.html", "dress-to-impress/codes/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side code filter and clipboard copy helper."),
         ("dress-to-impress-winter-calc", "assets/dress-to-impress/winter-calc.js", ["dress-to-impress/winter-update/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side Winter Snowflake Shop budget calculator."),
         ("dress-to-impress-themes-tool", "assets/dress-to-impress/themes-tool.js", ["dress-to-impress/themes/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side no-VIP theme formula database filter."),
+        ("dress-to-impress-gamepasses-calc", "assets/dress-to-impress/gamepasses-calc.js", ["dress-to-impress/gamepasses/index.html"], "2026-12-25 Dress to Impress GAME_HUB local client-side Robux gamepass budget calculator."),
         ("dress-to-impress-ranks-calc", "assets/dress-to-impress/ranks-calc.js", ["dress-to-impress/ranks-and-style-showdown/index.html"], "2026-12-18 Dress to Impress GAME_HUB local client-side Star rank progress calculator."),
     ]
     new_tools = []
@@ -1770,9 +2286,11 @@ def main() -> None:
     winter_cfg = json.loads((DATA_DIR / "dress-to-impress-winter.json").read_text(encoding="utf-8"))
     themes_cfg = json.loads((DATA_DIR / "dress-to-impress-themes.json").read_text(encoding="utf-8"))
     ranks_cfg = json.loads((DATA_DIR / "dress-to-impress-ranks.json").read_text(encoding="utf-8"))
+    gp_cfg = json.loads((DATA_DIR / "dress-to-impress-gamepasses.json").read_text(encoding="utf-8"))
+    beg_cfg = json.loads((DATA_DIR / "dress-to-impress-beginners.json").read_text(encoding="utf-8"))
 
     if args.self_test:
-        run_self_test(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg)
+        run_self_test(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, beg_cfg)
         return
 
     if args.as_of:
@@ -1783,10 +2301,12 @@ def main() -> None:
         ref_dt = dt.datetime.now(dt.timezone.utc)
 
     outputs = {
-        "dress-to-impress/index.html": build_hub(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
+        "dress-to-impress/index.html": build_hub(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, ref_dt),
         "dress-to-impress/codes/index.html": build_codes(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/winter-update/index.html": build_winter(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/themes/index.html": build_themes(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
+        "dress-to-impress/gamepasses/index.html": build_gamepasses(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, ref_dt),
+        "dress-to-impress/beginners-and-layering-guide/index.html": build_beginners(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, beg_cfg, ref_dt),
         "dress-to-impress/ranks-and-style-showdown/index.html": build_ranks(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/about/index.html": build_about(pages_cfg, codes_cfg, themes_cfg, ranks_cfg, ref_dt),
         "dress-to-impress/contact/index.html": build_contact(pages_cfg),

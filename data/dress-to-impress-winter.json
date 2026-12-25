@@ -239,14 +239,15 @@
   },
   "ui_changes": [
     "Dressing booth outfit save cap increased from 35 to 40 saved slots.",
+    "Saved patterns limit expanded from 20 to 100 slots inside the overhauled Patterns menu.",
     "Lashes and ears relocated out of dressing booths into Lana's Salon / makeup menu (old settings ear toggle removed).",
     "Patterns menu overhauled with category filtering plus an average-color fallback if a texture fails to load.",
     "Standard runway rounds do not drop Snowflakes—switch to Freeplay minigames and Daily Tasks to farm winter currency."
   ],
   "faqs": [
     {
-      "q": "Do regular Dress to Impress runway rounds give Snowflakes?",
-      "a": "No. Standard runway voting rounds award Stars and Pink Cash rather than Snowflakes. Farm Snowflakes in Freeplay London minigames (Santa's Workshop, Ice Skating, Snowman Shuffle) and Daily Tasks."
+      "q": "Do regular Dress to Impress (DTI) runway rounds give Snowflakes?",
+      "a": "No. Standard DTI runway voting rounds award Stars and Pink Cash rather than Snowflakes. Farm Snowflakes in Freeplay London minigames (Santa's Workshop, Ice Skating, Snowman Shuffle) and Daily Tasks."
     },
     {
       "q": "How many Snowflakes does it take to buy all 11 core Snowflake Shop items?",
