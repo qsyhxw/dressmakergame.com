@@ -15,6 +15,47 @@
   <link rel="canonical" href="https://dressmakergame.com/how-to-get-100-quality-score" />
   <meta property="og:image" content="https://dressmakergame.com/images/official/dressmaker-sewing-machine.webp" />
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is the 100% quality score calculated in Dressmaker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "According to Cozy Lives' official Dressmaker FAQ, final dress quality is split into three parts: 30 points for grain direction during cutting, 50 points for sewing accuracy at the machine, and 20 points for matching the mannequin measurements to the client's body values."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why is my Dressmaker quality score stuck around 79%?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Stagnating around 79% usually means the 20-point measurement bucket was missed during the initial client measurement. You cannot remeasure the client until their next quest, so adjust the mannequin using the official character measurements table on our Customer Guide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you restart a single bad seam in Dressmaker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Press R while sewing to restart the active seam immediately, or use the seam ripper after finishing the seam to undo and restitch it cleanly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do gradient fabrics only reach around 75% quality?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gradient and ombre fabrics run weft-to-weft to match real textiles, which reduces grain points on certain placements. Choose dress patterns with more sewing seams so the 50-point sewing score pushes total quality above the commission threshold."
+        }
+      }
+    ]
+  }
+  </script>
+
   <!-- Tailwind CSS (CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -55,25 +96,25 @@
   <!-- Header -->
   <header class="site-header"><div class="site-header-inner"><a class="site-brand" href="/" aria-label="Dressmaker Game home">Dressmaker</a><nav class="site-nav" aria-label="Primary"><div class="site-nav-wide"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a></div><details class="site-menu"><summary>Guides &amp; downloads</summary><div class="site-nav-small"><a href="/">Home</a><a href="/how-to-play">Play</a><a href="/customer-guide">Orders</a><a href="/sewing-tips">Sewing</a><a href="/cutting-guide">Cutting</a><a href="/lace-trim-piping-guide/">Trim</a><a href="/controls/">Controls</a><a href="/dressmaker-mods-cheats-guide">Mods</a><a href="/patch-notes">Updates</a><a href="/download/">Download</a><a href="/official-links">Official links</a></div></details></nav></div></header>
 
-  <main id="main" class="mx-auto max-w-4xl px-4 pt-12 sm:pt-16 pb-16">
+  <main id="main" class="mx-auto max-w-4xl px-4 pt-6 sm:pt-12 pb-16">
 
     <!-- Hero / Featured Snippet Box (SEO) -->
-    <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-soft border border-black/5 mb-10">
-      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">
+    <section class="bg-white rounded-3xl p-5 sm:p-10 shadow-soft border border-black/5 mb-6">
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
         How to Get a 100% Sewing Quality Score in Dressmaker
       </h1>
-      <p class="text-xl text-black/80 font-medium leading-relaxed mb-6">
+      <p class="text-base sm:text-xl text-black/80 font-medium leading-relaxed mb-4">
         Aim for 100% at the sewing machine by following the seam and slowing down before turns. Check Grain Quality
         separately at the cutting table: the sewing percentage is not a guarantee of the finished dress's quality.
         Use the controls displayed in your version rather than assuming the prototype and Steam release have identical bindings.
       </p>
 
-      <div class="grid sm:grid-cols-2 gap-4 mb-6">
-        <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+      <div class="grid sm:grid-cols-2 gap-3 mb-2">
+        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
           <p class="font-semibold text-sm mb-1">Sew and change speed</p>
           <p class="text-sm">The official released-game image shows Space to sew and W/S to change speed. Check your on-screen prompts.</p>
         </div>
-        <div class="bg-purple-50 border border-purple-200 rounded-xl p-5">
+        <div class="bg-purple-50 border border-purple-200 rounded-xl p-4">
           <p class="font-semibold text-sm mb-1">Rotate the fabric</p>
           <p class="text-sm">The same image shows A/D and mouse input for rotation. Bring the seam under the needle before continuing.</p>
         </div>
@@ -81,20 +122,51 @@
 
     </section>
 
-    <figure class="mb-10">
-      <img src="/images/official/dressmaker-sewing-machine.webp" width="1600" height="900" loading="eager" decoding="async" alt="Dressmaker sewing machine showing a 100 percent indicator, the seam beneath the needle, and Space, A/D and W/S controls" class="w-full rounded-2xl shadow-soft border border-black/10" />
-      <figcaption class="mt-3 text-sm text-black/60">Official Dressmaker press-kit image: the machine's percentage and sewing controls appear together. This is a UI example, not proof that every finished dress will score 100%.</figcaption>
-    </figure>
-
-
-
-
-
-
-
-
 <!-- Detailed Explanation Section -->
     <article class="prose prose-lg max-w-none text-black/80 space-y-8">
+
+      <section id="quality-formula" class="bg-white rounded-2xl p-6 shadow-soft border border-black/5">
+        <h2 class="text-2xl font-bold text-appleText tracking-tight mb-3">Official 30 / 50 / 20 Quality Score Breakdown (Updated 2026-12-26)</h2>
+        <p class="mb-4">
+          Cozy Lives' official Dressmaker FAQ confirms that a dress's 100-point quality score is divided across three fixed stages:
+        </p>
+        <div class="overflow-x-auto rounded-xl border border-black/10 mb-4">
+          <table class="w-full min-w-[560px] text-left text-sm">
+            <thead class="bg-black/5">
+              <tr>
+                <th class="p-3 font-semibold">Component</th>
+                <th class="p-3 font-semibold">Points</th>
+                <th class="p-3 font-semibold">How to Max It Out</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-black/10">
+              <tr>
+                <td class="p-3 font-semibold">Grain direction</td>
+                <td class="p-3 font-semibold">30 pts</td>
+                <td class="p-3">Place each pattern piece on the fabric, click the white circle, and drag or spin the mouse wheel until the center percentage peaks.</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-semibold">Sewing quality</td>
+                <td class="p-3 font-semibold">50 pts</td>
+                <td class="p-3">Stay on the stitch line; press <code>R</code> mid-seam to restart a bad stitch or use the seam ripper afterward. Lower speed with <code>S</code> (or drag the slider toward the turtle) or enable <strong>Sewing Assist</strong> in Options and use it one-handed.</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-semibold">Measurements</td>
+                <td class="p-3 font-semibold">20 pts</td>
+                <td class="p-3">Match the mannequin values to the client's Body values (there is small accuracy leeway). If total quality stagnates near <strong>79%</strong>, the initial client measurement was off—you cannot remeasure until their next quest, so dial in the exact official cm values from our <a href="/customer-guide#character-directory" class="text-appleBlue underline">Customer Measurements Table</a>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-black/75">
+          <strong>Gradient / ombr&eacute; fabric tip:</strong> Because gradients follow real weft-to-weft fabric orientation, total quality often sits near 75% on simple shapes. Choose patterns with more seams so the 50-point sewing bucket lifts your final grade. For more stuck-order checks (including Prudence's <strong>70% Max</strong> cap), see our <a href="/hints-and-tips/" class="text-appleBlue underline">Dressmaker Hints &amp; Stuck-Order Cheat Sheet</a>.
+        </p>
+      </section>
+
+      <figure class="my-6">
+        <img src="/images/official/dressmaker-sewing-machine.webp" width="1600" height="900" loading="eager" decoding="async" alt="Dressmaker sewing machine showing a 100 percent indicator, the seam beneath the needle, and Space, A/D and W/S controls" class="w-full rounded-2xl shadow-soft border border-black/10" style="max-height:min(70vh,520px);object-fit:contain" />
+        <figcaption class="mt-3 text-sm text-black/60">Official Dressmaker press-kit image: the machine's percentage and sewing controls appear together. This is a UI example, not proof that every finished dress will score 100%.</figcaption>
+      </figure>
 
       <section>
         <h2 class="text-2xl font-bold text-appleText tracking-tight mb-3">1. Check Grain Quality Before Sewing</h2>
@@ -146,9 +218,30 @@
           These checks help you find the stage that needs attention without treating one percentage as the entire result.
         </p>
         <p class="mt-3">
-          Use the <a href="/customer-guide" class="text-appleBlue underline">Customer Preferences Guide</a> to review
-          the brief and delivery steps. There is no guaranteed 100% final-quality recipe or verified universal weighting formula in this guide.
+          Use the <a href="/customer-guide" class="text-appleBlue underline">Customer Preferences Guide</a> to verify exact client measurements and <a href="/levels-and-commissions/" class="text-appleBlue underline">Levels &amp; Commissions Guide</a> to track story progression. Remember that certain orders—such as Prudence's uncomfortable workwear brief—explicitly require staying <strong>below</strong> a maximum quality cap (70% Max) rather than chasing 100%.
         </p>
+      </section>
+
+      <section id="faq" class="bg-white rounded-2xl p-6 shadow-soft border border-black/5">
+        <h2 class="text-2xl font-bold text-appleText tracking-tight mb-4">FAQ</h2>
+        <div class="space-y-3 text-base">
+          <details open class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold text-appleText">How is the 100% quality score calculated in Dressmaker?</summary>
+            <p class="mt-2 text-sm text-black/75">According to Cozy Lives' official Dressmaker FAQ, final dress quality is split into three parts: 30 points for grain direction during cutting, 50 points for sewing accuracy at the machine, and 20 points for matching the mannequin measurements to the client's body values.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold text-appleText">Why is my Dressmaker quality score stuck around 79%?</summary>
+            <p class="mt-2 text-sm text-black/75">Stagnating around 79% usually means the 20-point measurement bucket was missed during the initial client measurement. You cannot remeasure the client until their next quest, so adjust the mannequin using the official character measurements table on our Customer Guide.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold text-appleText">Can you restart a single bad seam in Dressmaker?</summary>
+            <p class="mt-2 text-sm text-black/75">Yes. Press R while sewing to restart the active seam immediately, or use the seam ripper after finishing the seam to undo and restitch it cleanly.</p>
+          </details>
+          <details class="rounded-xl border border-black/10 p-4">
+            <summary class="cursor-pointer font-semibold text-appleText">Why do gradient fabrics only reach around 75% quality?</summary>
+            <p class="mt-2 text-sm text-black/75">Gradient and ombre fabrics run weft-to-weft to match real textiles, which reduces grain points on certain placements. Choose dress patterns with more sewing seams so the 50-point sewing score pushes total quality above the commission threshold.</p>
+          </details>
+        </div>
       </section>
 
     </article>
