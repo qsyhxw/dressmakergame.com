@@ -1,0 +1,152 @@
+{
+  "updated": "2026-12-25",
+  "updated_display": "December 25, 2026",
+  "first_30_min": [
+    "Redeem all active free DTI codes first so high-detail staples (PIXIIUWU, ITSJUSTNICHOLAS, LANA, LABOOTS, SNOWBALL) sit in your closet before round one.",
+    "Run one Freeplay session to memorize the dressing wings, Dressing Booths, and Lana's Salon (where lashes, ears, hair, and makeup now live after Winter 2026).",
+    "Play Regular servers—not Style Showdown—until you finish 30 completed rounds to unlock Accessory Adjustment (Item Adjustment) for free instead of paying 399 Robux.",
+    "Stick to the 2+1 color rule (two core garment colors plus one repeated accent on shoes, bag, and hair) and save reusable hex swatches in your color palette.",
+    "Build 3 to 5 versatile base silhouettes and save them inside your 40 Dressing Booth outfit slots so you never panic when the timer drops under 90 seconds.",
+    "Save Pink Cash for permanent shop pieces and extra Custom Hair slots rather than random one-theme accessories, and push toward 3,000 Stars to unlock Pro Servers."
+  ],
+  "limits_table": [
+    {
+      "system": "Wearable Item Cap (Default)",
+      "limit": "18 items per outfit",
+      "how_to_expand": "Increased Item Limit gamepass (129 Robux) raises cap to 24 items",
+      "notes": "Counts clothes, hairs, shoes, and accessories together—remove hidden under-layers before hitting the cap."
+    },
+    {
+      "system": "Saved Outfits (Dressing Booth)",
+      "limit": "40 saved slots",
+      "how_to_expand": "Increased automatically from 35 to 40 in Winter Update 2026",
+      "notes": "Great for saving clean base fits (Formal, Y2K, Goth, Preppy) to recolor in Freeplay or quick rounds."
+    },
+    {
+      "system": "Saved Patterns",
+      "limit": "100 saved patterns",
+      "how_to_expand": "Increased automatically from 20 to 100 in Winter Update 2026",
+      "notes": "Use the Winter 2026 Patterns filter and average-color fallback if a texture fails to load."
+    },
+    {
+      "system": "Custom Hair Combo Slots",
+      "limit": "2 free slots (+1 VIP, +3 Rank, +5 Pink Cash)",
+      "how_to_expand": "Rank slots at 3,000 / 15,000 / 50,000 Stars; Cash slots at 2,500 / 5,000 / 10,000 / 25,000 / 50,000 Cash",
+      "notes": "Lets you equip multi-hair combos in one click during 3-minute Style Showdown or timed rounds."
+    },
+    {
+      "system": "Accessory Adjustment (Item Adjustment)",
+      "limit": "Locked at 0 rounds",
+      "how_to_expand": "Unlocks free after 30 regular rounds (Style Showdown excluded), or 399 Robux optional skip",
+      "notes": "Controls Scale (0.00–1.00), Rotate X/Y/Z (0.00–1.00), and Position X/Y/Z (0.00–1.00)."
+    },
+    {
+      "system": "Lashes & Ears Location",
+      "limit": "Relocated in Winter 2026",
+      "how_to_expand": "Free in Lana's Salon makeup area",
+      "notes": "Removed from Dressing Booths and old Settings toggle—equip SUBM15CY lashes inside Lana's Salon."
+    }
+  ],
+  "adjustment_axes": [
+    {
+      "control": "Scale",
+      "range": "0.00 to 1.00",
+      "best_use": "Shrink inner layers slightly or enlarge outer collars, bows, and hairpieces so edges sit clean without clipping."
+    },
+    {
+      "control": "Position (X / Y / Z)",
+      "range": "0.00 to 1.00 per axis",
+      "best_use": "Shift belts into chokers or waist corsets, lift bangs cleanly onto the forehead, and pull layered skirts out from base bodices."
+    },
+    {
+      "control": "Rotate (X / Y / Z)",
+      "range": "0.00 to 1.00 per axis",
+      "best_use": "Tilt hats, ribbons, and bangs to follow head movement and line up asymmetrical side parts or hair accessories."
+    }
+  ],
+  "layering_rules": [
+    {
+      "rule": "Separate silhouettes with contrast",
+      "how": "Pair a fitted base (corset or baby tee) with one structured volume piece (tiered skirt, oversized jacket, or cape) instead of stacking two identical skirts."
+    },
+    {
+      "rule": "Fix clipping with micro-scale offsets",
+      "how": "Whenever two fabrics flicker on the runway, adjust the inner layer Scale down slightly or nudge Z-position outward once Accessory Adjustment is unlocked."
+    },
+    {
+      "rule": "One main pattern + two matching solids",
+      "how": "Apply a detailed pattern (plaid, lace, floral) to your focal bodice or skirt, then pull two solid colors from that print for sleeves, socks, and shoes so layers never blur into one block."
+    },
+    {
+      "rule": "Use free code multi-pieces to save item slots",
+      "how": "Without the 24-item pass, lean on multi-detail free code staples like PIXIIUWU, LANADOLLDRESS, LANA leg warmers, and ITSJUSTNICHOLAS jacket so you stay cleanly under 18 items."
+    }
+  ],
+  "hair_combos": [
+    {
+      "name": "Sleek Middle-Part High Ponytail",
+      "needs_adjustment": "No (Beginner-Friendly)",
+      "pieces": "Clean middle-part bangs + high sleek ponytail + subtle hair bow (LANABOW)",
+      "best_for": "Old Money, Clean Girl, Boss / Office Siren, Tennis"
+    },
+    {
+      "name": "Voluminous Layered Waves",
+      "needs_adjustment": "No (Beginner-Friendly)",
+      "pieces": "Long straight base hair + textured wavy mid-length layer + soft framing strands",
+      "best_for": "Red Carpet, Mermaid, Fairy, Coquette"
+    },
+    {
+      "name": "Y2K Spiky Messy Updo",
+      "needs_adjustment": "Optional (Better with Adjustment)",
+      "pieces": "High bun base + spiky clip strands + face-framing front locks + tiny sunglasses perched on top",
+      "best_for": "Y2K, Acubi, Streetwear, Gyaru"
+    },
+    {
+      "name": "Harajuku Twin-Tail Bow Stack",
+      "needs_adjustment": "No (Beginner-Friendly)",
+      "pieces": "Watermelon pigtails (IBELLASLAY recolored) + short blunt bangs + side hair ribbon",
+      "best_for": "Harajuku, Kawaii, Popstar, Sleepover"
+    },
+    {
+      "name": "Victorian / Rococo Towering Updo",
+      "needs_adjustment": "Yes (Scale & Y-Position)",
+      "pieces": "Curled updo base + second stacked curl layer raised on Y-axis + pearl or crown accent",
+      "best_for": "Rococo, Regency Era, Victorian, Met Gala"
+    },
+    {
+      "name": "Dark Coquette Ribbon Half-Up",
+      "needs_adjustment": "Optional",
+      "pieces": "Long dark waves + half-up crown volume + LANABOW recolored deep oxblood or black",
+      "best_for": "Dark Coquette, Goth, Vampire, Visual Kei"
+    }
+  ],
+  "mistakes": [
+    "Paying 399 Robux for Accessory Adjustment before realizing 30 regular rounds unlock it permanently for free.",
+    "Spending 5 minutes on clothes and running out of time before visiting Lana's Salon for hair, face, and lashes—always reserve the last 60 to 75 seconds for face and hair.",
+    "Leaving default bright or clashing colors on free code staples (like the default orange M3RM4ID set) instead of recoloring them to fit the theme palette.",
+    "Buying x2 Money or random Robux sets before learning the 18-item layering fundamentals or unlocking Custom Hair slots with Pink Cash and Ranks.",
+    "Skipping votes in Style Showdown, which can trigger a Style Star penalty and eliminate strong outfits early."
+  ],
+  "faqs": [
+    {
+      "q": "How do you unlock Item Adjustment (Accessory Adjustment) for free in DTI?",
+      "a": "Complete 30 full rounds in standard Dress to Impress servers—Style Showdown rounds do not count toward the 30-round requirement. Once finished, Accessory Adjustment unlocks permanently for free without spending 399 Robux."
+    },
+    {
+      "q": "How many outfits and patterns can you save in Dress to Impress?",
+      "a": "After the December 2026 Winter Update, you can save up to 40 outfits inside Dressing Booths (up from 35) and up to 100 patterns in the Patterns menu (up from 20)."
+    },
+    {
+      "q": "How do you get more Custom Hair combo save slots without Robux?",
+      "a": "Every player starts with 2 free Custom Hair slots. You can unlock 3 more slots by ranking up (Runway Queen at 3,000 Stars, Runway Diva at 15,000 Stars, and Glamour Elite at 50,000 Stars) and 5 more slots with in-game Pink Cash (2,500 up to 50,000 Cash)."
+    },
+    {
+      "q": "Can you make good DTI hair combos and layered outfits without VIP or Item Adjustment?",
+      "a": "Yes. Start with 2-piece hair combos that share the same scalp line (such as middle-part bangs plus a sleek ponytail or straight base plus wavy mid-layer), stay under the 18-item default limit using free code pieces, and follow the 2+1 color rule."
+    },
+    {
+      "q": "Is there a way to try Run Faster for free in Dress to Impress?",
+      "a": "Yes. Dress to Impress lets players activate Run Faster free for 2 minutes by watching an in-game ad, which is useful for testing the 0%–100% speed slider before buying the 149-Robux pass."
+    }
+  ]
+}
