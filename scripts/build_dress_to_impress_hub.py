@@ -893,6 +893,15 @@ def build_winter(
 
     ui_list = "\n".join(f"      <li>{html.escape(u)}</li>" for u in winter_cfg["ui_changes"])
 
+    bonus_cfg = winter_cfg.get("advent_completion_bonus")
+    bonus_callout_html = ""
+    if bonus_cfg:
+        bonus_callout_html = (
+            '\n    <div class="dti-callout-frost">\n'
+            f'      <p><strong>15-Day Completion Bonus ({html.escape(bonus_cfg["name"])} + {html.escape(bonus_cfg["badge"])}):</strong> {html.escape(bonus_cfg["unlock"])} {html.escape(bonus_cfg["details"])}</p>\n'
+            "    </div>"
+        )
+
     secret_quest = winter_cfg.get("secret_quest")
     secret_toc_link = ""
     secret_section_html = ""
@@ -1040,7 +1049,7 @@ def build_winter(
 
   <section id="advent-calendar">
     <h2>Advent Calendar: Day 1–Day {max_advent_day} Lana Elf Doll Locations</h2>
-    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, Day 9, and Day 13 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, Day 12, and Day 14 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
+    <p class="dti-prose">{html.escape(winter_cfg["event_end_note"])} Click the hidden Lana Elf doll directly to check off that day. Note that Day 2, Day 4, Day 6, Day 9, and Day 13 spawn in or outside the <strong>post-round intermission lobby</strong> on Regular/Casual servers rather than Freeplay, while Day 7, Day 8, Day 10, Day 11, Day 12, Day 14, and Day 15 are located in the main dressing lobby area (available in Freeplay or Regular servers).</p>
     <div class="dti-table-wrap">
       <table class="dti-table">
         <thead>
@@ -1055,7 +1064,7 @@ def build_winter(
 {adv_rows}
         </tbody>
       </table>
-    </div>
+    </div>{bonus_callout_html}
     <figure class="dti-figure">
       <img src="{img_map}" alt="In-game Dress to Impress Winter Update 2026 snowy map terrain decorated with oversized red-and-white candy canes" width="{mw}" height="{mh}" loading="lazy">
       <figcaption>Snowy Winter Update 2026 outdoor terrain decorated with oversized red-and-white candy canes.</figcaption>
@@ -2021,6 +2030,9 @@ def run_self_test(
     hub_html = build_hub(pages_cfg, codes_cfg, winter_cfg, themes_cfg, ranks_cfg, gp_cfg, parse_iso(codes_cfg["updated"]))
     if f"Day 1–Day {max_day}" not in winter_html or f"Day {max_day}" not in hub_html:
         raise RuntimeError(f"Self-test failed: latest Advent Calendar day {max_day} missing in rendered winter/hub HTML")
+    bonus_cfg = winter_cfg.get("advent_completion_bonus")
+    if bonus_cfg and (bonus_cfg["name"] not in winter_html or bonus_cfg["name"] not in hub_html):
+        raise RuntimeError(f"Self-test failed: Advent Calendar completion bonus {bonus_cfg['name']} missing in rendered winter/hub HTML")
 
     # 5. Active & expired code uniqueness and zero overlap
     act_codes = [c["code"] for c in codes_cfg["active_codes"]]

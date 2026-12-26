@@ -8,10 +8,10 @@
   "dlc_portal_url": "https://playdresstoimpress.com/pages/dlc",
   "universe_id": "5203828273",
   "root_place_id": "15101393044",
-  "updated": "2026-12-26",
-  "updated_display": "December 26, 2026",
+  "updated": "2026-12-27",
+  "updated_display": "December 27, 2026",
   "updated_short": "Dec 2026",
-  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 26, 2026",
+  "status_line": "Roblox · Free to Play · Winter Update 2026 · Updated Dec 27, 2026",
   "contact_email": "contact@dressmakergame.com",
   "nav": [
     { "label": "Overview", "href": "/dress-to-impress/", "slug": "hub" },
@@ -52,11 +52,11 @@
       "badge": "Calculator"
     },
     {
-      "title": "Advent Calendar (Day 1–14)",
-      "desc": "Jump straight to Day 1–Day 14 Lana Elf doll hiding spots, rewards (including Day 14 Winter Makeup Pack), and missed-day catch-up rules.",
+      "title": "Advent Calendar (Day 1–15)",
+      "desc": "Jump straight to all 15 Lana Elf doll hiding spots, Day 15 Noir Boots, the 15-day Icy Look Dress bonus, and missed-day catch-up rules.",
       "href": "/dress-to-impress/winter-update/#advent-calendar",
       "icon": "/assets/dress-to-impress/icons/icon-advent.webp",
-      "badge": "Day 14 Live"
+      "badge": "All 15 Live"
     },
     {
       "title": "No-VIP Theme Formula DB",
@@ -81,6 +81,12 @@
     }
   ],
   "latest_updates": [
+    {
+      "date": "2026-12-27",
+      "title": "Advent Calendar Day 15 Finale ([SALE & FINAL ADVENT]): Toy Train, Noir Boots & Icy Look Dress",
+      "href": "/dress-to-impress/winter-update/#advent-calendar",
+      "summary": "Added the final Day 15 Lana Elf spot riding the toy train around the Christmas tree in the main dressing lobby (Freeplay or Regular), unlocking Noir Boots plus the 15-day completion bonus Icy Look Dress and event badge."
+    },
     {
       "date": "2026-12-26",
       "title": "Advent Calendar Day 14 Live ([SALE + DAY 14]): Central Garland Bow & Winter Makeup Pack",
@@ -116,12 +122,6 @@
       "title": "Advent Calendar Day 10 Live: Lana's Salon Pillar Spot & Bow Earrings",
       "href": "/dress-to-impress/winter-update/#advent-calendar",
       "summary": "Added the Day 10 Lana Elf hiding spot on the pillar directly to the left of Lana's Salon entrance in the main dressing lobby (Freeplay or Regular) and logged the Bow Earrings reward."
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Secret Polar Bear Mini-Quest Live in Freeplay Ice Rink",
-      "href": "/dress-to-impress/winter-update/#polar-bear-quest",
-      "summary": "Added step-by-step unlock instructions for the Winter 2026 Polar Bear prop/pet on the Freeplay Ice Skating Rink (multiplayer cracked-ice jump trigger; no promo code required)."
     }
   ],
   "pages": [
@@ -134,7 +134,7 @@
       "format": "hub",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "slug": "codes",
@@ -156,7 +156,7 @@
       "format": "database",
       "plain": false,
       "ads": true,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     {
       "slug": "themes",
@@ -244,7 +244,7 @@
     },
     {
       "q": "How long does the Winter Update 2026 Advent Calendar run?",
-      "a": "The 15-day Winter Advent Calendar launched on December 12, 2026 and runs through December 31, 2026. Finding the hidden Lana Elf doll each day unlocks that day's free item, and collecting all 15 days unlocks the completion bonus outfit."
+      "a": "The 15-day Winter Advent Calendar launched on December 12, 2026 and runs through December 31, 2026. All 15 Lana Elf doll spots (Day 1–Day 15) are now live, and claiming every day unlocks the Icy Look Dress completion bonus and event badge."
     },
     {
       "q": "How do you redeem physical Dress to Impress doll DLC codes on mobile or iOS?",
@@ -278,7 +278,7 @@
           { "label": "Robux Gamepass Calculator", "href": "/dress-to-impress/gamepasses/#gamepass-calculator" },
           { "label": "30-Round Item Adjustment", "href": "/dress-to-impress/beginners-and-layering-guide/#item-adjustment" },
           { "label": "Snowflake Shop Calculator", "href": "/dress-to-impress/winter-update/#snowflake-calculator" },
-          { "label": "Day 1–14 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
+          { "label": "Day 1–15 Lana Elf Locations", "href": "/dress-to-impress/winter-update/#advent-calendar" },
           { "label": "Rank Star Calculator", "href": "/dress-to-impress/ranks-and-style-showdown/#star-calculator" }
         ]
       }

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26",
-  "updated_display": "December 26, 2026",
+  "updated": "2026-12-27",
+  "updated_display": "December 27, 2026",
   "launch_date": "2026-12-12",
-  "event_end_note": "Advent Calendar runs December 12–31, 2026 (15 daily drops).",
+  "event_end_note": "Advent Calendar runs December 12–31, 2026 (all 15 daily drops plus the 15-day completion bonus are now live).",
   "santas_workshop_payout_ref": 2400,
   "shop_items": [
     {
@@ -229,8 +229,22 @@
       "server_type": "Freeplay or Regular (Main Dressing Lobby — Central Corridor Garland)",
       "location": "In the main dressing lobby, walk past the shoe display wall toward the wide central hallway leading to the VIP area and look up at the overhead archway beam; the Lana Elf doll sits perched right on the large red bow in the center of the hanging green garland (zoom out and tilt your camera up to click it).",
       "reward": "Winter Makeup Pack 2026 (2 icy Classic Makeup faces in Lana's Salon—including an Open/Closed Eyes toggle—plus separate Custom Makeup parts)"
+    },
+    {
+      "day": 15,
+      "date": "2026-12-26",
+      "server_type": "Freeplay or Regular (Main Dressing Lobby — Christmas Tree Toy Train)",
+      "location": "In the main dressing lobby, head to the large Christmas tree near the skin-tone station and look at the moving toy train circling the track around the base; the final Lana Elf doll rides right inside/on top of the train (click her as the train passes).",
+      "reward": "Noir Boots (heelless boots matching the Noir Bodysuit, with Default, No Fur, and Short toggles)"
     }
   ],
+  "advent_completion_bonus": {
+    "name": "Icy Look Dress",
+    "badge": "Advent Calendar Completion Badge",
+    "added": "2026-12-26",
+    "unlock": "Claim all 15 Advent Calendar days (Day 1–Day 15), then open the Advent Calendar interface and click the final bonus gift box.",
+    "details": "Pairs with the Day 1 Icy Look Crown and includes extensive styling toggles: Drape on/off, Opaque or Sheer skirt, Underskirt Ruffles / Shorts / None, Top Only, and Skirt Only."
+  },
   "secret_quest": {
     "id": "polar-bear-quest",
     "title": "Secret Polar Bear Mini-Quest (Freeplay Ice Rink)",
@@ -262,7 +276,7 @@
     },
     {
       "q": "What happens if you miss a day on the Winter Advent Calendar?",
-      "a": "Missed Advent Calendar days can typically be unlocked using Robux (community-reported at 99 Robux per missed day) so you can still qualify for the 15-day completion bonus outfit before December 31, 2026."
+      "a": "Missed Advent Calendar days can be unlocked using Robux (community-reported around 99 Robux per missed day) so you can still complete all 15 days and claim the Icy Look Dress completion bonus and event badge from the Advent Calendar gift box before December 31, 2026."
     },
     {
       "q": "Why can I not find the Day 2, Day 4, Day 6, Day 9, or Day 13 Lana Elf doll in Freeplay?",
