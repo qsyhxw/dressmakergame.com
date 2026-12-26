@@ -7,3 +7,7 @@ assets/dressmakers-dream/*.js text eol=lf
 data/dressmakers-dream-codes.json text eol=lf
 scripts/build_dressmakers_dream_page.py text eol=lf
 dressmakers-dream-codes/index.html text eol=lf
+assets/dressmaker/*.js text eol=lf
+data/dressmaker-quests.json text eol=lf
+scripts/build_dressmaker_quests_page.py text eol=lf
+quests/index.html text eol=lf
