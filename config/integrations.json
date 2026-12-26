@@ -70,7 +70,8 @@
         "contact.html",
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
-        "hints-and-tips/index.html"
+        "hints-and-tips/index.html",
+        "quests/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -176,7 +177,8 @@
         "contact.html",
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
-        "hints-and-tips/index.html"
+        "hints-and-tips/index.html",
+        "quests/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -241,7 +243,8 @@
         "contact.html",
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
-        "hints-and-tips/index.html"
+        "hints-and-tips/index.html",
+        "quests/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -463,7 +466,8 @@
         "ja/download/index.html",
         "ja/guide/index.html",
         "levels-and-commissions/index.html",
-        "hints-and-tips/index.html"
+        "hints-and-tips/index.html",
+        "quests/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -843,7 +847,8 @@
         "ja/guide/index.html",
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
-        "hints-and-tips/index.html"
+        "hints-and-tips/index.html",
+        "quests/index.html"
       ],
       "exclude": [
         "404.html",
@@ -1069,6 +1074,29 @@
         {
           "attrs": {
             "src": "/assets/dressmakers-dream/codes-copy.js?v=954ef97f"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "dressmaker-quests-filter",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-27 Dressmaker /quests/ local client-side quest database search and filter script.",
+      "include": [
+        "quests/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/dressmaker/quests-filter.js?v=47bfbd0d"
           },
           "boolean_attrs": [
             "defer"
