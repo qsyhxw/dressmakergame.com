@@ -8,6 +8,27 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://dressmakergame.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Dressmaker Quest List: All 53 Story &amp; 24 Pigeon Quests</title>
+      <link>https://dressmakergame.com/quests/</link>
+      <guid isPermaLink="true">https://dressmakergame.com/quests/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Complete Dressmaker quest list in order: all 53 story commissions, 24 pigeon side quests, 10 gift orders, budgets, tag requirements, and unlock rules.</description>
+    </item>
+    <item>
+      <title>Dressmaker Game Hints, Tips &amp; Stuck-Order Cheat Sheet</title>
+      <link>https://dressmakergame.com/hints-and-tips/</link>
+      <guid isPermaLink="true">https://dressmakergame.com/hints-and-tips/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Official Dressmaker hints and stuck-order fixes: 30/50/20 quality score breakdown, bell and missing-dress checks, Prudence Max 70% cap, and burlap tips.</description>
+    </item>
+    <item>
+      <title>Dressmaker Levels, Commissions &amp; Prestige Ranks Guide</title>
+      <link>https://dressmakergame.com/levels-and-commissions/</link>
+      <guid isPermaLink="true">https://dressmakergame.com/levels-and-commissions/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How Dressmaker levels work: 4-layer progression, 15 story event arcs, pigeon orders, shop ranks 0-50, friendship stars, and New Game Plus.</description>
+    </item>
+    <item>
       <title>Dress to Impress Winter 2026: Snowflake Calc &amp; Elf Spots</title>
       <link>https://dressmakergame.com/dress-to-impress/winter-update/</link>
       <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/winter-update/</guid>
@@ -20,20 +41,6 @@
       <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <description>Copy 27 active Dress to Impress codes (Dec 2026), plan Winter Snowflake Shop costs, search 36 no-VIP theme formulas, and calculate all 14 ranks.</description>
-    </item>
-    <item>
-      <title>Dressmaker Game Hints, Tips &amp; Stuck-Order Cheat Sheet</title>
-      <link>https://dressmakergame.com/hints-and-tips/</link>
-      <guid isPermaLink="true">https://dressmakergame.com/hints-and-tips/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Official Dressmaker hints and stuck-order fixes: 30/50/20 quality score breakdown, bell and missing-dress checks, Prudence Max 70% cap, and burlap tips.</description>
-    </item>
-    <item>
-      <title>Dressmaker Levels, Commissions &amp; Prestige Ranks Guide</title>
-      <link>https://dressmakergame.com/levels-and-commissions/</link>
-      <guid isPermaLink="true">https://dressmakergame.com/levels-and-commissions/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>How Dressmaker levels work: 4-layer progression, 15 story event arcs, pigeon orders, shop ranks 0-50, friendship stars, and New Game Plus.</description>
     </item>
     <item>
       <title>How to Get 100% Sewing Quality Score in Dressmaker</title>
@@ -244,13 +251,6 @@
       <guid isPermaLink="true">https://dressmakergame.com/how-to-play</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Learn the Dressmaker loop from customer request to pattern cutting, fabric choice, sewing, and delivery with a first-dress walkthrough.</description>
-    </item>
-    <item>
-      <title>Dressmaker Game: Free Prototype &amp; Steam Release Date</title>
-      <link>https://dressmakergame.com/</link>
-      <guid isPermaLink="true">https://dressmakergame.com/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Play the free Dressmaker prototype on itch.io, get the complete game on Steam, and browse beginner sewing guides for Dressmaker.</description>
     </item>
   </channel>
 </rss>
