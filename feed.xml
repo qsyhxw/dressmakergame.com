@@ -5,8 +5,22 @@
     <link>https://dressmakergame.com/</link>
     <description>Play the free Dressmaker prototype on itch.io, get the complete game on Steam, and browse beginner sewing guides for Dressmaker.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://dressmakergame.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dress to Impress Winter 2026: Snowflake Calc &amp; Elf Spots</title>
+      <link>https://dressmakergame.com/dress-to-impress/winter-update/</link>
+      <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/winter-update/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Budget all 11 Winter Snowflake Shop items (652,000 total), compare London minigame farming rates, and find Day 1–15 Lana Elf Advent Calendar spots.</description>
+    </item>
+    <item>
+      <title>Dress to Impress Guide &amp; Wiki: Codes, Winter Calc &amp; Themes</title>
+      <link>https://dressmakergame.com/dress-to-impress/</link>
+      <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Copy 27 active Dress to Impress codes (Dec 2026), plan Winter Snowflake Shop costs, search 36 no-VIP theme formulas, and calculate all 14 ranks.</description>
+    </item>
     <item>
       <title>Dressmaker Game Hints, Tips &amp; Stuck-Order Cheat Sheet</title>
       <link>https://dressmakergame.com/hints-and-tips/</link>
@@ -20,20 +34,6 @@
       <guid isPermaLink="true">https://dressmakergame.com/levels-and-commissions/</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <description>How Dressmaker levels work: 4-layer progression, 15 story event arcs, pigeon orders, shop ranks 0-50, friendship stars, and New Game Plus.</description>
-    </item>
-    <item>
-      <title>Dress to Impress Winter 2026: Snowflake Calc &amp; Elf Spots</title>
-      <link>https://dressmakergame.com/dress-to-impress/winter-update/</link>
-      <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/winter-update/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Budget all 11 Winter Snowflake Shop items (652,000 total), compare London minigame farming rates, and find Day 1–14 Lana Elf Advent Calendar spots.</description>
-    </item>
-    <item>
-      <title>Dress to Impress Guide &amp; Wiki: Codes, Winter Calc &amp; Themes</title>
-      <link>https://dressmakergame.com/dress-to-impress/</link>
-      <guid isPermaLink="true">https://dressmakergame.com/dress-to-impress/</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Copy 27 active Dress to Impress codes (Dec 2026), plan Winter Snowflake Shop costs, search 36 no-VIP theme formulas, and calculate all 14 ranks.</description>
     </item>
     <item>
       <title>How to Get 100% Sewing Quality Score in Dressmaker</title>
