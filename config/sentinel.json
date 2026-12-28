@@ -45,6 +45,26 @@
         "/dress-to-impress/beginners-and-layering-guide/ (新手 30 分钟路线、30 局免费 Item Adjustment 与 40/100 上限)",
         "/dress-to-impress/ranks-and-style-showdown/ (14 级段位奖励与 Style Showdown 规则)"
       ]
+    },
+    {
+      "id": "snipe-for-baddies-roblox",
+      "name": "Snipe for Baddies Roblox 官方版本与活动标题",
+      "type": "json",
+      "url": "https://games.roblox.com/v1/games?universeIds=10780590016",
+      "fields": [
+        "data.0.id",
+        "data.0.name",
+        "data.0.updated"
+      ],
+      "monotonic_date_field": "data.0.updated",
+      "cache_bust": true,
+      "note": "仅监测 Snipe For Baddies (Universe 10780590016) 官方标题与 updated 时间戳变化，不自动改写页面；变化时请核查 Doki Doki/新区上线、新兑换码与 6 项 Gamepasses 变动。",
+      "affected": [
+        "/snipe-for-baddies/ (专区首页状态栏、最新更新与活跃码预览)",
+        "/snipe-for-baddies/codes/ (活跃码、新码与过期码核对)",
+        "/snipe-for-baddies/zones-and-updates/ (16+1 区域、Doki Doki 活动、稀有度与徽章统计)",
+        "/snipe-for-baddies/gamepasses-and-upgrades/ (6 项官方 Gamepasses 价格与预算计算器)"
+      ]
     }
   ]
 }
