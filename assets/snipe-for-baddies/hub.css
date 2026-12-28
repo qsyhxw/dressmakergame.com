@@ -149,25 +149,42 @@
   gap: 8px;
 }
 
-.sfb-mini-code-btn {
+.sfb-mini-code-chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 38px;
-  padding: 5px 11px;
+  padding: 4px 5px 4px 10px;
   border-radius: 8px;
   border: 1.5px solid #ff8ec0;
   background: #180812;
   color: #ffffff;
+}
+
+.sfb-mini-code-chip code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #ffffff;
+  user-select: all;
+}
+
+.sfb-mini-code-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 3px 9px;
+  border-radius: 6px;
+  border: 1px solid #ff8ec0;
+  background: #b80f52;
+  color: #ffffff;
+  font-size: 0.78rem;
   font-weight: 800;
   cursor: pointer;
 }
 
 .sfb-mini-code-btn:hover,
 .sfb-mini-code-btn:focus-visible {
-  background: #b80f52;
+  background: #8c0a3d;
   border-color: #ffffff;
   outline: none;
 }

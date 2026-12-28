@@ -23,9 +23,9 @@
   }
 
   function highlightCodePill(btn) {
-    var row = btn.closest("tr");
-    if (!row) return;
-    var pill = row.querySelector("[data-code-text]");
+    var wrap = btn.closest("[data-code-wrap], tr");
+    if (!wrap) return;
+    var pill = wrap.querySelector("[data-code-text]");
     if (!pill || !window.getSelection) return;
     var range = document.createRange();
     range.selectNodeContents(pill);

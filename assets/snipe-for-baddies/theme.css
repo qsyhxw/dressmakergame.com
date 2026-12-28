@@ -957,4 +957,16 @@ body.snipe-for-baddies-theme {
   .sfb-table.sfb-table-compact {
     min-width: 0;
   }
+  .sfb-table.sfb-table-compact th,
+  .sfb-table.sfb-table-compact td {
+    padding: 8px 6px;
+    font-size: 0.84rem;
+  }
+  .sfb-table.sfb-table-compact .sfb-col-hide-sm {
+    display: none;
+  }
+  .sfb-copy-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
 }

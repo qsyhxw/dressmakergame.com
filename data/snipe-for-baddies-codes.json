@@ -16,7 +16,7 @@
     },
     {
       "code": "HUSCO",
-      "reward": "6,000 Cash (developer creator code)",
+      "reward": "6,000 Cash (community-reported developer code)",
       "reward_cash": 6000,
       "category": "Cash",
       "status": "active",
@@ -26,23 +26,23 @@
     },
     {
       "code": "BADDIES",
-      "reward": "Free Cash & Lucky Snipe starter bundle",
+      "reward": "Free Rewards (community-reported; exact amount unlisted)",
       "reward_cash": 0,
-      "category": "Bundle",
+      "category": "Rewards",
       "status": "active",
       "added": "2026-12-26",
       "expires_at": null,
-      "note": "Redeem right after spawning to accelerate early gun upgrades."
+      "note": "Community guides list this code as active for free in-game rewards."
     },
     {
       "code": "KING",
-      "reward": "Free Cash & Lucky Snipe bonus rewards",
+      "reward": "Free Rewards (community-reported; exact amount unlisted)",
       "reward_cash": 0,
-      "category": "Bundle",
+      "category": "Rewards",
       "status": "active",
       "added": "2026-12-26",
       "expires_at": null,
-      "note": "Stack with HUSCO and UPDATE4 before buying your first higher-dice sniper."
+      "note": "Community guides list this code as active for free in-game rewards."
     },
     {
       "code": "Christmas",
