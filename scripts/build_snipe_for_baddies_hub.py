@@ -398,15 +398,22 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, zones_cfg: dict, gp_cfg: dict, r
     metrics = zones_cfg["snapshot_metrics"]
 
     ref_date = ref_dt.date().isoformat()
+    data_updated = codes_cfg["updated"]
+    display_date = ref_date if ref_date <= data_updated else data_updated
+    overdue = is_review_overdue(codes_cfg, ref_dt)
     if active_codes:
         mini_btns = "\n".join(
             f'            <span class="sfb-mini-code-chip" data-code-wrap><code data-code-text>{html.escape(c["code"])}</code><button type="button" class="sfb-mini-code-btn" data-copy-code="{html.escape(c["code"])}" aria-label="Copy {html.escape(c["code"])}">Copy</button></span>'
             for c in active_codes
         )
-        codes_head_lbl = f"{len(active_codes)} Active Codes as of {ref_date}"
+        codes_head_lbl = (
+            f"{len(active_codes)} Listed Codes (re-check due after {codes_cfg['review_by']})"
+            if overdue
+            else f"{len(active_codes)} Active Codes as of {display_date}"
+        )
     else:
-        mini_btns = f'            <span>No active codes listed as of {html.escape(ref_date)}.</span>'
-        codes_head_lbl = f"0 Active Codes as of {ref_date}"
+        mini_btns = f'            <span>No active codes listed as of {html.escape(display_date)}.</span>'
+        codes_head_lbl = f"0 Active Codes as of {display_date}"
 
     lead_cards = []
     sub_cards = []
@@ -460,11 +467,17 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, zones_cfg: dict, gp_cfg: dict, r
         {
             "q": "What are the active Snipe for Baddies codes right now?",
             "a": (
-                f"There are {len(active_codes)} active codes listed as of {ref_date}: "
+                f"There are {len(active_codes)} codes last checked on {display_date} (scheduled re-check due after {codes_cfg['review_by']}): "
                 + ", ".join(c["code"] for c in active_codes)
                 + ". Open the Shop menu on the left side of the screen, scroll to the bottom Codes box, enter a code, and press REDEEM."
-                if active_codes
-                else f"No active codes are confirmed as of {ref_date}. Check the Codes page for the latest developer drops."
+                if (active_codes and overdue)
+                else (
+                    f"There are {len(active_codes)} active codes listed as of {display_date}: "
+                    + ", ".join(c["code"] for c in active_codes)
+                    + ". Open the Shop menu on the left side of the screen, scroll to the bottom Codes box, enter a code, and press REDEEM."
+                    if active_codes
+                    else f"No active codes are confirmed as of {display_date}. Check the Codes page for the latest developer drops."
+                )
             ),
         },
         {
@@ -596,6 +609,8 @@ def build_hub(pages_cfg: dict, codes_cfg: dict, zones_cfg: dict, gp_cfg: dict, r
 def build_codes(pages_cfg: dict, codes_cfg: dict, ref_dt: dt.datetime) -> str:
     page = next(p for p in pages_cfg["pages"] if p["slug"] == "codes")
     ref_date = ref_dt.date().isoformat()
+    data_updated = codes_cfg["updated"]
+    display_date = ref_date if ref_date <= data_updated else data_updated
     active_codes, expired_codes = split_codes(codes_cfg, ref_dt)
     overdue = is_review_overdue(codes_cfg, ref_dt)
     cash_codes = [c for c in active_codes if int(c.get("reward_cash", 0)) > 0]
@@ -620,7 +635,7 @@ def build_codes(pages_cfg: dict, codes_cfg: dict, ref_dt: dt.datetime) -> str:
         )
     if not rows:
         rows.append(
-            f'          <tr><td colspan="4" class="sfb-table-empty">No active Snipe for Baddies codes are listed as of {html.escape(ref_date)}. Check back after the next developer event.</td></tr>'
+            f'          <tr><td colspan="4" class="sfb-table-empty">No active Snipe for Baddies codes are listed as of {html.escape(display_date)}. Check back after the next developer event.</td></tr>'
         )
 
     exp_rows = []
@@ -635,11 +650,11 @@ def build_codes(pages_cfg: dict, codes_cfg: dict, ref_dt: dt.datetime) -> str:
         )
     if not exp_rows:
         exp_rows.append(
-            f'          <tr><td colspan="4" class="sfb-table-empty">No expired codes recorded on or before {html.escape(ref_date)}.</td></tr>'
+            f'          <tr><td colspan="4" class="sfb-table-empty">No expired codes recorded on or before {html.escape(display_date)}.</td></tr>'
         )
 
     review_banner = (
-        f'    <p><strong>Scheduled re-check notice:</strong> The listed codes passed their {html.escape(codes_cfg["review_by"])} scheduled check window; redeem them in-game and confirm active rewards before spending Cash.</p>\n'
+        f'    <p><strong>Scheduled re-check notice:</strong> The listed codes were last verified on {html.escape(data_updated)} and passed their {html.escape(codes_cfg["review_by"])} review window; confirm rewards in-game before spending Cash.</p>\n'
         if overdue
         else ""
     )
@@ -657,20 +672,20 @@ def build_codes(pages_cfg: dict, codes_cfg: dict, ref_dt: dt.datetime) -> str:
     )
 
     if not active_codes:
-        lead_text = f"0 active codes are listed as of {ref_date}. Bookmark this page or claim the in-game Free Chest and Daily Gifts below while waiting for the next developer code drop."
-        cash_faq_ans = f"No active codes are listed as of {ref_date} (0 Cash currently available from codes). Use the Free Chest, Gifts, and Daily Quests below for free Cash until the next update code drops."
+        lead_text = f"0 active codes are listed as of {display_date}. Bookmark this page or claim the in-game Free Chest and Daily Gifts below while waiting for the next developer code drop."
+        cash_faq_ans = f"No active codes are listed as of {display_date} (0 Cash currently available from codes). Use the Free Chest, Gifts, and Daily Quests below for free Cash until the next update code drops."
     else:
         cash_parts = ", ".join(f"{c['code']} ({int(c['reward_cash']):,} Cash)" for c in cash_codes)
         other_names = ", ".join(c["code"] for c in other_codes)
         if cash_codes and other_codes:
-            lead_text = f"{len(active_codes)} active codes listed as of {ref_date} ({total_confirmed_cash:,} community-reported Cash from {len(cash_codes)} Cash codes plus {len(other_codes)} additional free-reward codes). Redeem them before training so you can skip starter guns faster."
-            cash_faq_ans = f"As of {ref_date}, community-reported Cash totals {total_confirmed_cash:,} Cash across {cash_parts}, while {other_names} are listed for additional free rewards with unlisted exact amounts."
+            lead_text = f"{len(active_codes)} active codes listed as of {display_date} ({total_confirmed_cash:,} community-reported Cash from {len(cash_codes)} Cash codes plus {len(other_codes)} additional free-reward codes). Redeem them before training so you can skip starter guns faster."
+            cash_faq_ans = f"As of {display_date}, community-reported Cash totals {total_confirmed_cash:,} Cash across {cash_parts}, while {other_names} are listed for additional free rewards with unlisted exact amounts."
         elif cash_codes:
-            lead_text = f"{len(active_codes)} active code(s) listed as of {ref_date} ({total_confirmed_cash:,} community-reported Cash). Redeem before training to speed up early Gun Shop upgrades."
-            cash_faq_ans = f"As of {ref_date}, active Cash codes total {total_confirmed_cash:,} Cash from {cash_parts}."
+            lead_text = f"{len(active_codes)} active code(s) listed as of {display_date} ({total_confirmed_cash:,} community-reported Cash). Redeem before training to speed up early Gun Shop upgrades."
+            cash_faq_ans = f"As of {display_date}, active Cash codes total {total_confirmed_cash:,} Cash from {cash_parts}."
         else:
-            lead_text = f"{len(active_codes)} active free-reward code(s) listed as of {ref_date}. Redeem inside Shop -> Codes to claim free in-game rewards."
-            cash_faq_ans = f"As of {ref_date}, {len(active_codes)} active code(s) ({other_names}) are listed for free rewards, with no fixed Cash amount confirmed."
+            lead_text = f"{len(active_codes)} active free-reward code(s) listed as of {display_date}. Redeem inside Shop -> Codes to claim free in-game rewards."
+            cash_faq_ans = f"As of {display_date}, {len(active_codes)} active code(s) ({other_names}) are listed for free rewards, with no fixed Cash amount confirmed."
 
     expired_example = expired_codes[0]["code"] if expired_codes else "older holiday codes"
     faqs = [
@@ -699,16 +714,16 @@ def build_codes(pages_cfg: dict, codes_cfg: dict, ref_dt: dt.datetime) -> str:
         f"{crumb_html}\n"
         '  <div class="sfb-page-head">\n'
         "    <h1>Snipe for Baddies Codes (December 2026)</h1>\n"
-        f'    <p class="sfb-byline">DressmakerGame.com &middot; Updated {html.escape(ref_date)} &middot; {html.escape(codes_cfg["patch"])}</p>\n'
+        f'    <p class="sfb-byline">DressmakerGame.com &middot; Updated {html.escape(display_date)} &middot; {html.escape(codes_cfg["patch"])}</p>\n'
         f'    <p class="sfb-lead">{html.escape(lead_text)}</p>\n'
         "  </div>\n"
         '  <div class="sfb-answer-box">\n'
-        f'    <p><strong>{len(active_codes)} active codes &middot; updated {html.escape(ref_date)}</strong> (next review by {html.escape(codes_cfg["review_by"])}).</p>\n'
+        f'    <p><strong>{len(active_codes)} active codes &middot; updated {html.escape(display_date)}</strong> (next review by {html.escape(codes_cfg["review_by"])}).</p>\n'
         f"{review_banner}"
         '    <div class="sfb-controls">\n'
         '      <div class="sfb-field">\n'
         '        <label for="sfb-code-search">Filter codes or rewards</label>\n'
-        '        <input id="sfb-code-search" type="search" placeholder="Type UPDATE4, Cash, or HUSCO...">\n'
+        '        <input id="sfb-code-search" type="search" placeholder="Filter by code name or reward...">\n'
         "      </div>\n"
         "    </div>\n"
         f'    <p id="sfb-codes-count" class="sfb-count-line" aria-live="polite">Showing {len(active_codes)} of {len(active_codes)} active codes.</p>\n'
@@ -907,7 +922,7 @@ def build_how_to_play(pages_cfg: dict, zones_cfg: dict) -> str:
         '  <section id="common-mistakes" class="sfb-section sfb-prose">\n'
         "    <h2>4 Common Beginner Mistakes to Avoid</h2>\n"
         "    <ul>\n"
-        '      <li><strong>Burning Lucky Snipes in Farm:</strong> Save your free Lucky Snipes (such as Invite a Friend bonuses) until you unlock Forest or higher so the guaranteed Gold+ Huge catch generates significantly higher $/s than early Farm targets.</li>\n'
+        '      <li><strong>Burning Lucky Snipes in Farm:</strong> Save your free Lucky Snipes (such as Invite a Friend bonuses) until you unlock Forest or higher zones, so the guaranteed Gold-or-better, HUGE-or-bigger catch applies to higher-biome baddies instead of starter Farm targets.</li>\n'
         '      <li><strong>Skipping Gun Shop upgrades:</strong> Each new sniper adds more Luck Dice per shot. Holding Cash for a cosmetic fence upgrade before buying your next gun slows your entire progression.</li>\n'
         '      <li><strong>Ignoring Daily Lobby Secrets:</strong> Since Update 2, finding the Hidden Wall, Golden Star, and Ghost in the lobby grants a daily bonus on your next catch. See all three in our <a href="/snipe-for-baddies/zones-and-updates/#lobby-secrets">Zones &amp; Secrets guide</a>.</li>\n'
         '      <li><strong>Confusing Luck passes with early value:</strong> Buying Luck x4 before unlocking mid-tier biomes wastes Robux compared to <a href="/snipe-for-baddies/gamepasses-and-upgrades/?preset=starter">x2 Cash + x2 Range (278 R$)</a>.</li>\n'
@@ -1638,7 +1653,7 @@ def run_self_test(pages_cfg: dict, codes_cfg: dict, zones_cfg: dict, gp_cfg: dic
     assert len(e_dec25) == 0, f"Unexpected expired codes on Dec 25: {[c['code'] for c in e_dec25]}"
     html_dec25 = build_codes(pages_cfg, codes_cfg, dt_dec25)
     assert "updated 2026-12-25" in html_dec25 and "6,000 Cash" in html_dec25
-    assert "HUSCO" not in html_dec25.split('<div class="sfb-controls">')[0], "Future code HUSCO leaked into Dec 25 lead/JSON-LD"
+    assert "HUSCO" not in html_dec25, "Future code HUSCO leaked anywhere into Dec 25 HTML"
     assert "BADDIES" not in html_dec25 and "KING" not in html_dec25, "Future Dec 26 codes leaked into Dec 25 HTML"
 
     # 2. As-of updated date (2026-12-28): 4 active codes (12,000 Cash), 1 expired (Christmas)
@@ -1650,11 +1665,14 @@ def run_self_test(pages_cfg: dict, codes_cfg: dict, zones_cfg: dict, gp_cfg: dic
     assert "12,000" in html_now and "UPDATE4" in html_now and "HUSCO" in html_now
     assert "Lucky Snipe starter bundle" not in html_now, "Unverified Lucky Snipe bundle claim leaked"
 
-    # 3. Overdue review_by check (2027-01-12 > 2027-01-11)
+    # 3. Overdue review_by check (2027-01-12 > 2027-01-11): must NOT fabricate Updated 2027-01-12, and hub must show re-check notice
     dt_over = parse_iso_end("2027-01-12")
     assert is_review_overdue(codes_cfg, dt_over), "Overdue review_by check failed"
     html_over = build_codes(pages_cfg, codes_cfg, dt_over)
     assert "Scheduled re-check notice" in html_over, "Overdue banner missing in rendered codes HTML"
+    assert "Updated 2026-12-28" in html_over and "Updated 2027-01-12" not in html_over, "Overdue replay fabricated future Updated date"
+    hub_over = build_hub(pages_cfg, codes_cfg, zones_cfg, gp_cfg, dt_over)
+    assert "re-check due after 2027-01-11" in hub_over, "Hub mini-codes header missed overdue re-check notice"
 
     # 4. Zero-active-codes fallback check across table, lead, FAQ, and JSON-LD (zero contradiction)
     zero_cfg = json.loads(json.dumps(codes_cfg))

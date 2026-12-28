@@ -113,7 +113,7 @@
         if (ok) shown += 1;
       });
       if (emptyRow) {
-        emptyRow.hidden = shown > 0;
+        emptyRow.hidden = rows.length === 0 || shown > 0;
       }
       if (countEl) {
         countEl.textContent = "Showing " + shown + " of " + rows.length + " active codes.";
