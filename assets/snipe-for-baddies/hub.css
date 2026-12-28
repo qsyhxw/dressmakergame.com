@@ -1,0 +1,522 @@
+/* Snipe for Baddies Hub Layout — Full-Bleed Crimson Sniper Scope Hero + Asymmetric 2+4 Task Matrix (SOP v3.48) */
+
+.sfb-hub-main {
+  width: 100%;
+  margin: 0;
+  padding: 0 0 40px;
+}
+
+/* Full-Bleed Crimson Scope Hero */
+.sfb-hero-band {
+  width: 100%;
+  background:
+    radial-gradient(circle at 82% 24%, rgba(255, 77, 148, 0.28), transparent 44%),
+    linear-gradient(135deg, #180812 0%, #2a0d1f 58%, #160710 100%);
+  color: #ffffff;
+  border-bottom: 3px solid #1b0f1a;
+}
+
+.sfb-hero-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 18px 30px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.sfb-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #38142b;
+  border: 1.5px solid var(--sfb-scope-pink);
+  color: #ffe4f0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+}
+
+.sfb-hero-copy h1 {
+  margin: 0 0 10px;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.sfb-hero-status {
+  margin: 0 0 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffd9ea;
+}
+
+.sfb-hero-status span {
+  white-space: nowrap;
+}
+
+.sfb-hero-desc {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.58;
+  color: #fff0f6;
+  max-width: 60ch;
+}
+
+.sfb-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.sfb-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+  background: #b80f52;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.94rem;
+  text-decoration: none;
+  box-shadow: 3px 3px 0 #090307;
+}
+
+.sfb-hero-cta:hover,
+.sfb-hero-cta:focus-visible {
+  background: #8c0a3d;
+  color: #ffffff;
+  outline: 2px solid #ffe4f0;
+  outline-offset: 2px;
+}
+
+.sfb-hero-cta-alt {
+  background: #fff0f6;
+  color: #180812;
+  border-color: #ff6ba8;
+}
+
+.sfb-hero-cta-alt:hover,
+.sfb-hero-cta-alt:focus-visible {
+  background: #ffffff;
+  color: #180812;
+}
+
+/* Hero Live Active Codes Mini Strip (Instant Answer Above the Fold) */
+.sfb-hero-codes {
+  background: #291020;
+  border: 2px solid #ff6ba8;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.sfb-hero-codes-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #ffe4f0;
+}
+
+.sfb-hero-codes-head a {
+  color: #ffd1e6;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.sfb-hero-codes-head a:hover {
+  text-decoration: underline;
+}
+
+.sfb-mini-code-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sfb-mini-code-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1.5px solid #ff8ec0;
+  background: #180812;
+  color: #ffffff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.sfb-mini-code-btn:hover,
+.sfb-mini-code-btn:focus-visible {
+  background: #b80f52;
+  border-color: #ffffff;
+  outline: none;
+}
+
+.sfb-mini-code-btn.is-copied {
+  background: #14532d;
+  border-color: #86efac;
+}
+
+/* Hero Visual Column */
+.sfb-hero-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sfb-scope-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid #ff6ba8;
+  box-shadow: 5px 5px 0 #090307;
+  background: #10050c;
+}
+
+.sfb-scope-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.sfb-hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.sfb-metric-chip {
+  background: #291020;
+  border: 1.5px solid #8a3a65;
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+.sfb-metric-num {
+  display: block;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: 1.15rem;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.sfb-metric-lbl {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #f3c4dc;
+}
+
+/* Hub Content Wrapper */
+.sfb-hub-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 18px 0;
+}
+
+/* Asymmetric 2 + 4 Hub Task Entries */
+.sfb-hub-section {
+  margin: 26px 0;
+}
+
+.sfb-hub-section > h2 {
+  margin: 0 0 14px;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  color: var(--sfb-ink);
+}
+
+.sfb-entries-lead {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.sfb-entries-sub {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sfb-entry-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  background: #ffffff;
+  border: 2px solid var(--sfb-line);
+  border-radius: var(--sfb-radius);
+  box-shadow: var(--sfb-shadow);
+  text-decoration: none;
+  color: var(--sfb-ink);
+  min-width: 0;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+.sfb-entry-card:hover,
+.sfb-entry-card:focus-visible {
+  background: var(--sfb-pale);
+  transform: translate(-2px, -2px);
+  outline: 2px solid var(--sfb-accent);
+}
+
+.sfb-entry-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sfb-entry-card-top img {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  border: 2px solid var(--sfb-line);
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--sfb-pale);
+}
+
+.sfb-entry-card h3 {
+  margin: 0;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: 1.08rem;
+  color: var(--sfb-ink);
+  line-height: 1.25;
+}
+
+.sfb-entry-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--sfb-muted);
+  flex: 1;
+}
+
+.sfb-entry-cta {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--sfb-accent);
+}
+
+/* Badge Progress Grid */
+.sfb-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sfb-badge-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #ffffff;
+  border: 2px solid var(--sfb-line);
+  border-radius: var(--sfb-radius);
+  box-shadow: var(--sfb-shadow);
+  min-width: 0;
+}
+
+.sfb-badge-card img {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  border: 2px solid var(--sfb-line);
+  flex-shrink: 0;
+}
+
+.sfb-badge-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.sfb-badge-info strong {
+  display: block;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: 0.98rem;
+  color: var(--sfb-ink);
+}
+
+.sfb-badge-info span {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--sfb-muted);
+}
+
+.sfb-badge-stat {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--sfb-accent-dark);
+}
+
+/* Latest Updates Banners */
+.sfb-update-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sfb-update-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid var(--sfb-line);
+  border-radius: var(--sfb-radius);
+  box-shadow: var(--sfb-shadow);
+  text-decoration: none;
+  color: var(--sfb-ink);
+}
+
+.sfb-update-card:hover,
+.sfb-update-card:focus-visible {
+  background: var(--sfb-pale);
+  outline: 2px solid var(--sfb-accent);
+}
+
+.sfb-update-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 2px solid var(--sfb-line);
+  display: block;
+}
+
+.sfb-update-body {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.sfb-update-date {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--sfb-accent);
+}
+
+.sfb-update-body h3 {
+  margin: 0;
+  font-family: "NunitoDisplay", "Segoe UI", sans-serif;
+  font-size: 1.05rem;
+  color: var(--sfb-ink);
+}
+
+.sfb-update-body p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--sfb-muted);
+}
+
+@media (max-width: 960px) {
+  .sfb-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px 16px 24px;
+  }
+  .sfb-entries-sub {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sfb-badge-grid,
+  .sfb-update-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .sfb-entries-lead,
+  .sfb-entries-sub,
+  .sfb-badge-grid,
+  .sfb-update-grid {
+    grid-template-columns: 1fr;
+  }
+  .sfb-hero-inner {
+    padding: 14px 14px 16px;
+    gap: 12px;
+  }
+  .sfb-hero-kicker {
+    margin-bottom: 6px;
+    font-size: 0.78rem;
+  }
+  .sfb-hero-copy h1 {
+    font-size: 1.52rem;
+    margin-bottom: 6px;
+  }
+  .sfb-hero-status {
+    margin-bottom: 8px;
+    font-size: 0.84rem;
+    gap: 4px 8px;
+  }
+  .sfb-hero-desc {
+    font-size: 0.9rem;
+    line-height: 1.48;
+    margin-bottom: 10px;
+  }
+  .sfb-hero-actions {
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+  .sfb-hero-cta {
+    padding: 8px 14px;
+    font-size: 0.88rem;
+  }
+  .sfb-hero-codes {
+    padding: 9px 11px;
+  }
+  .sfb-hero-codes-head {
+    margin-bottom: 6px;
+    font-size: 0.82rem;
+  }
+  .sfb-hero-visual {
+    gap: 8px;
+  }
+  .sfb-scope-frame img {
+    max-height: 126px;
+  }
+  .sfb-hero-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .sfb-metric-chip {
+    padding: 6px 6px;
+  }
+  .sfb-metric-num {
+    font-size: 0.96rem;
+  }
+  .sfb-metric-lbl {
+    font-size: 0.72rem;
+  }
+  .sfb-hub-wrap {
+    padding: 16px 14px 0;
+  }
+  .sfb-hub-section {
+    margin: 18px 0;
+  }
+}

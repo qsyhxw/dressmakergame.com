@@ -1,0 +1,125 @@
+{
+  "game": "Snipe for Baddies",
+  "updated": "2026-12-28",
+  "total_all_passes_robux": 1624,
+  "gamepasses": [
+    {
+      "id": "2107607440",
+      "name": "x2 Cash",
+      "short_label": "x2 Cash",
+      "price_robux": 129,
+      "tier": "S",
+      "role": "Permanent 2x passive income from every placed baddie",
+      "icon": "/assets/snipe-for-baddies/icons/gp-x2-cash.webp",
+      "verdict": "Best first purchase. Lowest Robux price and doubles every base payout toward expensive snipers and slot upgrades."
+    },
+    {
+      "id": "2109178453",
+      "name": "x2 Range",
+      "short_label": "x2 Range",
+      "price_robux": 149,
+      "tier": "S",
+      "role": "Doubles range gains on training dummies",
+      "icon": "/assets/snipe-for-baddies/icons/gp-x2-range.webp",
+      "verdict": "Cuts the grind to 75K+ range gates (Snow through Fruit) in half. Pairs with x2 Cash for the 278 R$ Starter combo."
+    },
+    {
+      "id": "2113181851",
+      "name": "Auto Snipe",
+      "short_label": "Auto Snipe",
+      "price_robux": 249,
+      "tier": "A",
+      "role": "Automated target firing for hands-free farming",
+      "icon": "/assets/snipe-for-baddies/icons/gp-auto-snipe.webp",
+      "verdict": "Strong quality-of-life pass for AFK index hunting and rolling Rainbow/Celestial catches during weather events."
+    },
+    {
+      "id": "2128951560",
+      "name": "+4 PLACE BADDIES",
+      "short_label": "+4 Base Slots",
+      "price_robux": 299,
+      "tier": "A",
+      "role": "Adds 4 extra placement slots inside your base",
+      "icon": "/assets/snipe-for-baddies/icons/gp-plus4-baddies.webp",
+      "verdict": "High late-game multiplier once your base is stocked with high-$/s Rainbow, Gold, or Meteor baddies."
+    },
+    {
+      "id": "2129519487",
+      "name": "Luck ×2",
+      "short_label": "Luck x2",
+      "price_robux": 299,
+      "tier": "B",
+      "role": "Doubles Luck Dice odds on every snipe",
+      "icon": "/assets/snipe-for-baddies/icons/gp-luck-x2.webp",
+      "verdict": "Useful for mid-to-late index completion, but upgrade your in-game sniper first since better guns add more dice for free."
+    },
+    {
+      "id": "2130613773",
+      "name": "Luck ×4",
+      "short_label": "Luck x4",
+      "price_robux": 499,
+      "tier": "B",
+      "role": "Quadruples Luck Dice odds for endgame rarity hunting",
+      "icon": "/assets/snipe-for-baddies/icons/gp-luck-x4.webp",
+      "verdict": "Most expensive pass (499 R$). Worth considering only if you are chasing Godly, Infinity, or the Master Baddie badge."
+    }
+  ],
+  "verified_guns": [
+    {
+      "name": "Lip Liner",
+      "stage": "Early Game (Launch)",
+      "cost_label": "Early Gun Shop tier",
+      "source_tag": "Community-reported",
+      "notes": "Starter beauty-themed sniper progression step for Farm and Forest."
+    },
+    {
+      "name": "Bubblegum Pump",
+      "stage": "Early-Mid Game (Launch)",
+      "cost_label": "Early-mid Gun Shop tier",
+      "source_tag": "Community-reported",
+      "notes": "Adds extra Luck Dice capacity before unlocking Savanna and Jungle targets."
+    },
+    {
+      "name": "Glass Hunter",
+      "stage": "Mid Game (Launch)",
+      "cost_label": "$600K Cash",
+      "source_tag": "Verified in-game unlock popup",
+      "notes": "Confirmed at $600K in the Gun Shop unlock alert around the Snow (75K Range) milestone."
+    },
+    {
+      "name": "Toxic Manicure",
+      "stage": "Mid-Late Game (Launch)",
+      "cost_label": "Higher Gun Shop tier",
+      "source_tag": "Community-reported",
+      "notes": "Higher-dice progression rifle used to roll rarer base-map mutations."
+    },
+    {
+      "name": "Golden Muse",
+      "stage": "Update 4 (Myth Zone)",
+      "cost_label": "Myth zone sniper",
+      "source_tag": "Official Update 4 notes",
+      "notes": "One of 4 official Update 4 snipers tuned for Olympus Myth zone hunts."
+    },
+    {
+      "name": "Medusa Gaze",
+      "stage": "Update 4 (Myth Zone)",
+      "cost_label": "Myth zone sniper",
+      "source_tag": "Official Update 4 notes",
+      "notes": "Second Myth zone rifle added in the December 25, 2026 Update 4 release."
+    },
+    {
+      "name": "Mango Gloss",
+      "stage": "Update 4 (Fruit Zone)",
+      "cost_label": "Fruit zone sniper",
+      "source_tag": "Official Update 4 notes",
+      "notes": "Tropical Fruit zone sniper built for endgame dice rolls."
+    },
+    {
+      "name": "Kiwi Crush",
+      "stage": "Update 4 (Fruit Zone)",
+      "cost_label": "Fruit zone sniper",
+      "source_tag": "Official Update 4 notes",
+      "notes": "Top Update 4 Fruit zone rifle paired with Infinity Tutti hunts."
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "game": "Snipe for Baddies",
+  "updated": "2026-12-28",
+  "live_zone_count": 16,
+  "upcoming_zone_count": 1,
+  "snapshot_metrics": {
+    "playing": "2,512",
+    "visits": "764,738",
+    "approval": "97.7%",
+    "new_players_24h": "68,811",
+    "snapshot_utc": "2026-12-28 06:50 UTC"
+  },
+  "zones": [
+    {
+      "id": "farm",
+      "order": 1,
+      "name": "Farm",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rookie-baddie.webp",
+      "highlights": "Starter hunting zone; teaches scope aiming, Luck Dice rolls, and base placement.",
+      "key_targets": "Base Farm roster + 1 hidden Mystery silhouette"
+    },
+    {
+      "id": "forest",
+      "order": 2,
+      "name": "Forest",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rookie-baddie.webp",
+      "highlights": "First range gate after Farm; Shop For You offers +110 Range shortcut to reach Forest.",
+      "key_targets": "Base Forest roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "savanna",
+      "order": 3,
+      "name": "Savanna",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rare-catch.webp",
+      "highlights": "Open sightlines for faster rapid-fire loops once you upgrade past starter snipers.",
+      "key_targets": "Base Savanna roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "jungle",
+      "order": 4,
+      "name": "Jungle",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rare-catch.webp",
+      "highlights": "Mid-early cash ramp zone where Golden and Ruby mutations start funding multi-slot base upgrades.",
+      "key_targets": "Base Jungle roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "desert",
+      "order": 5,
+      "name": "Desert",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rare-catch.webp",
+      "highlights": "Halfway mark of the original 10 launch biomes; pairs well with Golden Hour weather.",
+      "key_targets": "Base Desert roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "snow",
+      "order": 6,
+      "name": "Snow",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rainbow-baddie.webp",
+      "highlights": "Requires 75K Range (verified from in-game progress bar); home to winter-themed hunts and Snowfall weather.",
+      "key_targets": "Base Snow roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "swamp",
+      "order": 7,
+      "name": "Swamp",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-ultra-rare.webp",
+      "highlights": "Upper-tier launch biome where mid-game snipers like Glass Hunter ($600K) pay off with extra Luck Dice.",
+      "key_targets": "Base Swamp roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "ocean",
+      "order": 8,
+      "name": "Ocean",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-ultra-rare.webp",
+      "highlights": "High-cash aquatic tier leading into late-launch index completion.",
+      "key_targets": "Base Ocean roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "deep-sea",
+      "order": 9,
+      "name": "Deep Sea",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-index-collector.webp",
+      "highlights": "Penultimate launch biome before Dino; high $/s yields for Rainbow and Colossal rolls.",
+      "key_targets": "Base Deep Sea roster + 1 Mystery silhouette"
+    },
+    {
+      "id": "dino",
+      "order": 10,
+      "name": "Dino",
+      "release_key": "launch",
+      "release_label": "Launch (Base 10)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/badge-master-baddie.webp",
+      "highlights": "Final biome of the original 10-biome launch map; gateway to post-launch expansion zones.",
+      "key_targets": "Base Dino roster + 10th launch Mystery silhouette"
+    },
+    {
+      "id": "volcano",
+      "order": 11,
+      "name": "Volcano",
+      "release_key": "update-2",
+      "release_label": "Update 2 (Dec 11, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update2.webp",
+      "highlights": "Lava rivers, smoking volcano, Lava training dummy, new fence tier, and Lava Trail index reward.",
+      "key_targets": "12 baddies + 1 Mystery + Celestial Phenixa, the Eternal Phoenix (1 in 2,000,000)"
+    },
+    {
+      "id": "sakura",
+      "order": 12,
+      "name": "Sakura",
+      "release_key": "update-2",
+      "release_label": "Update 2 (Dec 11, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update2.webp",
+      "highlights": "Cherry blossom trees, giant pagoda, Blossom training dummy, zone snipers, and Blossom Trail.",
+      "key_targets": "12 baddies + 1 Mystery baddie (paired with Update 2 Celestial tier)"
+    },
+    {
+      "id": "robot-city",
+      "order": 13,
+      "name": "Robot City",
+      "release_key": "update-3",
+      "release_label": "Update 3 (Dec 16, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update3.webp",
+      "highlights": "Neon towers, holograms, and arcade lights with new zone snipers, dice, dummies, and trails.",
+      "key_targets": "Android maids, hologram idols, laser valkyries, and Rogue AI"
+    },
+    {
+      "id": "kingdom",
+      "order": 14,
+      "name": "Kingdom",
+      "release_key": "update-3",
+      "release_label": "Update 3 (Dec 16, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update3.webp",
+      "highlights": "Fairy-tale castle and royal gardens introduced alongside Low Graphics mode and My Stats.",
+      "key_targets": "Princesses, warrior queens, Dark Queen, and Godly Queen of Queens"
+    },
+    {
+      "id": "myth",
+      "order": 15,
+      "name": "Myth",
+      "release_key": "update-4",
+      "release_label": "Update 4 (Dec 25, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update4.webp",
+      "highlights": "Marble temples of Olympus where lightning strikes turn baddies to GOLD; unlocks Olympus Trail.",
+      "key_targets": "Olympus goddesses; Golden Muse & Medusa Gaze snipers"
+    },
+    {
+      "id": "fruit",
+      "order": 16,
+      "name": "Fruit",
+      "release_key": "update-4",
+      "release_label": "Update 4 (Dec 25, 2026)",
+      "status_key": "live",
+      "status_label": "Live",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update4.webp",
+      "highlights": "Tropical island with juice waterfalls and smoothie bars; catch falling fruit for bonus Cash and unlock Juice Trail.",
+      "key_targets": "Infinity rarity Tutti, the Tutti Frutti Goddess; Mango Gloss & Kiwi Crush snipers"
+    },
+    {
+      "id": "doki-doki",
+      "order": 17,
+      "name": "Doki Doki",
+      "release_key": "doki-doki",
+      "release_label": "Event (Jan 2, 2027 19:00 UTC)",
+      "status_key": "upcoming",
+      "status_label": "Upcoming Jan 2",
+      "icon": "/assets/snipe-for-baddies/icons/zone-doki-doki.webp",
+      "highlights": "Officially scheduled Literature Club collaboration zone opening January 2, 2027 at 19:00 UTC.",
+      "key_targets": "4 iconic characters: Monika, Sayori, Yuri, and Natsuki"
+    }
+  ],
+  "rarities": [
+    { "tier": "Rare Catch", "odds": "At least 1 in 25,000", "added_in": "Launch", "signature": "Unlocks Rare catch Roblox badge" },
+    { "tier": "Ultra Rare", "odds": "At least 1 in 1,000,000", "added_in": "Launch", "signature": "Unlocks Ultra rare baddie Roblox badge" },
+    { "tier": "Celestial", "odds": "1 in 2,000,000", "added_in": "Update 2 (Dec 11, 2026)", "signature": "Phenixa, the Eternal Phoenix" },
+    { "tier": "Godly", "odds": "Rarer than Celestial (exact rate unlisted)", "added_in": "Update 3 (Dec 16, 2026)", "signature": "Queen of Queens (Kingdom)" },
+    { "tier": "Infinity", "odds": "Highest rarity tier (exact rate unlisted)", "added_in": "Update 4 (Dec 25, 2026)", "signature": "Tutti, the Tutti Frutti Goddess (Fruit)" }
+  ],
+  "lobby_secrets": [
+    {
+      "name": "Hidden Wall",
+      "reward": "Daily bonus on your next catch + 1/3 progress toward Secret Hunter",
+      "tip": "Check the perimeter walls around the main lobby courtyard each daily reset."
+    },
+    {
+      "name": "Golden Star",
+      "reward": "Daily bonus on your next catch + 1/3 progress toward Secret Hunter",
+      "tip": "Scan elevated ledges and roof trims around the hub plazas after spawning."
+    },
+    {
+      "name": "Lobby Ghost",
+      "reward": "Daily bonus on your next catch + completes all 3 for SECRET HUNTER badge & Rainbow Trail",
+      "tip": "Inspect shaded corners and behind lobby structures; official Update 2 notes confirm all 3 refresh daily."
+    }
+  ],
+  "badges": [
+    {
+      "id": "2074244623901022",
+      "name": "Rookie baddie",
+      "requirement": "Catch your first baddie",
+      "awarded_total": 332466,
+      "awarded_24h": 68811,
+      "win_rate_pct": "100.0%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rookie-baddie.webp"
+    },
+    {
+      "id": "1852801268699141",
+      "name": "Rare catch",
+      "requirement": "Catch a baddie that is at least 1/25,000",
+      "awarded_total": 227654,
+      "awarded_24h": 49242,
+      "win_rate_pct": "100.0%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rare-catch.webp"
+    },
+    {
+      "id": "797153659826594",
+      "name": "Ultra rare baddie",
+      "requirement": "Catch a baddie that is at least 1/1,000,000",
+      "awarded_total": 177828,
+      "awarded_24h": 40180,
+      "win_rate_pct": "98.7%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-ultra-rare.webp"
+    },
+    {
+      "id": "114485400142739",
+      "name": "Rainbow Baddie",
+      "requirement": "Catch your first Rainbow mutation baddie",
+      "awarded_total": 176141,
+      "awarded_24h": 39275,
+      "win_rate_pct": "96.4%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rainbow-baddie.webp"
+    },
+    {
+      "id": "1472574989617322",
+      "name": "Index Collector",
+      "requirement": "Finish one complete zone Index",
+      "awarded_total": 10155,
+      "awarded_24h": 2659,
+      "win_rate_pct": "6.5%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-index-collector.webp"
+    },
+    {
+      "id": "1374144516686361",
+      "name": "Master Baddie",
+      "requirement": "Finish the entire Baddies Index across all zones",
+      "awarded_total": 47,
+      "awarded_24h": 14,
+      "win_rate_pct": "0.0%",
+      "icon": "/assets/snipe-for-baddies/icons/badge-master-baddie.webp"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "game": "Snipe for Baddies",
+  "updated": "2026-12-28",
+  "patch": "Update 4 (Myth & Fruit)",
+  "review_by": "2027-01-11",
+  "codes": [
+    {
+      "code": "UPDATE4",
+      "reward": "6,000 Cash (community-reported Update 4 drop)",
+      "reward_cash": 6000,
+      "category": "Cash",
+      "status": "active",
+      "added": "2026-12-25",
+      "expires_at": null,
+      "note": "Released alongside the Update 4 Myth & Fruit expansion."
+    },
+    {
+      "code": "HUSCO",
+      "reward": "6,000 Cash (developer creator code)",
+      "reward_cash": 6000,
+      "category": "Cash",
+      "status": "active",
+      "added": "2026-12-26",
+      "expires_at": null,
+      "note": "Named after lead developer group husco2_mm2."
+    },
+    {
+      "code": "BADDIES",
+      "reward": "Free Cash & Lucky Snipe starter bundle",
+      "reward_cash": 0,
+      "category": "Bundle",
+      "status": "active",
+      "added": "2026-12-26",
+      "expires_at": null,
+      "note": "Redeem right after spawning to accelerate early gun upgrades."
+    },
+    {
+      "code": "KING",
+      "reward": "Free Cash & Lucky Snipe bonus rewards",
+      "reward_cash": 0,
+      "category": "Bundle",
+      "status": "active",
+      "added": "2026-12-26",
+      "expires_at": null,
+      "note": "Stack with HUSCO and UPDATE4 before buying your first higher-dice sniper."
+    },
+    {
+      "code": "Christmas",
+      "reward": "Holiday event freebies",
+      "reward_cash": 0,
+      "category": "Event",
+      "status": "expired",
+      "added": "2026-12-20",
+      "expires_at": "2026-12-27",
+      "note": "Reported expired after the Update 4 holiday cycle."
+    }
+  ]
+}

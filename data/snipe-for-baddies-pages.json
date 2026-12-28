@@ -1,0 +1,209 @@
+{
+  "game": "Snipe for Baddies",
+  "slug": "snipe-for-baddies",
+  "hub_url": "/snipe-for-baddies/",
+  "site_origin": "https://dressmakergame.com",
+  "updated": "2026-12-28",
+  "version_label": "Update 4 (Myth & Fruit)",
+  "roblox_url": "https://www.roblox.com/games/95157313540507/Snipe-For-Baddies",
+  "roblox_group_url": "https://www.roblox.com/communities/15628272",
+  "contact_email": "contact@dressmakergame.com",
+  "nav": [
+    { "slug": "hub", "label": "Overview", "href": "/snipe-for-baddies/" },
+    { "slug": "codes", "label": "Codes", "href": "/snipe-for-baddies/codes/" },
+    { "slug": "how-to-play", "label": "How to Play", "href": "/snipe-for-baddies/how-to-play/" },
+    { "slug": "zones-and-updates", "label": "Zones & Updates", "href": "/snipe-for-baddies/zones-and-updates/" },
+    { "slug": "gamepasses-and-upgrades", "label": "Gamepasses", "href": "/snipe-for-baddies/gamepasses-and-upgrades/" }
+  ],
+  "pages": [
+    {
+      "slug": "hub",
+      "file": "snipe-for-baddies/index.html",
+      "url": "/snipe-for-baddies/",
+      "title": "Snipe for Baddies Guide & Wiki: Codes, Zones & Upgrades",
+      "description": "Unofficial Snipe for Baddies Roblox guide with active Update 4 codes, 16 live zones, the Jan 2 Doki Doki event, starter tips, and a Robux calculator.",
+      "format": "hub",
+      "updated": "2026-12-28",
+      "trust": false,
+      "related": ["codes", "zones-and-updates", "how-to-play", "gamepasses-and-upgrades"]
+    },
+    {
+      "slug": "codes",
+      "file": "snipe-for-baddies/codes/index.html",
+      "url": "/snipe-for-baddies/codes/",
+      "title": "Snipe for Baddies Codes (December 2026) — Active List",
+      "description": "Copy all active Snipe for Baddies codes for free Cash and Lucky Snipe rewards in Update 4, plus in-game Shop redeem steps and expired codes.",
+      "format": "codes",
+      "updated": "2026-12-28",
+      "trust": false,
+      "related": ["how-to-play", "zones-and-updates", "gamepasses-and-upgrades", "hub"]
+    },
+    {
+      "slug": "how-to-play",
+      "file": "snipe-for-baddies/how-to-play/index.html",
+      "url": "/snipe-for-baddies/how-to-play/",
+      "title": "Snipe for Baddies Beginner Guide: Range, Dice & Weather",
+      "description": "Step-by-step Snipe for Baddies Roblox beginner guide covering training dummies, Luck Dice mutations, base fence and slot upgrades, weather, and lag fixes.",
+      "format": "beginner",
+      "updated": "2026-12-28",
+      "trust": false,
+      "related": ["codes", "zones-and-updates", "gamepasses-and-upgrades", "hub"]
+    },
+    {
+      "slug": "zones-and-updates",
+      "file": "snipe-for-baddies/zones-and-updates/index.html",
+      "url": "/snipe-for-baddies/zones-and-updates/",
+      "title": "Snipe for Baddies Zones, Updates, Badges & Lobby Secrets",
+      "description": "Filter all 16 live Snipe for Baddies zones plus Jan 2 Doki Doki, Celestial to Infinity rarities, 3 lobby secrets, and all 6 Roblox badges.",
+      "format": "database",
+      "updated": "2026-12-28",
+      "trust": false,
+      "related": ["codes", "how-to-play", "gamepasses-and-upgrades", "hub"]
+    },
+    {
+      "slug": "gamepasses-and-upgrades",
+      "file": "snipe-for-baddies/gamepasses-and-upgrades/index.html",
+      "url": "/snipe-for-baddies/gamepasses-and-upgrades/",
+      "title": "Snipe for Baddies Gamepasses Calculator & Gun Upgrades",
+      "description": "Interactive Robux budget calculator for all 6 Snipe for Baddies gamepasses (1,624 R$ total), priority tiers, verified snipers, and F2P order.",
+      "format": "database",
+      "updated": "2026-12-28",
+      "trust": false,
+      "related": ["codes", "how-to-play", "zones-and-updates", "hub"]
+    },
+    {
+      "slug": "about",
+      "file": "snipe-for-baddies/about/index.html",
+      "url": "/snipe-for-baddies/about/",
+      "title": "About the Snipe for Baddies Guide Hub",
+      "description": "How our unofficial Snipe for Baddies guide hub on DressmakerGame.com verifies Roblox API update notes, gamepass prices, badges, and redeem codes.",
+      "format": "other",
+      "updated": "2026-12-28",
+      "trust": true,
+      "related": []
+    },
+    {
+      "slug": "contact",
+      "file": "snipe-for-baddies/contact/index.html",
+      "url": "/snipe-for-baddies/contact/",
+      "title": "Contact the Snipe for Baddies Guide Hub",
+      "description": "Report expired Snipe for Baddies codes, newly discovered sniper prices, or Doki Doki update changes to the DressmakerGame.com editorial team.",
+      "format": "other",
+      "updated": "2026-12-28",
+      "trust": true,
+      "related": []
+    }
+  ],
+  "hub_cards": [
+    {
+      "tier": "lead",
+      "title": "Active Codes & Redeem Steps",
+      "href": "/snipe-for-baddies/codes/",
+      "icon": "/assets/snipe-for-baddies/icons/gp-x2-cash.webp",
+      "summary": "Copy all active Update 4 redeem codes for free Cash and Lucky Snipes, with in-game Shop box walkthrough.",
+      "cta": "Open codes list"
+    },
+    {
+      "tier": "lead",
+      "title": "All 16+1 Zones, Secrets & Badges",
+      "href": "/snipe-for-baddies/zones-and-updates/",
+      "icon": "/assets/snipe-for-baddies/icons/zone-doki-doki.webp",
+      "summary": "Filter every zone from Farm to Myth & Fruit plus the Jan 2 Doki Doki event, 3 lobby secrets, and all 6 Roblox badges.",
+      "cta": "Browse zone database"
+    },
+    {
+      "tier": "sub",
+      "title": "Beginner Loop & Weather",
+      "href": "/snipe-for-baddies/how-to-play/",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rookie-baddie.webp",
+      "summary": "First 30-minute route: training dummies, Luck Dice mutations, base fence/slot signs, and Low Graphics toggle.",
+      "cta": "Read starter guide"
+    },
+    {
+      "tier": "sub",
+      "title": "Gamepass Robux Calculator",
+      "href": "/snipe-for-baddies/gamepasses-and-upgrades/",
+      "icon": "/assets/snipe-for-baddies/icons/gp-luck-x4.webp",
+      "summary": "Compare all 6 official passes (1,624 R$ total) with Starter and AFK presets plus verified gun upgrades.",
+      "cta": "Open Robux calculator"
+    },
+    {
+      "tier": "sub",
+      "title": "Update 4 Myth & Fruit Zones",
+      "href": "/snipe-for-baddies/zones-and-updates/?release=update-4#zone-database",
+      "icon": "/assets/snipe-for-baddies/icons/zone-update4.webp",
+      "summary": "Jump straight to Myth lightning gold strikes, Fruit cash drops, Infinity Tutti, and 4 new snipers.",
+      "cta": "Filter Update 4"
+    },
+    {
+      "tier": "sub",
+      "title": "Lobby 3 Secrets & Noelle",
+      "href": "/snipe-for-baddies/zones-and-updates/#lobby-secrets",
+      "icon": "/assets/snipe-for-baddies/icons/badge-rainbow-baddie.webp",
+      "summary": "Track the Hidden Wall, Golden Star, and Ghost daily catch bonuses plus the 2,000-copy Noelle Christmas baddie.",
+      "cta": "See secrets & limiteds"
+    }
+  ],
+  "latest_updates": [
+    {
+      "date": "2027-01-02 (Upcoming)",
+      "title": "NEW ZONE DOKI DOKI Event",
+      "href": "/snipe-for-baddies/zones-and-updates/?release=doki-doki#zone-database",
+      "image": "/assets/snipe-for-baddies/promo/event-doki-doki.webp",
+      "alt": "Official Snipe for Baddies New Zone Doki Doki event preview banner",
+      "summary": "Scheduled for January 2, 2027 (19:00 UTC): Literature Club biome with Monika, Sayori, Yuri, and Natsuki."
+    },
+    {
+      "date": "2026-12-25 (Live)",
+      "title": "UPDATE 4: Myth & Fruit",
+      "href": "/snipe-for-baddies/zones-and-updates/?release=update-4#zone-database",
+      "image": "/assets/snipe-for-baddies/promo/event-update4-myth-fruit.webp",
+      "alt": "Official Snipe for Baddies Update 4 Myth and Fruit banner",
+      "summary": "Added Olympus Myth & tropical Fruit zones, Infinity rarity Tutti, 4 snipers, and active code UPDATE4."
+    },
+    {
+      "date": "2026-12-16 (Live)",
+      "title": "UPDATE 3: Robot City & Kingdom",
+      "href": "/snipe-for-baddies/zones-and-updates/?release=update-3#zone-database",
+      "image": "/assets/snipe-for-baddies/promo/event-update3-robot-kingdom.webp",
+      "alt": "Official Snipe for Baddies Update 3 Robot City and Kingdom banner",
+      "summary": "Opened Robot City and Kingdom with Godly Queen of Queens, Low Graphics mode, My Stats, and smarter Equip Best."
+    }
+  ],
+  "footer": {
+    "tagline": "Independent Roblox guide hub for Snipe for Baddies codes, zones, upgrades, and official update tracking.",
+    "disclaimer": "Unofficial fan guide hosted on DressmakerGame.com. Not affiliated with husco2_mm2, Royaux, or Roblox Corporation.",
+    "columns": [
+      {
+        "heading": "Core Guides",
+        "links": [
+          { "label": "Hub Overview", "href": "/snipe-for-baddies/" },
+          { "label": "Active Codes", "href": "/snipe-for-baddies/codes/" },
+          { "label": "How to Play", "href": "/snipe-for-baddies/how-to-play/" },
+          { "label": "Zones & Updates", "href": "/snipe-for-baddies/zones-and-updates/" },
+          { "label": "Gamepasses Calculator", "href": "/snipe-for-baddies/gamepasses-and-upgrades/" }
+        ]
+      },
+      {
+        "heading": "Quick Jump",
+        "links": [
+          { "label": "Update 4 Zones", "href": "/snipe-for-baddies/zones-and-updates/?release=update-4#zone-database" },
+          { "label": "Jan 2 Doki Doki Event", "href": "/snipe-for-baddies/zones-and-updates/?release=doki-doki#zone-database" },
+          { "label": "3 Lobby Secrets", "href": "/snipe-for-baddies/zones-and-updates/#lobby-secrets" },
+          { "label": "Starter Pass Preset", "href": "/snipe-for-baddies/gamepasses-and-upgrades/?preset=starter" },
+          { "label": "All 6 Roblox Badges", "href": "/snipe-for-baddies/zones-and-updates/#badges" }
+        ]
+      }
+    ],
+    "official": [
+      { "label": "Play on Roblox", "href": "https://www.roblox.com/games/95157313540507/Snipe-For-Baddies" },
+      { "label": "husco2_mm2 Group", "href": "https://www.roblox.com/communities/15628272" }
+    ],
+    "info": [
+      { "label": "About", "href": "/snipe-for-baddies/about/" },
+      { "label": "Contact", "href": "/snipe-for-baddies/contact/" },
+      { "label": "Privacy", "href": "/privacy#snipe-for-baddies" },
+      { "label": "More games", "href": "/#more-games" }
+    ]
+  }
+}
