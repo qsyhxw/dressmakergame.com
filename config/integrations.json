@@ -71,7 +71,14 @@
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
         "hints-and-tips/index.html",
-        "quests/index.html"
+        "quests/index.html",
+        "snipe-for-baddies/index.html",
+        "snipe-for-baddies/codes/index.html",
+        "snipe-for-baddies/how-to-play/index.html",
+        "snipe-for-baddies/zones-and-updates/index.html",
+        "snipe-for-baddies/gamepasses-and-upgrades/index.html",
+        "snipe-for-baddies/about/index.html",
+        "snipe-for-baddies/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -178,7 +185,14 @@
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
         "hints-and-tips/index.html",
-        "quests/index.html"
+        "quests/index.html",
+        "snipe-for-baddies/index.html",
+        "snipe-for-baddies/codes/index.html",
+        "snipe-for-baddies/how-to-play/index.html",
+        "snipe-for-baddies/zones-and-updates/index.html",
+        "snipe-for-baddies/gamepasses-and-upgrades/index.html",
+        "snipe-for-baddies/about/index.html",
+        "snipe-for-baddies/contact/index.html"
       ],
       "exclude": [],
       "checks": [
@@ -848,7 +862,12 @@
         "dressmakers-dream-codes/index.html",
         "levels-and-commissions/index.html",
         "hints-and-tips/index.html",
-        "quests/index.html"
+        "quests/index.html",
+        "snipe-for-baddies/index.html",
+        "snipe-for-baddies/codes/index.html",
+        "snipe-for-baddies/how-to-play/index.html",
+        "snipe-for-baddies/zones-and-updates/index.html",
+        "snipe-for-baddies/gamepasses-and-upgrades/index.html"
       ],
       "exclude": [
         "404.html",
@@ -859,7 +878,9 @@
         "dress-to-impress/about/index.html",
         "dress-to-impress/contact/index.html",
         "about.html",
-        "contact.html"
+        "contact.html",
+        "snipe-for-baddies/about/index.html",
+        "snipe-for-baddies/contact/index.html"
       ],
       "checks": [
         {
@@ -1097,6 +1118,76 @@
         {
           "attrs": {
             "src": "/assets/dressmaker/quests-filter.js?v=47bfbd0d"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "snipe-for-baddies-codes-tool",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-28 Snipe for Baddies GAME_HUB local client-side code filter and clipboard copy helper.",
+      "include": [
+        "snipe-for-baddies/index.html",
+        "snipe-for-baddies/codes/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/snipe-for-baddies/codes-tool.js?v=99f26739"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "snipe-for-baddies-zones-filter",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-28 Snipe for Baddies GAME_HUB local client-side zones database search and release filter.",
+      "include": [
+        "snipe-for-baddies/zones-and-updates/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/snipe-for-baddies/zones-filter.js?v=b3d4557a"
+          },
+          "boolean_attrs": [
+            "defer"
+          ],
+          "count": 1,
+          "location": "body",
+          "tag": "script"
+        }
+      ]
+    },
+    {
+      "id": "snipe-for-baddies-gamepasses-calc",
+      "kind": "runtime",
+      "enabled": true,
+      "authorization": "2026-12-28 Snipe for Baddies GAME_HUB local client-side Robux gamepass budget calculator.",
+      "include": [
+        "snipe-for-baddies/gamepasses-and-upgrades/index.html"
+      ],
+      "exclude": [],
+      "checks": [
+        {
+          "attrs": {
+            "src": "/assets/snipe-for-baddies/gamepasses-calc.js?v=7f33eb38"
           },
           "boolean_attrs": [
             "defer"
